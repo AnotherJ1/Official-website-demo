@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voltcell — Battery & Energy-Storage Analytics Platform</title>
+  <meta name="description" content="Voltcell monitors, predicts, and optimizes battery performance across every chemistry. Real-time analytics for EV fleets, grid storage, and battery manufacturing.">
+  <link rel="canonical" href="https://voltcell.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Voltcell — Battery & Energy-Storage Analytics Platform">
+  <meta property="og:description" content="Monitor, predict, and optimize battery performance across every chemistry with real-time analytics.">
+  <meta property="og:url" content="https://voltcell.io/">
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' fill='%231e293b'/%3E%3Ctext x='600' y='300' text-anchor='middle' fill='%23f59e0b' font-family='system-ui, sans-serif' font-size='72' font-weight='bold'%3EVoltcell%3C/text%3E%3Ctext x='600' y='380' text-anchor='middle' fill='%23cbd5e1' font-family='system-ui, sans-serif' font-size='28'%3EBattery Intelligence Platform%3C/text%3E%3C/svg%3E">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Voltcell">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Voltcell — Battery & Energy-Storage Analytics">
+  <meta name="twitter:description" content="Monitor, predict, and optimize battery performance across every chemistry with real-time analytics.">
+  <meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'%3E%3Crect width='1200' height='630' fill='%231e293b'/%3E%3Ctext x='600' y='300' text-anchor='middle' fill='%23f59e0b' font-family='system-ui, sans-serif' font-size='72' font-weight='bold'%3EVoltcell%3C/text%3E%3Ctext x='600' y='380' text-anchor='middle' fill='%23cbd5e1' font-family='system-ui, sans-serif' font-size='28'%3EBattery Intelligence Platform%3C/text%3E%3C/svg%3E">
+
+  <!-- JSON-LD Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Voltcell",
+    "url": "https://voltcell.io",
+    "description": "Battery and energy-storage analytics platform that monitors, predicts, and optimizes battery performance across every chemistry.",
+    "foundingDate": "2024",
+    "email": "hello@voltcell.io",
+    "sameAs": [
+      "https://twitter.com/voltcell",
+      "https://linkedin.com/company/voltcell",
+      "https://github.com/voltcell"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "199.00",
+      "priceCurrency": "USD",
+      "description": "Starter plan for battery monitoring"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== SKIP LINK ===== -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="/" class="logo-link" aria-label="Voltcell home">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#f59e0b"/>
+          <path d="M18 6L10 18h6l-2 8 8-12h-6l2-8z" fill="#1e293b"/>
+        </svg>
+        <span class="logo-text">Voltcell</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu" type="button">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" class="nav-icon">
+          <line x1="4" y1="7" x2="20" y2="7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="4" y1="12" x2="20" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <line x1="4" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <ul id="nav-menu" class="nav-menu" role="list">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#pricing" class="nav-link">Pricing</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <a href="#contact" class="btn btn-primary nav-cta">Get a Demo</a>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">Now in Public Beta</div>
+          <h1 class="hero-title">Battery Intelligence for the Energized World</h1>
+          <p class="hero-subtitle">Voltcell gives battery manufacturers, fleet operators, and grid-storage teams the real-time analytics they need to extend battery life, prevent failures, and reduce costs across every chemistry.</p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+            <a href="#how-it-works" class="btn btn-outline btn-lg">Watch Demo</a>
+          </div>
+          <p class="hero-footnote">No credit card required &middot; Full access for 14 days</p>
+        </div>
+
+        <div class="hero-dashboard" aria-label="Live analytics dashboard preview" role="img">
+          <svg viewBox="0 0 500 380" fill="none" class="dash-svg">
+            <defs>
+              <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.35"/>
+                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f59e0b"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Card bg -->
+            <rect x="0" y="0" width="500" height="380" rx="12" fill="#1e293b"/>
+            <rect x="0" y="0" width="500" height="44" rx="12" fill="#334155"/>
+            <rect x="0" y="22" width="500" height="22" fill="#334155"/>
+
+            <!-- Header -->
+            <circle cx="18" cy="22" r="5" fill="#22c55e"/>
+            <circle cx="18" cy="22" r="5" fill="#22c55e" opacity="0.4">
+              <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+            </circle>
+            <text x="30" y="26" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="11" font-weight="600">Live Fleet Analytics</text>
+            <text x="430" y="26" fill="#64748b" font-family="system-ui,sans-serif" font-size="9">Updated now</text>
+
+            <!-- Metric cards row -->
+            <rect x="14" y="52" width="152" height="50" rx="6" fill="#334155" stroke="#475569" stroke-width="0.5"/>
+            <text x="26" y="72" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9">Monitored Batteries</text>
+            <text x="26" y="92" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">2,847</text>
+
+            <rect x="174" y="52" width="152" height="50" rx="6" fill="#334155" stroke="#475569" stroke-width="0.5"/>
+            <text x="186" y="72" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9">Avg Health Score</text>
+            <text x="186" y="92" fill="#f59e0b" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">92.4%</text>
+
+            <rect x="334" y="52" width="152" height="50" rx="6" fill="#334155" stroke="#475569" stroke-width="0.5"/>
+            <text x="346" y="72" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9">Anomalies Flagged</text>
+            <text x="346" y="92" fill="#ef4444" font-family="system-ui,sans-serif" font-size="18" font-weight="bold">3</text>
+
+            <!-- Chart area: Y-axis -->
+            <text x="24" y="130" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">100%</text>
+            <text x="24" y="172" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">90%</text>
+            <text x="24" y="214" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">80%</text>
+            <text x="24" y="256" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">70%</text>
+
+            <!-- Grid lines -->
+            <line x1="40" y1="126" x2="480" y2="126" stroke="#334155" stroke-width="0.5" stroke-dasharray="3 3"/>
+            <line x1="40" y1="168" x2="480" y2="168" stroke="#334155" stroke-width="0.5" stroke-dasharray="3 3"/>
+            <line x1="40" y1="210" x2="480" y2="210" stroke="#334155" stroke-width="0.5" stroke-dasharray="3 3"/>
+            <line x1="40" y1="252" x2="480" y2="252" stroke="#334155" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+            <!-- Area under line -->
+            <path d="M60,132 L150,138 L240,156 L330,186 L420,228 L420,262 L60,262 Z" fill="url(#areaGrad)"/>
+
+            <!-- Main degradation line -->
+            <polyline points="60,132 150,138 240,156 330,186 420,228" stroke="#f59e0b" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- Dots on line -->
+            <circle cx="60" cy="132" r="3" fill="#f59e0b"/>
+            <circle cx="150" cy="138" r="3" fill="#f59e0b"/>
+            <circle cx="240" cy="156" r="3" fill="#f59e0b"/>
+            <circle cx="330" cy="186" r="3" fill="#f59e0b"/>
+            <circle cx="420" cy="228" r="3" fill="#f59e0b"/>
+
+            <!-- Optimized (flatter) comparison line -->
+            <polyline points="60,130 150,134 240,144 330,158 420,174" stroke="#22c55e" stroke-width="1.5" fill="none" stroke-dasharray="4 3" stroke-linecap="round" stroke-linejoin="round"/>
+
+            <!-- X-axis labels -->
+            <text x="60" y="278" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">0</text>
+            <text x="150" y="278" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">250</text>
+            <text x="240" y="278" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">500</text>
+            <text x="330" y="278" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">750</text>
+            <text x="420" y="278" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">1000</text>
+
+            <!-- Chart legend -->
+            <text x="60" y="300" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="8">Capacity Retention</text>
+            <circle cx="175" cy="296" r="3" fill="#f59e0b"/>
+            <text x="182" y="300" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="8">Voltcell Managed</text>
+            <circle cx="278" cy="296" r="3" fill="#22c55e"/>
+            <text x="285" y="300" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="8">Industry Avg</text>
+
+            <!-- Bar chart - Cost Savings -->
+            <rect x="60" y="318" width="180" height="24" rx="4" fill="url(#barGrad)" opacity="0.85"/>
+            <text x="72" y="334" fill="#1e293b" font-family="system-ui,sans-serif" font-size="10" font-weight="bold">+43% Cost Savings</text>
+
+            <rect x="260" y="322" width="120" height="20" rx="4" fill="#475569"/>
+            <text x="272" y="336" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9">vs. Industry Baseline</text>
+
+            <!-- X-axis label -->
+            <text x="60" y="360" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="8">Charge Cycles</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <section class="trust-bar" aria-label="Trusted by industry leaders">
+      <div class="container">
+        <p class="trust-label">Trusted by energy innovators worldwide</p>
+        <div class="trust-logos">
+          <div class="trust-logo-item" aria-label="ElectraGrid Solutions">
+            <svg viewBox="0 0 120 32" aria-hidden="true">
+              <rect x="0" y="0" width="32" height="32" rx="6" fill="#f59e0b" opacity="0.6"/>
+              <path d="M16 6l4 10h-6l2 10-8-14h6l-4-6h6z" fill="#1e293b"/>
+              <text x="38" y="22" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">ElectraGrid</text>
+            </svg>
+          </div>
+          <div class="trust-logo-item" aria-label="SwiftCharge EV">
+            <svg viewBox="0 0 120 32" aria-hidden="true">
+              <circle cx="16" cy="16" r="16" fill="#334155"/>
+              <path d="M12 8v8h4l-2 8V16h-4l2-8h-2z" fill="#f59e0b"/>
+              <text x="38" y="22" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">SwiftCharge</text>
+            </svg>
+          </div>
+          <div class="trust-logo-item" aria-label="PowerCell Manufacturing">
+            <svg viewBox="0 0 130 32" aria-hidden="true">
+              <rect x="0" y="0" width="32" height="32" rx="4" fill="#475569"/>
+              <text x="16" y="21" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="14" font-weight="bold" text-anchor="middle">P</text>
+              <text x="38" y="22" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">PowerCell</text>
+            </svg>
+          </div>
+          <div class="trust-logo-item" aria-label="GridVault Storage">
+            <svg viewBox="0 0 130 32" aria-hidden="true">
+              <rect x="0" y="4" width="28" height="24" rx="3" fill="#334155" stroke="#f59e0b" stroke-width="1.5"/>
+              <text x="14" y="22" fill="#f59e0b" font-family="system-ui,sans-serif" font-size="10" font-weight="bold" text-anchor="middle">G</text>
+              <text x="36" y="22" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">GridVault</text>
+            </svg>
+          </div>
+          <div class="trust-logo-item" aria-label="VoltEnergy Group">
+            <svg viewBox="0 0 120 32" aria-hidden="true">
+              <path d="M4 20L16 4l12 16H4z" fill="#f59e0b" opacity="0.5"/>
+              <text x="32" y="22" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="14" font-weight="bold">VoltEnergy</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATS STRIP ===== -->
+    <section class="stats-strip" aria-label="Key performance metrics">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" data-target="99.7">0</span>
+            <span class="stat-suffix">%</span>
+            <p class="stat-label">Prediction Accuracy</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="287">0</span>
+            <span class="stat-suffix">+</span>
+            <p class="stat-label">Battery Chemistries</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="18.4">0</span>
+            <span class="stat-suffix">M</span>
+            <p class="stat-label">Data Points Processed Daily</p>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" data-target="43">0</span>
+            <span class="stat-suffix">%</span>
+            <p class="stat-label">Average Cost Reduction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-title" class="section-title">Everything You Need to Master Battery Performance</h2>
+          <p class="section-desc">From real-time telemetry to predictive insights, Voltcell gives your team a single pane of glass across every battery asset.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect x="8" y="6" width="24" height="28" rx="4" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <rect x="12" y="10" width="16" height="4" rx="1" fill="#f59e0b" opacity="0.3"/>
+                <rect x="12" y="16" width="16" height="4" rx="1" fill="#f59e0b" opacity="0.6"/>
+                <rect x="12" y="22" width="10" height="4" rx="1" fill="#f59e0b"/>
+                <path d="M20 32v-4" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Real-Time Health Monitoring</h3>
+            <p class="feature-desc">Track voltage, temperature, and impedance across every cell with sub-second granularity. Set custom thresholds and receive instant alerts when parameters drift outside safe ranges.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M28 8L12 20h8l-4 12 16-12h-8l4-12z" stroke="#f59e0b" stroke-width="2" fill="none" stroke-linejoin="round"/>
+                <circle cx="30" cy="30" r="6" stroke="#ef4444" stroke-width="1.5" fill="none"/>
+                <path d="M30 28v4" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="30" cy="34" r="0.8" fill="#ef4444"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Degradation Forecasting</h3>
+            <p class="feature-desc">Our ML ensemble predicts capacity fade and end-of-life with 99.7% accuracy. Plan replacements proactively, optimize warranty reserves, and extend asset lifespan by up to 40%.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="14" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <path d="M20 10v6l-4 4" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M32 8l-4 4" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M8 8l4 4" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Thermal Anomaly Detection</h3>
+            <p class="feature-desc">Early-warning system identifies thermal runaway risks up to 30 minutes before critical thresholds, giving operators time to intervene and prevent catastrophic failures.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <path d="M6 20h8l4-8 4 16 4-8h8" stroke="#f59e0b" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M26 12l4-4 4 4" stroke="#ef4444" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                <path d="M30 8v8" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Charge Optimization</h3>
+            <p class="feature-desc">Dynamic charging profiles that balance speed with longevity. Reduce charge times by 22% while adding 1,500+ cycles to battery life through adaptive current and voltage control.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect x="4" y="8" width="32" height="24" rx="4" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <line x1="4" y1="18" x2="36" y2="18" stroke="#f59e0b" stroke-width="1" opacity="0.3"/>
+                <circle cx="14" cy="26" r="3" fill="#f59e0b" opacity="0.5"/>
+                <circle cx="26" cy="14" r="3" fill="#22c55e" opacity="0.7"/>
+                <circle cx="26" cy="26" r="3" fill="#ef4444" opacity="0.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Fleet-Wide Dashboard</h3>
+            <p class="feature-desc">Unified view across EV, grid-storage, and industrial battery assets. Custom widgets, automated reporting, and role-based access for every stakeholder in your organization.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect x="6" y="10" width="28" height="20" rx="3" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <circle cx="14" cy="20" r="6" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+                <path d="M12 20h4l-2-4v4h-2z" fill="#ef4444"/>
+                <path d="M26 15l-4 4 4 4" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">API-First Integration</h3>
+            <p class="feature-desc">RESTful APIs and webhooks connect seamlessly with your BMS, EMS, and existing infrastructure. Python SDK and pre-built connectors for all major battery management protocols.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section id="how-it-works" class="how-it-works" aria-labelledby="hiw-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="hiw-title" class="section-title">From Connection to Optimization in Three Steps</h2>
+          <p class="section-desc">Getting started with Voltcell takes minutes, not weeks. Our lightweight agent deploys alongside your existing battery management infrastructure.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">01</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="20" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <path d="M16 24l6 6 10-12" stroke="#f59e0b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Connect</h3>
+            <p class="step-desc">Deploy our lightweight agent to your BMS, SCADA, or battery management infrastructure. Plug-and-play integration with Modbus, CAN bus, OPC-UA, and all major BMS protocols.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="24" height="48" viewBox="0 0 24 48">
+              <line x1="12" y1="0" x2="12" y2="48" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 4"/>
+              <polygon points="8,40 12,48 16,40" fill="#f59e0b"/>
+            </svg>
+          </div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">02</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="20" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <circle cx="24" cy="24" r="8" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <circle cx="24" cy="24" r="3" fill="#f59e0b"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Analyze</h3>
+            <p class="step-desc">Our ML pipeline ingests telemetry in real time, building a digital twin of every battery in your fleet. Algorithms detect degradation patterns, thermal anomalies, and performance trends.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="24" height="48" viewBox="0 0 24 48">
+              <line x1="12" y1="0" x2="12" y2="48" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 4"/>
+              <polygon points="8,40 12,48 16,40" fill="#f59e0b"/>
+            </svg>
+          </div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">03</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="20" stroke="#f59e0b" stroke-width="2" fill="none"/>
+                <path d="M14 28l6-8 6 4 8-12" stroke="#f59e0b" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="14" cy="28" r="2" fill="#22c55e"/>
+                <circle cx="20" cy="20" r="2" fill="#22c55e"/>
+                <circle cx="26" cy="24" r="2" fill="#22c55e"/>
+                <circle cx="34" cy="16" r="2" fill="#22c55e"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Optimize</h3>
+            <p class="step-desc">Receive actionable recommendations, from optimized charge curves to predictive maintenance scheduling. Track real-time ROI and extend battery life by up to 40%.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRODUCT DEEP-DIVE ===== -->
+    <section id="product" class="product-deep-dive" aria-labelledby="product-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="product-title" class="section-title">The Voltcell Digital Twin Platform</h2>
+          <p class="section-desc">Every battery in your fleet gets a real-time digital twin that mirrors its physical state, predicts its future, and prescribes the optimal next action.</p>
+        </div>
+        <div class="product-grid">
+          <div class="product-content reveal">
+            <div class="product-highlight">
+              <span class="highlight-badge">How it works</span>
+              <h3>Continuous Synchronization</h3>
+              <p>Voltcell's agent captures voltage, current, temperature, and impedance data at up to 100 Hz. This telemetry streams into a physics-informed neural network that updates each digital twin in real time.</p>
+            </div>
+            <div class="product-highlight">
+              <span class="highlight-badge">What you get</span>
+              <h3>Actionable Intelligence</h3>
+              <p>Predictive alerts before failures occur. Optimal charge profiles computed per cell. Automated reports for stakeholders. A full audit trail for warranty claims and second-life valuation.</p>
+            </div>
+            <div class="product-highlight">
+              <span class="highlight-badge">The result</span>
+              <h3>Measurable Impact</h3>
+              <p>Customers reduce total cost of ownership by an average of 43%, extend cycle life by 40%, and cut unplanned downtime by 67%. Battery data becomes your most valuable energy asset.</p>
+            </div>
+          </div>
+          <div class="product-visual reveal" aria-label="Digital twin platform visualization" role="img">
+            <svg viewBox="0 0 440 360" fill="none">
+              <defs>
+                <linearGradient id="twGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <rect x="0" y="0" width="440" height="360" rx="12" fill="#1e293b"/>
+              <rect x="0" y="0" width="440" height="40" rx="12" fill="#334155"/>
+              <rect x="0" y="20" width="440" height="20" fill="#334155"/>
+              <text x="16" y="24" fill="#e2e8f0" font-family="system-ui,sans-serif" font-size="12" font-weight="600">Digital Twin — Cell ID: BN-2847-03</text>
+
+              <!-- Battery cell visualization -->
+              <rect x="40" y="60" width="80" height="160" rx="8" fill="#334155" stroke="#475569" stroke-width="1"/>
+              <rect x="55" y="72" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.3"/>
+              <rect x="55" y="86" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.5"/>
+              <rect x="55" y="100" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.6"/>
+              <rect x="55" y="114" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.7"/>
+              <rect x="55" y="128" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.5"/>
+              <rect x="55" y="142" width="50" height="8" rx="2" fill="#f59e0b" opacity="0.4"/>
+              <rect x="55" y="156" width="50" height="8" rx="2" fill="#22c55e" opacity="0.6"/>
+              <rect x="55" y="170" width="50" height="8" rx="2" fill="#22c55e" opacity="0.7"/>
+              <rect x="55" y="184" width="50" height="8" rx="2" fill="#22c55e" opacity="0.5"/>
+              <rect x="55" y="198" width="30" height="8" rx="2" fill="#ef4444" opacity="0.6"/>
+
+              <!-- Labels on battery -->
+              <text x="72" y="228" fill="#64748b" font-family="system-ui,sans-serif" font-size="8" text-anchor="middle">Cell Layer</text>
+
+              <!-- Data flow arrows -->
+              <path d="M125 110 L165 110" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <polygon points="160,106 168,110 160,114" fill="#f59e0b"/>
+              <path d="M125 170 L165 170" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="3 2"/>
+              <polygon points="160,166 168,170 160,174" fill="#22c55e"/>
+
+              <!-- Digital twin panel -->
+              <rect x="175" y="55" width="245" height="170" rx="8" fill="#1a2332" stroke="#475569" stroke-width="0.5"/>
+
+              <!-- Twin header -->
+              <text x="188" y="76" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9">Digital Twin State</text>
+              <circle cx="395" cy="72" r="3" fill="#22c55e"/>
+              <text x="400" y="76" fill="#22c55e" font-family="system-ui,sans-serif" font-size="8">Synced</text>
+
+              <!-- Twin metrics -->
+              <text x="188" y="98" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">SoC</text>
+              <rect x="220" y="88" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="88" width="72" height="8" rx="4" fill="#22c55e"/>
+              <text x="328" y="96" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">72%</text>
+
+              <text x="188" y="116" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">SoH</text>
+              <rect x="220" y="106" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="106" width="88" height="8" rx="4" fill="#f59e0b"/>
+              <text x="328" y="114" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">88%</text>
+
+              <text x="188" y="134" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">Temp</text>
+              <rect x="220" y="124" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="124" width="28" height="8" rx="4" fill="#f59e0b"/>
+              <text x="328" y="132" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">32.4 °C</text>
+
+              <text x="188" y="152" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">Current</text>
+              <rect x="220" y="142" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="142" width="85" height="8" rx="4" fill="#f59e0b"/>
+              <text x="328" y="150" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">1.2 A</text>
+
+              <text x="188" y="170" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">Cycles</text>
+              <rect x="220" y="160" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="160" width="60" height="8" rx="4" fill="#22c55e"/>
+              <text x="328" y="168" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">643</text>
+
+              <text x="188" y="188" fill="#64748b" font-family="system-ui,sans-serif" font-size="8">R_int</text>
+              <rect x="220" y="178" width="100" height="8" rx="4" fill="#334155"/>
+              <rect x="220" y="178" width="44" height="8" rx="4" fill="#f59e0b"/>
+              <text x="328" y="186" fill="#f1f5f9" font-family="system-ui,sans-serif" font-size="9" font-weight="600">44 mOhm</text>
+
+              <!-- Alert -->
+              <rect x="188" y="198" width="220" height="18" rx="4" fill="#ef4444" opacity="0.15"/>
+              <path d="M194 206l3-6 3 6h-6z" fill="#ef4444"/>
+              <text x="202" y="210" fill="#ef4444" font-family="system-ui,sans-serif" font-size="8">Internal resistance trending high — schedule inspection</text>
+
+              <!-- Bottom prediction -->
+              <rect x="40" y="245" width="380" height="90" rx="8" fill="#334155" stroke="#475569" stroke-width="0.5"/>
+              <text x="56" y="264" fill="#94a3b8" font-family="system-ui,sans-serif" font-size="9" font-weight="600">Degradation Forecast</text>
+
+              <!-- Mini sparkline -->
+              <polyline points="56,300 110,296 164,304 218,298 272,306 326,300 380,312" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <path d="M56,300 L110,296 L164,304 L218,298 L272,306 L326,300 L380,312 L380,330 L56,330 Z" fill="url(#twGrad)"/>
+
+              <text x="56" y="324" fill="#64748b" font-family="system-ui,sans-serif" font-size="7">EOL Estimate: 14.3 months remaining</text>
+              <rect x="280" y="314" width="55" height="16" rx="4" fill="#f59e0b"/>
+              <text x="294" y="325" fill="#1e293b" font-family="system-ui,sans-serif" font-size="8" font-weight="bold">Optimize</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="testimonials-title" class="section-title">Trusted by Battery and Energy Leaders</h2>
+          <p class="section-desc">Teams managing thousands of batteries rely on Voltcell to keep their operations running safely and efficiently.</p>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="80" height="14" viewBox="0 0 80 14"><use href="#star"/></svg>
+            </div>
+            <p class="testimonial-text">"Voltcell's degradation forecasting caught a failing pack two weeks before our own diagnostics flagged it. That single alert saved us over $200,000 in potential downtime and replacement costs."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#334155"/><circle cx="20" cy="16" r="6" fill="#64748b"/><path d="M8 34c0-8 6-14 12-14s12 6 12 14" fill="#64748b"/></svg>
+              </div>
+              <div>
+                <cite class="testimonial-name">Sarah Chen</cite>
+                <span class="testimonial-role">CTO, ElectraGrid Solutions</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="80" height="14" viewBox="0 0 80 14"><use href="#star"/></svg>
+            </div>
+            <p class="testimonial-text">"We deployed Voltcell across our entire EV fleet of 1,200 buses. Within 90 days, we reduced unplanned maintenance by 67% and extended our average battery service life by 18 months."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#334155"/><circle cx="20" cy="16" r="6" fill="#64748b"/><path d="M8 34c0-8 6-14 12-14s12 6 12 14" fill="#64748b"/></svg>
+              </div>
+              <div>
+                <cite class="testimonial-name">Marcus Okonkwo</cite>
+                <span class="testimonial-role">VP Fleet Operations, SwiftCharge EV</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="80" height="14" viewBox="0 0 80 14"><use href="#star"/></svg>
+            </div>
+            <p class="testimonial-text">"The digital twin feature alone transformed our R&D cycle. We can now simulate years of aging in days and validate new chemistries before committing to production. Indispensable."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#334155"/><circle cx="20" cy="16" r="6" fill="#64748b"/><path d="M8 34c0-8 6-14 12-14s12 6 12 14" fill="#64748b"/></svg>
+              </div>
+              <div>
+                <cite class="testimonial-name">Dr. Yuki Tanaka</cite>
+                <span class="testimonial-role">Director of R&D, PowerCell Manufacturing</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section id="pricing" class="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pricing-title" class="section-title">Simple Pricing, Scalable Analytics</h2>
+          <p class="section-desc">Start small and scale as your battery fleet grows. No hidden fees, no long-term contracts.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <h3 class="pricing-tier">Starter</h3>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">199</span>
+              <span class="pricing-period">/mo</span>
+            </div>
+            <p class="pricing-desc">For small fleets and pilot projects.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Up to 500 batteries
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Real-time monitoring
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Degradation forecasting
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Email support
+              </li>
+              <li class="pricing-feature-missing">
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#64748b" opacity="0.2"/><path d="M5 5l6 6M11 5l-6 6" stroke="#64748b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                API access
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-btn">Start Free Trial</a>
+          </article>
+          <article class="pricing-card pricing-featured reveal" aria-label="Most popular plan">
+            <div class="pricing-badge">Most Popular</div>
+            <h3 class="pricing-tier">Professional</h3>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">999</span>
+              <span class="pricing-period">/mo</span>
+            </div>
+            <p class="pricing-desc">For growing fleets and operations teams.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Up to 5,000 batteries
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Advanced analytics & dashboards
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Thermal anomaly detection
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Full API & webhooks
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Priority support
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-btn">Start Free Trial</a>
+          </article>
+          <article class="pricing-card reveal">
+            <h3 class="pricing-tier">Enterprise</h3>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">Custom</span>
+            </div>
+            <p class="pricing-desc">For large-scale energy operations.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Unlimited batteries
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Custom ML models
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                On-premise deployment option
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Dedicated support & SLA
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="#f59e0b" opacity="0.2"/><path d="M5 8l2 2 4-4" stroke="#f59e0b" stroke-width="1.5" fill="none" stroke-linecap="round"/></svg>
+                Custom integrations
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Everything you need to know about getting started with Voltcell.</p>
+        </div>
+        <div class="faq-list" role="list">
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-1" aria-expanded="false" aria-controls="faq-answer-1" type="button">
+              <span>How does Voltcell connect to my battery systems?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+              <p>Voltcell deploys as a lightweight software agent on your existing BMS, SCADA, or edge gateway hardware. We support Modbus RTU/TCP, CAN bus (J1939, CANopen), OPC-UA, MQTT, and REST APIs. Most customers are streaming data within 30 minutes of agent installation. Our integration team provides reference architectures for every major BMS vendor including Nuvation, BMS PowerSafe, Ewert Energy, and Texas Instruments.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-2" aria-expanded="false" aria-controls="faq-answer-2" type="button">
+              <span>Which battery chemistries do you support?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2">
+              <p>Voltcell supports over 287 distinct chemistries including lithium-ion (LCO, NMC, NCA, LFP, LMO), lithium iron phosphate (LFP), lead-acid (AGM, gel, flooded), nickel-metal hydride (NiMH), sodium-ion, solid-state (prototype stage), and flow batteries (vanadium, zinc-bromine). Our ML models automatically detect chemistry type during initial characterization and calibrate prediction parameters accordingly.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-3" aria-expanded="false" aria-controls="faq-answer-3" type="button">
+              <span>How accurate is the degradation prediction?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3">
+              <p>Our ensemble of physics-informed neural networks and electrochemical models achieves a mean absolute error of 0.3% for capacity-fade predictions over 90-day horizons, validated against over 15 million data points from real-world deployments. Accuracy improves over time as the model learns your specific operating patterns and environmental conditions.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-4" aria-expanded="false" aria-controls="faq-answer-4" type="button">
+              <span>Is my data secure?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4">
+              <p>Yes. All data is encrypted at rest using AES-256 and in transit using TLS 1.3. Voltcell is SOC 2 Type II certified, and we support single-tenant deployments for enterprise customers. Data is never shared with third parties, and you retain full ownership of all battery telemetry. On-premise deployment options are available for air-gapped environments.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-5" aria-expanded="false" aria-controls="faq-answer-5" type="button">
+              <span>Can I try Voltcell before committing?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-btn-5">
+              <p>Absolutely. All plans include a 14-day free trial with full platform access, no credit card required. You can monitor up to 500 batteries during the trial, and our engineering team will help you set up the integration. If you decide not to continue, your data is exported and permanently deleted from our systems.</p>
+            </div>
+          </div>
+          <div class="faq-item" role="listitem">
+            <button class="faq-question" id="faq-btn-6" aria-expanded="false" aria-controls="faq-answer-6" type="button">
+              <span>What happens when a thermal anomaly is detected?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-btn-6">
+              <p>Voltcell's anomaly detection engine evaluates temperature, voltage, and impedance trends every second. When it detects a pattern consistent with thermal runaway onset, it sends multi-channel alerts (push, SMS, and email) with an estimated time-to-critical. The dashboard highlights the affected cell and recommends immediate actions — typically load reduction, cooling activation, or isolation. Our median alert lead time is 27 minutes before critical thresholds are reached.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section id="contact" class="final-cta">
+      <div class="container">
+        <h2 class="final-cta-title">Ready to Transform How You Manage Battery Performance?</h2>
+        <p class="final-cta-desc">Join hundreds of energy teams using Voltcell to extend battery life, prevent failures, and reduce costs. Start your free trial today.</p>
+        <div class="final-cta-actions">
+          <a href="#pricing" class="btn btn-primary btn-lg">Start Your Free Trial</a>
+          <a href="mailto:hello@voltcell.io" class="btn btn-outline btn-lg">Talk to Our Team</a>
+        </div>
+        <p class="final-cta-footnote">No credit card required &middot; 14-day free trial &middot; Cancel anytime</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo-link" aria-label="Voltcell home">
+            <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#f59e0b"/>
+              <path d="M18 6L10 18h6l-2 8 8-12h-6l2-8z" fill="#1e293b"/>
+            </svg>
+            <span class="logo-text">Voltcell</span>
+          </a>
+          <p class="footer-tagline">Intelligence for every electron. Battery analytics that power the energy transition.</p>
+          <address class="footer-address">
+            <p>hello@voltcell.io</p>
+            <p>San Francisco, CA</p>
+          </address>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Product</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#product">Digital Twin</a></li>
+            <li><a href="#">API Documentation</a></li>
+            <li><a href="#">Integrations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Company</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links" role="list">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">System Status</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Connect</h3>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+            <a href="mailto:hello@voltcell.io" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"/><path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; <span id="footer-year"></span> Voltcell, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hidden SVG icon definitions -->
+  <svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" id="star-defs">
+    <defs>
+      <g id="star">
+        <polygon points="7,0 9.2,5 14,5.7 10.5,9.1 11.4,14 7,11.5 2.6,14 3.5,9.1 0,5.7 4.8,5" fill="#f59e0b"/>
+        <polygon points="23,0 25.2,5 30,5.7 26.5,9.1 27.4,14 23,11.5 18.6,14 19.5,9.1 16,5.7 20.8,5" fill="#f59e0b"/>
+        <polygon points="39,0 41.2,5 46,5.7 42.5,9.1 43.4,14 39,11.5 34.6,14 35.5,9.1 32,5.7 36.8,5" fill="#f59e0b"/>
+        <polygon points="55,0 57.2,5 62,5.7 58.5,9.1 59.4,14 55,11.5 50.6,14 51.5,9.1 48,5.7 52.8,5" fill="#f59e0b"/>
+        <polygon points="71,0 73.2,5 78,5.7 74.5,9.1 75.4,14 71,11.5 66.6,14 67.5,9.1 64,5.7 68.8,5" fill="#f59e0b"/>
+      </g>
+    </defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+</html>

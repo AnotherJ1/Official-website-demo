@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vitalis — Your Personal Longevity Platform | Evidence-Based Health Optimization</title>
+  <meta name="description" content="Vitalis combines advanced biomarker tracking, AI-driven insights, and expert guidance to help you extend your healthspan and live better longer." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://vitalis-health.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vitalis-health.com/" />
+  <meta property="og:title" content="Vitalis — Your Personal Longevity Platform" />
+  <meta property="og:description" content="Extend your healthspan with biomarker tracking, AI insights, and expert guidance." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Vitalis — Your Personal Longevity Platform" />
+  <meta name="twitter:description" content="Extend your healthspan with biomarker tracking, AI insights, and expert guidance." />
+
+  <!-- JSON-LD Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Vitalis",
+    "url": "https://vitalis-health.com",
+    "logo": "https://vitalis-health.com/logo.svg",
+    "description": "A preventive health platform combining biomarker tracking, AI-driven insights, and expert coaching to optimize longevity and healthspan.",
+    "foundingDate": "2024",
+    "sameAs": [
+      "https://twitter.com/vitalishealth",
+      "https://linkedin.com/company/vitalishealth"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Vitalis home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 4C14 4 10 7 10 12c0 5 3 9 8 14l0 0c5-5 8-9 8-14 0-5-4-8-8-8z" fill="#4d7c5a" opacity="0.85"/>
+          <path d="M18 8c-2 0-4 1.6-4 4.5 0 3 2.2 6.2 4 8.5 1.8-2.3 4-5.5 4-8.5 0-2.9-2-4.5-4-4.5z" fill="#d97757" opacity="0.7"/>
+          <circle cx="18" cy="13" r="2" fill="#f6f4ec"/>
+        </svg>
+        <span>Vitalis</span>
+      </a>
+      <nav class="main-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul id="nav-menu" class="nav-menu" role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#waitlist" class="btn btn-primary btn-small">Join Waitlist</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Now in Private Beta</span>
+          <h1 id="hero-title">Take control of how you age.</h1>
+          <p class="hero-sub">Vitalis turns your biomarkers into a personalized longevity roadmap &mdash; helping you extend healthspan, not just lifespan.</p>
+          <div class="hero-actions">
+            <a href="#waitlist" class="btn btn-primary">Get Early Access</a>
+            <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+          </div>
+          <p class="hero-note">No labs required. Connect existing wearables and blood work.</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Heart / biomarker SVG illustration -->
+          <svg class="hero-svg" width="440" height="440" viewBox="0 0 440 440" fill="none">
+            <!-- Outer ring -->
+            <circle cx="220" cy="220" r="200" stroke="#4d7c5a" stroke-width="2" stroke-dasharray="8 8" fill="none" opacity="0.2"/>
+            <circle cx="220" cy="220" r="160" stroke="#4d7c5a" stroke-width="1.5" stroke-dasharray="4 6" fill="none" opacity="0.15"/>
+            <!-- Heart icon -->
+            <g transform="translate(130, 150)">
+              <path d="M90 30c0-30-20-45-40-45-18 0-35 12-45 30C-5-3-18-15-38-15c-28 0-52 22-52 50 0 55 80 105 80 105s80-50 80-105c0-5-1-10-2-15" fill="#d97757" opacity="0.15" stroke="#d97757" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="22" cy="48" r="6" fill="#4d7c5a" opacity="0.6"/>
+              <circle cx="-10" cy="32" r="4" fill="#4d7c5a" opacity="0.4"/>
+              <circle cx="58" cy="52" r="5" fill="#4d7c5a" opacity="0.5"/>
+            </g>
+            <!-- Biomarker dots and connecting lines -->
+            <g stroke="#4d7c5a" stroke-width="1.5" opacity="0.4">
+              <line x1="220" y1="60" x2="220" y2="100"/>
+              <line x1="220" y1="340" x2="220" y2="380"/>
+              <line x1="60" y1="220" x2="100" y2="220"/>
+              <line x1="340" y1="220" x2="380" y2="220"/>
+              <line x1="107" y1="107" x2="135" y2="135"/>
+              <line x1="333" y1="107" x2="305" y2="135"/>
+              <line x1="107" y1="333" x2="135" y2="305"/>
+              <line x1="333" y1="333" x2="305" y2="305"/>
+            </g>
+            <!-- Biomarker dots -->
+            <g fill="#4d7c5a">
+              <circle cx="220" cy="60" r="5" opacity="0.7"/>
+              <circle cx="220" cy="380" r="5" opacity="0.7"/>
+              <circle cx="60" cy="220" r="5" opacity="0.7"/>
+              <circle cx="380" cy="220" r="5" opacity="0.7"/>
+              <circle cx="107" cy="107" r="4" opacity="0.5"/>
+              <circle cx="333" cy="107" r="4" opacity="0.5"/>
+              <circle cx="107" cy="333" r="4" opacity="0.5"/>
+              <circle cx="333" cy="333" r="4" opacity="0.5"/>
+            </g>
+            <!-- Central pulse ring -->
+            <circle cx="220" cy="220" r="35" fill="none" stroke="#d97757" stroke-width="2" opacity="0.3"/>
+            <circle cx="220" cy="220" r="20" fill="none" stroke="#4d7c5a" stroke-width="2.5" opacity="0.5"/>
+            <circle cx="220" cy="220" r="8" fill="#4d7c5a" opacity="0.8"/>
+            <!-- Small data nodes -->
+            <g fill="#d97757" opacity="0.5">
+              <circle cx="170" cy="130" r="3"/>
+              <circle cx="280" cy="160" r="3"/>
+              <circle cx="155" cy="290" r="3"/>
+              <circle cx="300" cy="275" r="3"/>
+            </g>
+            <!-- Tiny pulse connection arcs -->
+            <path d="M170 130 Q200 85 220 60" stroke="#d97757" stroke-width="1" fill="none" opacity="0.3"/>
+            <path d="M280 160 Q300 120 333 107" stroke="#d97757" stroke-width="1" fill="none" opacity="0.3"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Logo bar -->
+    <section class="trust-bar" aria-label="Featured in">
+      <div class="container">
+        <p class="trust-label">Trusted by clinicians and researchers at</p>
+        <div class="logo-strip">
+          <!-- Inline SVG logos -->
+          <span class="logo-item" aria-label="Stanford Medicine">
+            <svg width="110" height="28" viewBox="0 0 110 28" fill="none" aria-hidden="true"><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7a8f80">Stanford</text><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="400" fill="#7a8f80" letter-spacing="1">MED</text></svg>
+          </span>
+          <span class="logo-item" aria-label="Mayo Clinic">
+            <svg width="100" height="28" viewBox="0 0 100 28" fill="none" aria-hidden="true"><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7a8f80">Mayo</text><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="300" fill="#7a8f80">Clinic</text></svg>
+          </span>
+          <span class="logo-item" aria-label="Johns Hopkins">
+            <svg width="120" height="28" viewBox="0 0 120 28" fill="none" aria-hidden="true"><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7a8f80">JOHNS HOPKINS</text></svg>
+          </span>
+          <span class="logo-item" aria-label="Harvard">
+            <svg width="80" height="28" viewBox="0 0 80 28" fill="none" aria-hidden="true"><text x="0" y="22" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#7a8f80" font-style="italic">Harvard</text></svg>
+          </span>
+          <span class="logo-item" aria-label="Cell Journal">
+            <svg width="90" height="28" viewBox="0 0 90 28" fill="none" aria-hidden="true"><text x="0" y="22" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#7a8f80">Cell</text></svg>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-secondary">What You Get</span>
+          <h2 id="features-title">Everything you need to age on your terms.</h2>
+          <p class="section-desc">Vitalis brings together the pillars of longevity science into one elegant platform.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M12 20h4l3-8 4 16 3-8h4" stroke="#4d7c5a" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <h3>Biomarker Tracking</h3>
+            <p>Connect your wearables, lab results, and symptoms in one dashboard. Track over 90 biomarkers including blood panels, HRV, sleep quality, and inflammation markers.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M14 26l6-12 6 12" stroke="#4d7c5a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M17 22h6" stroke="#4d7c5a" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <h3>AI-Powered Insights</h3>
+            <p>Our models analyze trends across your biomarkers, flag deviations, and recommend evidence-based interventions tailored to your biology and goals.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M16 14v12M20 14v12M24 14v12" stroke="#4d7c5a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <rect x="12" y="10" width="16" height="20" rx="2" stroke="#d97757" stroke-width="1.5" fill="none"/>
+              </svg>
+            </div>
+            <h3>Personalized Protocols</h3>
+            <p>Receive custom nutrition, exercise, sleep, and supplementation protocols built from your biomarker profile and the latest peer-reviewed longevity research.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M14 14h12v12H14z" stroke="#4d7c5a" stroke-width="1.5" fill="none"/>
+                <path d="M18 18h4v4h-4z" fill="#4d7c5a" opacity="0.4"/>
+                <path d="M26 8l4 4" stroke="#d97757" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Longevity Score</h3>
+            <p>A single, science-backed score that synthesizes your biological age, lifestyle factors, and risk profile. Track improvements month over month with actionable steps.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <circle cx="16" cy="16" r="3" fill="#4d7c5a" opacity="0.5"/>
+                <circle cx="26" cy="14" r="2" fill="#d97757" opacity="0.5"/>
+                <circle cx="18" cy="26" r="2.5" fill="#4d7c5a" opacity="0.4"/>
+                <path d="M16 19l4-2 2 4 4-2" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <h3>Expert Coaching</h3>
+            <p>Optional one-on-one sessions with certified longevity coaches and functional medicine practitioners who review your data and guide your protocol adjustments.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="20" r="18" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M26 12l-8 16h-4l8-16z" stroke="#4d7c5a" stroke-width="1.5" fill="none"/>
+                <circle cx="18" cy="18" r="2" fill="#4d7c5a" opacity="0.4"/>
+                <circle cx="24" cy="22" r="2" fill="#d97757" opacity="0.4"/>
+                <path d="M12 28l4-4" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Community &amp; Accountability</h3>
+            <p>Join small cohorts of peers on similar longevity journeys. Share progress, exchange insights, and stay motivated with structured check-ins and challenges.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-it-works" id="how-it-works" aria-labelledby="hiw-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-secondary">Your Journey</span>
+          <h2 id="hiw-title">How Vitalis works.</h2>
+          <p class="section-desc">Three simple steps to start extending your healthspan.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <rect x="6" y="8" width="24" height="20" rx="3" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <circle cx="18" cy="22" r="4" stroke="#d97757" stroke-width="1.5" fill="none"/>
+                <path d="M12 14h12" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M12 18h4" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Connect Your Data</h3>
+            <p>Sync your Apple Health, Oura Ring, Continuous Glucose Monitor, or any lab result portal. Vitalis supports 30+ devices and services.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="12" r="6" stroke="#4d7c5a" stroke-width="2" fill="none"/>
+                <path d="M18 22v8M14 28h8" stroke="#d97757" stroke-width="2" stroke-linecap="round"/>
+                <path d="M27 7l2 2-2 2" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M9 7l-2 2 2 2" stroke="#4d7c5a" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Get Your Analysis</h3>
+            <p>Our AI processes your biomarkers against a database of 10,000+ clinical studies to produce a comprehensive longevity assessment and biological age estimate.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <path d="M10 26l8-16 8 16" stroke="#4d7c5a" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <path d="M14 20h8" stroke="#d97757" stroke-width="2" stroke-linecap="round" fill="none"/>
+                <circle cx="18" cy="8" r="2" fill="#4d7c5a" opacity="0.4"/>
+                <circle cx="28" cy="14" r="1.5" fill="#4d7c5a" opacity="0.3"/>
+                <circle cx="8" cy="14" r="1.5" fill="#4d7c5a" opacity="0.3"/>
+              </svg>
+            </div>
+            <h3>Act &amp; Improve</h3>
+            <p>Follow your personalized protocol, track changes in real-time, and watch your Longevity Score rise. Adjust as your body evolves.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Deep-Dive -->
+    <section class="section deep-dive" id="deep-dive" aria-labelledby="dive-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-secondary">Deep Dive</span>
+          <h2 id="dive-title">Built on science. Powered by you.</h2>
+          <p class="section-desc">Every feature of Vitalis is designed around one question: what actually moves the needle on healthspan?</p>
+        </div>
+        <div class="dive-grid">
+          <div class="dive-visual reveal" aria-hidden="true">
+            <svg width="420" height="350" viewBox="0 0 420 350" fill="none" class="dive-svg">
+              <!-- Dashboard mockup frame -->
+              <rect x="40" y="20" width="340" height="310" rx="16" fill="#f6f4ec" stroke="#4d7c5a" stroke-width="2" opacity="0.9"/>
+              <!-- Sidebar -->
+              <rect x="55" y="40" width="90" height="270" rx="8" fill="#4d7c5a" opacity="0.08"/>
+              <!-- Sidebar items -->
+              <rect x="65" y="55" width="70" height="6" rx="3" fill="#4d7c5a" opacity="0.3"/>
+              <rect x="65" y="72" width="50" height="4" rx="2" fill="#4d7c5a" opacity="0.15"/>
+              <rect x="65" y="95" width="70" height="6" rx="3" fill="#4d7c5a" opacity="0.3"/>
+              <rect x="65" y="112" width="50" height="4" rx="2" fill="#4d7c5a" opacity="0.15"/>
+              <rect x="65" y="135" width="70" height="6" rx="3" fill="#d97757" opacity="0.4"/>
+              <rect x="65" y="152" width="50" height="4" rx="2" fill="#d97757" opacity="0.2"/>
+              <!-- Main panel -->
+              <rect x="160" y="40" width="205" height="130" rx="8" fill="#4d7c5a" opacity="0.06"/>
+              <!-- Score circle in deep-dive -->
+              <circle cx="240" cy="80" r="22" fill="none" stroke="#4d7c5a" stroke-width="3" opacity="0.3"/>
+              <path d="M240 58 A22 22 0 0 1 258 85" stroke="#4d7c5a" stroke-width="3" stroke-linecap="round"/>
+              <text x="240" y="85" text-anchor="middle" font-family="system-ui" font-size="10" font-weight="bold" fill="#22302a">78</text>
+              <!-- Score label -->
+              <rect x="224" y="106" width="32" height="4" rx="2" fill="#7a8f80" opacity="0.5"/>
+              <!-- Trend bar charts -->
+              <rect x="190" y="120" width="12" height="30" rx="2" fill="#4d7c5a" opacity="0.3"/>
+              <rect x="208" y="130" width="12" height="20" rx="2" fill="#4d7c5a" opacity="0.4"/>
+              <rect x="226" y="111" width="12" height="39" rx="2" fill="#4d7c5a" opacity="0.5"/>
+              <rect x="244" y="125" width="12" height="25" rx="2" fill="#d97757" opacity="0.4"/>
+              <rect x="262" y="115" width="12" height="35" rx="2" fill="#4d7c5a" opacity="0.35"/>
+              <rect x="280" y="120" width="12" height="30" rx="2" fill="#4d7c5a" opacity="0.3"/>
+              <!-- Lower panel - biomarker cards -->
+              <rect x="160" y="185" width="100" height="70" rx="8" fill="#4d7c5a" opacity="0.05"/>
+              <rect x="170" y="195" width="25" height="16" rx="3" fill="#4d7c5a" opacity="0.15"/>
+              <rect x="170" y="216" width="80" height="4" rx="2" fill="#7a8f80" opacity="0.4"/>
+              <rect x="170" y="226" width="60" height="4" rx="2" fill="#7a8f80" opacity="0.25"/>
+              <rect x="170" y="240" width="40" height="4" rx="2" fill="#d97757" opacity="0.3"/>
+              <rect x="275" y="185" width="90" height="70" rx="8" fill="#4d7c5a" opacity="0.05"/>
+              <rect x="285" y="195" width="25" height="16" rx="3" fill="#d97757" opacity="0.2"/>
+              <rect x="285" y="216" width="70" height="4" rx="2" fill="#7a8f80" opacity="0.4"/>
+              <rect x="285" y="226" width="50" height="4" rx="2" fill="#7a8f80" opacity="0.25"/>
+              <rect x="285" y="240" width="40" height="4" rx="2" fill="#4d7c5a" opacity="0.35"/>
+              <!-- Bottom insight bar -->
+              <rect x="160" y="270" width="205" height="25" rx="6" fill="#d97757" opacity="0.1"/>
+              <rect x="170" y="279" width="140" height="4" rx="2" fill="#d97757" opacity="0.3"/>
+              <circle cx="340" cy="282" r="3" fill="#d97757" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="dive-content reveal">
+            <ul class="dive-list" role="list">
+              <li>
+                <strong>Biomarker Lab</strong>
+                <span>Upload any blood panel &ndash; Vitalis extracts 90+ markers, flags out-of-range values, and tracks trends over time with percentile comparisons against your demographic.</span>
+              </li>
+              <li>
+                <strong>Intervention Engine</strong>
+                <span>When a biomarker drifts, our engine suggests targeted interventions &mdash; a specific food, supplement, sleep protocol, or exercise modality &mdash; backed by the strength of the underlying evidence.</span>
+              </li>
+              <li>
+                <strong>Longevity Score v2</strong>
+                <span>Our composite index weighs metabolic health, cardiovascular risk, inflammation, cellular repair markers, and lifestyle inputs into a single, meaningful metric you can act on.</span>
+              </li>
+              <li>
+                <strong>Weekly Briefing</strong>
+                <span>A plain-language summary of what changed in your biology this week, what it means, and the one or two adjustments that would move the needle most.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Metrics -->
+    <section class="section stats" id="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 id="stats-title" class="sr-only">Platform Statistics</h2>
+        <div class="stats-grid">
+          <div class="stat-card reveal">
+            <span class="stat-value" data-count="94">0</span>
+            <span class="stat-unit">biomarkers tracked</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-value" data-count="10250">0</span>
+            <span class="stat-unit">studies referenced</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-value" data-count="3400">0</span>
+            <span class="stat-unit">beta members</span>
+          </div>
+          <div class="stat-card reveal">
+            <span class="stat-value" data-count="4.7">0</span>
+            <span class="stat-unit">avg score improvement (points)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-secondary">Real Results</span>
+          <h2 id="testimonials-title">What our beta members say.</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+            </div>
+            <p class="testimonial-text">&ldquo;I dropped my biological age by 3.2 years in six months. The personalized protocols made me realize how much of &lsquo;aging&rsquo; is actually just misaligned habits.&rdquo;</p>
+            <footer class="testimonial-author">
+              <cite>Dr. Sarah Chen</cite>
+              <span>Internal Medicine, Beta Member since 2024</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+            </div>
+            <p class="testimonial-text">&ldquo;Finally, a platform that treats aging as a modifiable variable. The biomarker dashboard alone changed how I counsel my patients.&rdquo;</p>
+            <footer class="testimonial-author">
+              <cite>Marcus Okonkwo</cite>
+              <span>Functional Medicine Practitioner</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#d97757" aria-hidden="true"><path d="M8 1l1.8 5.5H15l-4.8 3.4L11.8 15 8 11.3 4.2 15l1.6-5.1L1 6.5h5.2z"/></svg>
+            </div>
+            <p class="testimonial-text">&ldquo;The weekly briefings are eerily accurate. Vitalis flagged a vitamin D deficiency from my HRV trends three weeks before my blood test confirmed it.&rdquo;</p>
+            <footer class="testimonial-author">
+              <cite>Elena Torres</cite>
+              <span>Biohacker &amp; Software Engineer</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-secondary">Pricing</span>
+          <h2 id="pricing-title">Start where you are. Upgrade as you grow.</h2>
+          <p class="section-desc">Every plan includes a 14-day free trial. No credit card required to start.</p>
+        </div>
+        <div class="pricing-grid">
+          <div class="pricing-card reveal">
+            <h3 class="pricing-name">Essentials</h3>
+            <div class="pricing-price"><span class="price-value">$29</span><span class="price-interval">/month</span></div>
+            <p class="pricing-desc">For individuals beginning their longevity journey.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Dashboard &amp; biomarker tracking
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Monthly AI insights report
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Longevity Score tracking
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Connect up to 3 devices
+              </li>
+            </ul>
+            <a href="#waitlist" class="btn btn-outline btn-full">Get Started</a>
+          </div>
+          <div class="pricing-card pricing-card--featured reveal" aria-label="Most popular plan">
+            <span class="pricing-badge">Most Popular</span>
+            <h3 class="pricing-name">Pro</h3>
+            <div class="pricing-price"><span class="price-value">$59</span><span class="price-interval">/month</span></div>
+            <p class="pricing-desc">For those ready to optimize across every system.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Everything in Essentials
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Weekly AI insights &amp; recommendations
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Personalized protocols
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Unlimited device connections
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Community cohort access
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                One expert coaching call / quarter
+              </li>
+            </ul>
+            <a href="#waitlist" class="btn btn-primary btn-full">Start Free Trial</a>
+          </div>
+          <div class="pricing-card reveal">
+            <h3 class="pricing-name">Enterprise</h3>
+            <div class="pricing-price"><span class="price-value">Custom</span></div>
+            <p class="pricing-desc">For clinics, research groups, and corporate wellness.</p>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Everything in Pro
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                White-label dashboard
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                API access &amp; data export
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Dedicated account manager
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#4d7c5a" aria-hidden="true"><circle cx="8" cy="8" r="4"/></svg>
+                Custom protocol development
+              </li>
+            </ul>
+            <a href="#waitlist" class="btn btn-outline btn-full">Contact Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="badge badge-secondary">Questions</span>
+          <h2 id="faq-title">Frequently asked questions.</h2>
+        </div>
+        <dl class="faq-list" role="list">
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" aria-expanded="false" aria-controls="faq1-answer" id="faq1-btn">
+                <span>How is Vitalis different from my Apple Health or Google Fit?</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="faq-icon">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </dt>
+            <dd id="faq1-answer" role="region" aria-labelledby="faq1-btn" hidden>
+              <p>Those are data aggregators &mdash; they store numbers. Vitalis is an analysis and action platform. We interpret what your biomarkers mean in the context of aging science, surface what&rsquo;s drifting, and tell you exactly what to do about it with evidence-ranked recommendations.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" aria-expanded="false" aria-controls="faq2-answer" id="faq2-btn">
+                <span>Do I need lab tests to get started?</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="faq-icon">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </dt>
+            <dd id="faq2-answer" role="region" aria-labelledby="faq2-btn" hidden>
+              <p>Not at all. You can start by connecting a wearable (Oura, Apple Watch, Whoop, etc.) and get meaningful insights immediately. When you&rsquo;re ready, you can upload existing blood work or order a panel through our partner labs for a deeper analysis.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" aria-expanded="false" aria-controls="faq3-answer" id="faq3-btn">
+                <span>How is my health data protected?</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="faq-icon">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </dt>
+            <dd id="faq3-answer" role="region" aria-labelledby="faq3-btn" hidden>
+              <p>Vitalis is HIPAA-compliant and uses end-to-end encryption for all health data. We never sell your data to third parties, and you can export or delete everything at any time. Your biomarkers belong to you.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" aria-expanded="false" aria-controls="faq4-answer" id="faq4-btn">
+                <span>Can I use Vitalis with my doctor?</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="faq-icon">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </dt>
+            <dd id="faq4-answer" role="region" aria-labelledby="faq4-btn" hidden>
+              <p>Absolutely. Vitalis produces PDF-ready reports you can share with your primary care provider. Many of our Pro members bring their monthly briefings to appointments for more productive conversations about prevention.</p>
+            </dd>
+          </div>
+          <div class="faq-item">
+            <dt>
+              <button class="faq-question" aria-expanded="false" aria-controls="faq5-answer" id="faq5-btn">
+                <span>What happens after the free trial?</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="faq-icon">
+                  <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </button>
+            </dt>
+            <dd id="faq5-answer" role="region" aria-labelledby="faq5-btn" hidden>
+              <p>Your trial includes full access to the plan you selected. No credit card was required to start, so nothing is charged automatically. If you&rsquo;d like to continue, just enter your payment details before the trial ends. If you don&rsquo;t, your data stays safe and accessible if you resubscribe.</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Final CTA Band -->
+    <section class="section cta-band" id="waitlist" aria-labelledby="cta-title">
+      <div class="container container-narrow">
+        <div class="cta-card">
+          <h2 id="cta-title">Ready to change how you age?</h2>
+          <p>Join thousands of early adopters taking control of their healthspan. Private beta access is open &mdash; spots are limited.</p>
+          <form class="cta-form" novalidate>
+            <label for="cta-email" class="sr-only">Email address</label>
+            <input type="email" id="cta-email" placeholder="Enter your email" required autocomplete="email" />
+            <button type="submit" class="btn btn-primary">Get Early Access</button>
+          </form>
+          <p class="cta-note">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="Vitalis home">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 4C14 4 10 7 10 12c0 5 3 9 8 14l0 0c5-5 8-9 8-14 0-5-4-8-8-8z" fill="#4d7c5a" opacity="0.85"/>
+              <path d="M18 8c-2 0-4 1.6-4 4.5 0 3 2.2 6.2 4 8.5 1.8-2.3 4-5.5 4-8.5 0-2.9-2-4.5-4-4.5z" fill="#d97757" opacity="0.7"/>
+              <circle cx="18" cy="13" r="2" fill="#f6f4ec"/>
+            </svg>
+            <span>Vitalis</span>
+          </a>
+          <p class="footer-tagline">Extend your healthspan. Live better longer.</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Platform</h3>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#deep-dive">Deep Dive</a></li>
+            <li><a href="#waitlist">Beta Access</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Company</h3>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Support</h3>
+          <ul role="list">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-social">
+          <h3 class="footer-heading">Connect</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Twitter / X">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M15.3 2h2.8l-6.1 7 7.2 9.5H13l-4.5-5.9L3.2 18.5H.4l6.7-7.6L.4 2h5.7l4.1 5.4L15.3 2z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="16" height="16" rx="3" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <path d="M6 8.5v5.5M6 6v.5M9 14V9.5M13 14v-2.5a2 2 0 0 0-4 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <circle cx="10" cy="10" r="3.5" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                <circle cx="14.5" cy="5.5" r="1" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> Vitalis Health, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

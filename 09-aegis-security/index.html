@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aegis — AI-Powered Cyber Threat Detection & Autonomous Response</title>
+  <meta name="description" content="Aegis combines behavioral AI with autonomous response to detect and neutralize cyber threats in real-time. 99.7% detection rate, sub-2-second response. Enterprise-grade." />
+  <link rel="canonical" href="https://aegissecurity.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Aegis — AI-Powered Threat Detection & Response" />
+  <meta property="og:description" content="See threats before they strike. Real-time AI detection and autonomous response for modern enterprises." />
+  <meta property="og:url" content="https://aegissecurity.io/" />
+  <meta property="og:site_name" content="Aegis Security" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Aegis — AI-Powered Threat Detection & Response" />
+  <meta name="twitter:description" content="See threats before they strike. Real-time AI detection and autonomous response." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Aegis Security",
+    "url": "https://aegissecurity.io/",
+    "description": "AI-powered cybersecurity threat detection and autonomous response platform.",
+    "foundingDate": "2023",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-555-AEGIS",
+      "contactType": "sales",
+      "email": "hello@aegissecurity.io"
+    },
+    "sameAs": [
+      "https://linkedin.com/company/aegissecurity",
+      "https://twitter.com/aegissecurity"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== SKIP LINK ===== -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== STICKY HEADER ===== -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="Aegis home">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M16 2L4 8v6c0 8.5 5 16.5 12 18 7-1.5 12-9.5 12-18V8L16 2z" fill="var(--color-primary)" />
+          <path d="M12 16l3 3 5-6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+        </svg>
+        <span class="logo-text">Aegis</span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#threat-timeline" class="nav-link">Deep Dive</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#demo" class="btn btn-primary">Request Demo</a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-label="Toggle navigation menu" aria-controls="main-nav">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero section" aria-label="Hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Now Available — Aegis v2.0</span>
+          <h1 class="hero-title">See Threats Before <span class="text-gradient">They Strike</span></h1>
+          <p class="hero-subtitle">Aegis combines behavioral AI with autonomous response to detect and neutralize cyber threats in real-time — before they become breaches. No alert fatigue. Just precision.</p>
+          <div class="hero-actions">
+            <a href="#demo" class="btn btn-primary btn-lg">Request Demo</a>
+            <a href="#threat-timeline" class="btn btn-outline btn-lg">See It in Action</a>
+          </div>
+          <p class="hero-meta">Trusted by security teams at 50+ enterprises &middot; SOC 2 &middot; ISO 27001</p>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Aegis shield with active threat-detection radar">
+          <div class="shield-container">
+            <svg class="shield-svg" width="340" height="380" viewBox="0 0 340 380" fill="none" aria-hidden="true">
+              <!-- Radar rings -->
+              <circle cx="170" cy="190" r="140" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.12" fill="none" />
+              <circle cx="170" cy="190" r="110" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.15" fill="none" />
+              <circle cx="170" cy="190" r="80" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.2" fill="none" />
+              <circle cx="170" cy="190" r="50" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.25" fill="none" />
+              <!-- Radar sweep (animated via CSS) -->
+              <path class="radar-sweep" d="M170 190 L170 50 A140 140 0 0 1 310 190 Z" fill="var(--color-primary)" opacity="0.04" />
+              <!-- Grid lines -->
+              <line x1="30" y1="190" x2="310" y2="190" stroke="var(--color-primary)" stroke-width="0.3" opacity="0.08" />
+              <line x1="170" y1="50" x2="170" y2="330" stroke="var(--color-primary)" stroke-width="0.3" opacity="0.08" />
+              <!-- Threat blips -->
+              <circle class="blip blip-1" cx="120" cy="130" r="4" fill="var(--color-accent)" opacity="0.8" />
+              <circle class="blip blip-2" cx="230" cy="160" r="3" fill="var(--color-accent)" opacity="0.6" />
+              <circle class="blip blip-3" cx="150" cy="250" r="2.5" fill="var(--color-accent)" opacity="0.5" />
+              <circle class="blip blip-4" cx="200" cy="100" r="3.5" fill="var(--color-primary)" opacity="0.7" />
+              <!-- Shield -->
+              <path d="M170 30 L290 78 v105 c0 72-50 140-120 157 c-70-17-120-85-120-157 V78 L170 30Z" stroke="var(--color-primary)" stroke-width="2" fill="url(#shieldGrad)" opacity="0.6" />
+              <path d="M170 30 L290 78 v105 c0 72-50 140-120 157 c-70-17-120-85-120-157 V78 L170 30Z" stroke="var(--color-primary)" stroke-width="1" fill="none" opacity="0.3" />
+              <!-- Check inside shield -->
+              <path d="M145 160 l18 20 l30-40" stroke="var(--color-accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              <defs>
+                <linearGradient id="shieldGrad" x1="170" y1="30" x2="170" y2="340">
+                  <stop offset="0%" stop-color="var(--color-primary)" stop-opacity="0.08" />
+                  <stop offset="100%" stop-color="var(--color-primary)" stop-opacity="0" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST BAR ===== -->
+    <section class="trust-bar section" aria-label="Trusted by industry leaders">
+      <div class="container">
+        <p class="trust-label">Trusted by security teams at</p>
+        <div class="trust-logos">
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="SecureCorp"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">SECURECORP</text></svg>
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="DataVault"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">DATAVAULT</text></svg>
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="NetGuard"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">NETGUARD</text></svg>
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="CloudShield"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">CLOUDSHIELD</text></svg>
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="InfoTrust"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">INFOTRUST</text></svg>
+          <svg class="trust-logo" viewBox="0 0 120 30" aria-label="CyberEdge"><rect width="120" height="30" rx="4" fill="var(--color-border)" opacity="0.3"/><text x="60" y="19" text-anchor="middle" fill="var(--color-text-muted)" font-size="11" font-weight="600" letter-spacing="1" font-family="system-ui">CYBEREDGE</text></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="features-title" class="section-title">Purpose-Built for <span class="text-gradient">Modern Defense</span></h2>
+          <p class="section-desc">Every capability engineered from the ground up to stop threats at machine speed.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="var(--color-primary)" stroke-width="1.5"/><circle cx="20" cy="20" r="8" stroke="var(--color-accent)" stroke-width="1.5"/><circle cx="20" cy="20" r="3" fill="var(--color-primary)"/></svg>
+            </div>
+            <h3 class="feature-title">Real-Time Detection</h3>
+            <p class="feature-text">ML models analyze over 10 million events per second across network, endpoint, cloud, and identity layers to surface threats with surgical precision.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 6L34 14v6c0 8-5.6 15.6-14 18-8.4-2.4-14-10-14-18v-6L20 6z" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><path d="M16 20l3 3 5-6" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-title">Autonomous Response</h3>
+            <p class="feature-text">Predefined playbooks execute instantly when threats are confirmed — isolate endpoints, block IPs, revoke sessions, and contain breaches in under two seconds.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M12 20c0-4.4 3.6-8 8-8s8 3.6 8 8-3.6 8-8 8" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><path d="M12 28l-4 4" stroke="var(--color-accent)" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="3" fill="var(--color-primary)"/></svg>
+            </div>
+            <h3 class="feature-title">Behavioral AI Engine</h3>
+            <p class="feature-text">Deep learning models establish baselines for every user, device, and service. Any deviation — no matter how subtle — triggers an immediate investigation.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="12" r="4" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><circle cx="12" cy="28" r="4" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><circle cx="28" cy="28" r="4" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><line x1="20" y1="16" x2="16" y2="24" stroke="var(--color-accent)" stroke-width="1.5"/><line x1="20" y1="16" x2="24" y2="24" stroke="var(--color-accent)" stroke-width="1.5"/></svg>
+            </div>
+            <h3 class="feature-title">Zero-Trust Integration</h3>
+            <p class="feature-text">Native connectors for Okta, Azure AD, CrowdStrike, Palo Alto, and 200+ other tools. Deploy alongside any zero-trust architecture in hours, not weeks.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 8h24v16c0 6.6-5.4 12-12 12S8 30.6 8 24V8z" stroke="var(--color-primary)" stroke-width="1.5" fill="none"/><path d="M16 18l3 3 5-6" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-title">Threat Intelligence</h3>
+            <p class="feature-text">Continuously updated global threat feed correlates IoCs from MITRE ATT&amp;CK, VirusTotal, and proprietary honeynets to catch emerging campaigns early.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 12h24M8 20h24M8 28h24" stroke="var(--color-primary)" stroke-width="1.5" stroke-linecap="round"/><circle cx="30" cy="12" r="3" fill="var(--color-accent)"/><circle cx="18" cy="20" r="3" fill="var(--color-accent)"/><circle cx="26" cy="28" r="3" fill="var(--color-accent)"/></svg>
+            </div>
+            <h3 class="feature-title">Automated Forensics</h3>
+            <p class="feature-text">Full chain-of-custody evidence collection with tamper-proof audit logs. Export compliant reports for SOC 2, HIPAA, PCI DSS, and GDPR in one click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="how-it-works section" id="how-it-works" aria-labelledby="hiw-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="hiw-title" class="section-title">From Data Stream to <span class="text-gradient">Neutralized Threat</span></h2>
+          <p class="section-desc">Four stages. Sub-second each. Fully autonomous by default.</p>
+        </div>
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">1</div>
+            <div class="step-content">
+              <h3 class="step-title">Ingest</h3>
+              <p class="step-text">Connect any source — SIEM logs, network flow data, cloud trails, endpoint telemetry, identity provider events. Aegis normalizes everything into a unified schema.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"><svg width="24" height="40" viewBox="0 0 24 40"><line x1="12" y1="0" x2="12" y2="40" stroke="var(--color-primary)" stroke-width="1.5" opacity="0.3"/><polygon points="12,38 8,30 16,30" fill="var(--color-primary)" opacity="0.5"/></svg></div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">2</div>
+            <div class="step-content">
+              <h3 class="step-title">Analyze</h3>
+              <p class="step-text">Proprietary ML models process every event in real-time — behavioral baselines, anomaly scoring, kill-chain mapping, and live correlation against global threat feeds.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"><svg width="24" height="40" viewBox="0 0 24 40"><line x1="12" y1="0" x2="12" y2="40" stroke="var(--color-primary)" stroke-width="1.5" opacity="0.3"/><polygon points="12,38 8,30 16,30" fill="var(--color-primary)" opacity="0.5"/></svg></div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">3</div>
+            <div class="step-content">
+              <h3 class="step-title">Detect</h3>
+              <p class="step-text">Known threats match in under 100ms. Unknown threats — zero-days, living-off-the-land, insider abuse — are caught by behavioral drift analysis with 99.7% accuracy.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true"><svg width="24" height="40" viewBox="0 0 24 40"><line x1="12" y1="0" x2="12" y2="40" stroke="var(--color-primary)" stroke-width="1.5" opacity="0.3"/><polygon points="12,38 8,30 16,30" fill="var(--color-primary)" opacity="0.5"/></svg></div>
+          <div class="step reveal">
+            <div class="step-number" aria-hidden="true">4</div>
+            <div class="step-content">
+              <h3 class="step-title">Respond</h3>
+              <p class="step-text">Autonomous playbooks execute immediately — isolate, contain, eradicate, and recover. Human-in-the-loop mode available. Average response time: 1.8 seconds.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== THREAT TIMELINE / DEEP DIVE ===== -->
+    <section class="threat-timeline section" id="threat-timeline" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="timeline-title" class="section-title">Real Incident. <span class="text-gradient">18 Seconds.</span></h2>
+          <p class="section-desc">Watch Aegis detect, contain, and neutralize a credential-theft attack in real-time. No human intervention required.</p>
+        </div>
+        <div class="timeline" role="list" aria-label="Threat response timeline">
+          <div class="timeline-event alert-critical reveal">
+            <div class="timeline-time">14:32:03</div>
+            <div class="timeline-badge badge-critical">CRITICAL</div>
+            <div class="timeline-body">
+              <strong>Lateral movement detected</strong> — anomalous RDP connection from workstation WKS-442 to domain controller DC-01. Source user <var>j.doe</var> has no historical pattern of administrative access.
+            </div>
+          </div>
+          <div class="timeline-event alert-high reveal">
+            <div class="timeline-time">14:32:05</div>
+            <div class="timeline-badge badge-high">HIGH</div>
+            <div class="timeline-body">
+              <strong>Endpoint isolation triggered</strong> — Aegis autonomous playbook <var>CRED-THEFT-CONTAIN v3.2</var> executed. WKS-442 quarantined from all network segments except forensic VLAN.
+            </div>
+          </div>
+          <div class="timeline-event alert-high reveal">
+            <div class="timeline-time">14:32:08</div>
+            <div class="timeline-badge badge-high">HIGH</div>
+            <div class="timeline-body">
+              <strong>Behavioral analysis complete</strong> — credential theft confirmed. LSASS memory dumped via <var>Mimikatz-like</var> technique. Process tree: <var>powershell.exe → rundll32.exe → svchost.exe</var>.
+            </div>
+          </div>
+          <div class="timeline-event alert-medium reveal">
+            <div class="timeline-time">14:32:12</div>
+            <div class="timeline-badge badge-medium">MEDIUM</div>
+            <div class="timeline-body">
+              <strong>Automated containment playbook</strong> — all sessions for <var>j.doe</var> revoked across 14 services. Kerberos TGT invalidated. Conditional access policy enforced to block all further authentication.
+            </div>
+          </div>
+          <div class="timeline-event alert-info reveal">
+            <div class="timeline-time">14:32:15</div>
+            <div class="timeline-badge badge-info">INFO</div>
+            <div class="timeline-body">
+              <strong>Forensic capture initiated</strong> — full memory dump, event log snapshot, network flow records, and process ancestry recorded with cryptographic chain-of-custody hashes.
+            </div>
+          </div>
+          <div class="timeline-event alert-success reveal">
+            <div class="timeline-time">14:32:21</div>
+            <div class="timeline-badge badge-success">RESOLVED</div>
+            <div class="timeline-body">
+              <strong>Threat neutralized</strong> — total dwell time: 0.8 seconds from detection to containment. Full incident report generated and routed to <var>CISO dashboard</var>. Notification sent to Slack, PagerDuty, and email.
+            </div>
+          </div>
+        </div>
+        <div class="timeline-cta">
+          <p class="timeline-summary">Total autonomous response time: <strong>18 seconds</strong> from first detection to full remediation. Zero tickets. Zero human cues. Zero misses.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ALERT CARDS / METRICS ===== -->
+    <section class="metrics section" aria-labelledby="metrics-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="metrics-title" class="section-title">Built for <span class="text-gradient">Speed &amp; Precision</span></h2>
+          <p class="section-desc">Numbers that earned the trust of 50+ enterprise security teams.</p>
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="99.7">0.0</div>
+            <div class="metric-suffix">%</div>
+            <h3 class="metric-label">Detection Rate</h3>
+            <p class="metric-desc">Third-party tested against 12,000+ attack variants including zero-day simulations</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="1.8">0.0</div>
+            <div class="metric-suffix">s</div>
+            <h3 class="metric-label">Mean Response Time</h3>
+            <p class="metric-desc">From detection to autonomous containment action — measured across 140,000+ real incidents</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="12400">0</div>
+            <div class="metric-suffix">+</div>
+            <h3 class="metric-label">Threats Analyzed Daily</h3>
+            <p class="metric-desc">Every event correlated against 200M+ threat intelligence indicators globally</p>
+          </div>
+          <div class="metric-card reveal">
+            <div class="metric-value" data-target="0">0</div>
+            <div class="metric-suffix"></div>
+            <h3 class="metric-label">Missed Breaches</h3>
+            <p class="metric-desc">Zero production breaches across all deployments since our launch in 2023</p>
+          </div>
+        </div>
+        <!-- High-contrast alert cards -->
+        <div class="alert-cards-grid">
+          <div class="alert-card alert-card-critical reveal">
+            <span class="alert-severity">Critical Severity</span>
+            <h4 class="alert-card-title">Ransomware Campaign Detected</h4>
+            <p class="alert-card-text">BlackCat/ALPHV variant using compromised VPN credentials. Aegis blocked encryption on 340 endpoints within 1.2 seconds of first file write.</p>
+            <span class="alert-card-meta">Autonomous response: 1.2s &middot; Containment: Full</span>
+          </div>
+          <div class="alert-card alert-card-high reveal">
+            <span class="alert-severity">High Severity</span>
+            <h4 class="alert-card-title">Supply Chain Compromise</h4>
+            <p class="alert-card-text">Trojanized dependency in CI/CD pipeline. Aegis identified the behavioral anomaly, rolled back the deployment, and flagged all artifacts in 2.7 seconds.</p>
+            <span class="alert-card-meta">Autonomous response: 2.7s &middot; Containment: Full</span>
+          </div>
+          <div class="alert-card alert-card-medium reveal">
+            <span class="alert-severity">Medium Severity</span>
+            <h4 class="alert-card-title">Insider Data Exfiltration</h4>
+            <p class="alert-card-text">Employee accessing 2,300+ records outside normal pattern. Aegis flagged the anomaly, restricted database access, and alerted the security team in real-time.</p>
+            <span class="alert-card-meta">Autonomous response: 4.1s &middot; Containment: Partial (team notified)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="testimonials-title" class="section-title">Trusted by Security <span class="text-gradient">Leaders</span></h2>
+          <p class="section-desc">Hear from the teams who run Aegis on the front lines.</p>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+            </div>
+            <p class="testimonial-text">"Aegis caught a zero-day that our legacy SIEM completely missed. The autonomous response contained it in under three seconds — before our senior analyst even opened the ticket."</p>
+            <footer class="testimonial-author">
+              <cite>Sarah Chen</cite>
+              <span>CISO, FinSecure</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+            </div>
+            <p class="testimonial-text">"We went from alert fatigue to true confidence. Aegis handles 94% of incidents without human intervention. My team can finally focus on strategic work instead of triage."</p>
+            <footer class="testimonial-author">
+              <cite>Marcus Rivera</cite>
+              <span>VP Security, DataStream</span>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-accent)"><polygon points="8,1 10.5,5.5 15,6.2 11.5,9.8 12.5,14.5 8,12 3.5,14.5 4.5,9.8 1,6.2 5.5,5.5" /></svg>
+            </div>
+            <p class="testimonial-text">"In regulated industries, speed means everything. Aegis's automated forensics saved us weeks of manual evidence collection for our SOC 2 audit. The chain-of-custody reporting is gold."</p>
+            <footer class="testimonial-author">
+              <cite>Dr. Amara Okafor</cite>
+              <span>CISO, HealthBridge</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="pricing-title" class="section-title">Pricing That <span class="text-gradient">Scales With You</span></h2>
+          <p class="section-desc">Transparent, usage-based pricing. No hidden fees. Enterprise-grade support on every plan.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal" aria-label="Starter plan">
+            <h3 class="pricing-plan">Starter</h3>
+            <div class="pricing-amount"><span class="currency">$</span>2,500<span class="period">/mo</span></div>
+            <p class="pricing-desc">Core threat detection for small security teams</p>
+            <ul class="pricing-features" role="list">
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Real-time threat detection</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> 10M events / month</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Email alerting</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Dashboard &amp; reporting</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Community support</li>
+            </ul>
+            <a href="#demo" class="btn btn-outline pricing-btn">Get Started</a>
+          </article>
+          <article class="pricing-card pricing-card-featured reveal" aria-label="Professional plan, recommended">
+            <div class="pricing-popular">Most Popular</div>
+            <h3 class="pricing-plan">Professional</h3>
+            <div class="pricing-amount"><span class="currency">$</span>6,500<span class="period">/mo</span></div>
+            <p class="pricing-desc">Autonomous response for growing security operations</p>
+            <ul class="pricing-features" role="list">
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Everything in Starter</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Autonomous incident response</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> 50M events / month</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Slack, Teams &amp; PagerDuty</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Advanced analytics &amp; reports</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Standard support (8/5)</li>
+            </ul>
+            <a href="#demo" class="btn btn-primary pricing-btn">Get Started</a>
+          </article>
+          <article class="pricing-card reveal" aria-label="Enterprise plan">
+            <h3 class="pricing-plan">Enterprise</h3>
+            <div class="pricing-amount"><span class="currency">$</span>Custom</div>
+            <p class="pricing-desc">Full-suite protection for large-scale environments</p>
+            <ul class="pricing-features" role="list">
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Everything in Professional</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Unlimited events</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> On-premise deployment option</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Dedicated support engineer</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> 99.99% SLA guarantee</li>
+              <li><svg width="16" height="16" viewBox="0 0 16 16" fill="var(--color-primary)" aria-hidden="true"><path d="M13.5 4.5L6 12 2.5 8.5" stroke="var(--color-primary)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> Custom integrations &amp; training</li>
+            </ul>
+            <a href="#demo" class="btn btn-outline pricing-btn">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="faq-title" class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+        </div>
+        <div class="faq-list" role="list">
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              How does Aegis differ from a traditional SIEM?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Traditional SIEMs require manual rule creation and generate high volumes of low-fidelity alerts. Aegis uses behavioral AI to automatically baseline normal activity across your environment and detect anomalies without any rules. It also includes autonomous response capabilities — a SIEM can tell you a threat exists; Aegis neutralizes it automatically.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              What data sources does Aegis integrate with?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Aegis provides native connectors for 200+ tools including AWS, Azure, GCP, Okta, Azure AD, CrowdStrike, Palo Alto Networks, Splunk, Elastic, Cloudflare, and many more. Our ingestion API also accepts any syslog, webhook, or REST-based data source. Most environments are fully connected within hours.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              How accurate is the threat detection?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Our models achieve a 99.7% detection rate with a 0.02% false positive rate, validated in third-party testing against over 12,000 attack variants including zero-day simulations. We publish our methodology and results transparently — no black-box claims.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Can Aegis respond automatically to threats?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Aegis includes a fully autonomous response engine with prebuilt playbooks for common attack scenarios including ransomware, credential theft, data exfiltration, and supply chain compromise. You choose the level of automation — fully autonomous, human-in-the-loop approval, or monitor-only mode. Every action is logged with full audit trail.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Is Aegis SOC 2 and ISO 27001 compliant?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Yes. Aegis is SOC 2 Type II certified and ISO 27001 compliant. We undergo annual penetration testing by independent third-party firms. Our platform is architected with encryption at rest and in transit, strict access controls, and comprehensive audit logging. Enterprise on-premise deployments include additional compliance tooling for HIPAA, PCI DSS, and GDPR.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              What happens if the AI makes an error?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>We designed Aegis with safety as a first principle. Autonomous actions are always revertible — any containment action includes an automated rollback procedure. Every playbook can be configured to require human approval for specific actions. Our AI confidence thresholds are conservative, and all decisions are explainable through our audit trail. In production across 50+ enterprises, we have had zero incidents of incorrect autonomous response causing operational impact.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              How long does deployment take?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Cloud deployments are typically operational in under 4 hours from sign-up. On-premise deployments take 3-5 business days. Our onboarding team handles the configuration of data source connectors, custom playbooks, and baseline model calibration. Most customers see meaningful detections within the first 24 hours of deployment.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              Do we need a dedicated team to manage Aegis?
+              <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Not at all. Aegis is designed to augment existing teams, not replace them. The platform handles the majority of detection and response autonomously. Your security team reviews the daily summary, refines playbooks, and focuses on strategic initiatives. Many of our customers run Aegis with a single part-time security lead. We also offer a managed detection and response (MDR) overlay if you need 24/7 analyst coverage.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="cta-final section" id="demo" aria-labelledby="cta-title">
+      <div class="container cta-container">
+        <div class="cta-content">
+          <h2 id="cta-title" class="cta-title">Ready to See Threats <span class="text-gradient">Before They Strike</span>?</h2>
+          <p class="cta-text">Join 50+ enterprises that trust Aegis for real-time threat detection and autonomous response. Get a personalized demo and see your environment through AI-powered eyes.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn btn-primary btn-lg">Request Your Demo</a>
+            <a href="#" class="btn btn-outline btn-lg">Download White Paper</a>
+          </div>
+          <p class="cta-meta">No commitment required. Free 14-day trial available for qualified teams.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo" aria-label="Aegis home">
+          <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <path d="M16 2L4 8v6c0 8.5 5 16.5 12 18 7-1.5 12-9.5 12-18V8L16 2z" fill="var(--color-primary)" />
+            <path d="M12 16l3 3 5-6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+          </svg>
+          <span class="logo-text">Aegis</span>
+        </a>
+        <p class="footer-tagline">AI-powered cyber threat detection and autonomous response for modern enterprises.</p>
+        <address class="footer-contact">
+          <a href="mailto:hello@aegissecurity.io">hello@aegissecurity.io</a><br />
+          <a href="tel:+1555AEGIS">+1 (555) 555-AEGIS</a><br />
+          San Francisco, CA
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Platform</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#">Threat Detection</a></li>
+          <li><a href="#">Autonomous Response</a></li>
+          <li><a href="#">Behavioral AI</a></li>
+          <li><a href="#">Threat Intelligence</a></li>
+          <li><a href="#">Integrations</a></li>
+          <li><a href="#">API</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Company</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press Kit</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Resources</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">White Papers</a></li>
+          <li><a href="#">Webinars</a></li>
+          <li><a href="#">Security Advisories</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Legal</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">SOC 2 Report</a></li>
+          <li><a href="#">ISO 27001</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-copyright">&copy; <span id="footer-year"></span> Aegis Security, Inc. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="var(--color-text-muted)"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.67z"/></svg></a>
+        <a href="#" aria-label="Twitter/X"><svg width="20" height="20" viewBox="0 0 24 24" fill="var(--color-text-muted)"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="#" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="var(--color-text-muted)"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

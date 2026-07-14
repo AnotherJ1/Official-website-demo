@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Groundstate — Robotics Fleet Management Platform</title>
+  <meta name="description" content="Groundstate gives robotics teams one unified platform to deploy, monitor, and orchestrate robot fleets at scale. Real-time telemetry, remote ops, OTA updates, and multi-robot mission planning.">
+  <link rel="canonical" href="https://groundstate.io/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://groundstate.io/">
+  <meta property="og:title" content="Groundstate — Robotics Fleet Management Platform">
+  <meta property="og:description" content="Unified command for your robot fleet. Deploy, monitor, and orchestrate at scale with real-time telemetry, remote ops, and OTA updates.">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Groundstate — Robotics Fleet Management Platform">
+  <meta name="twitter:description" content="Unified command for your robot fleet. Deploy, monitor, and orchestrate at scale.">
+
+  <!-- JSON-LD Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Groundstate",
+    "url": "https://groundstate.io/",
+    "logo": "https://groundstate.io/logo.svg",
+    "description": "Groundstate gives robotics teams one unified platform to deploy, monitor, and orchestrate robot fleets at scale.",
+    "foundingDate": "2024",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@groundstate.io",
+      "contactType": "sales"
+    },
+    "sameAs": [
+      "https://twitter.com/groundstate",
+      "https://linkedin.com/company/groundstate"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======== SKIP LINK ======== -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ======== HEADER ======== -->
+  <header class="header" id="header" role="banner">
+    <div class="container">
+      <a class="header__logo" href="#" aria-label="Groundstate home">
+        <!-- Groundstate logo SVG -->
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="2" width="32" height="32" rx="8" stroke="#ea580c" stroke-width="3" fill="none"/>
+          <circle cx="18" cy="18" r="5" fill="#ea580c"/>
+          <line x1="18" y1="8" x2="18" y2="14" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="18" y1="22" x2="18" y2="28" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="8" y1="18" x2="14" y2="18" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+          <line x1="22" y1="18" x2="28" y2="18" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span>Groundstate</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Main navigation">
+        <div class="header__links" id="nav-links" role="list">
+          <a href="#features" role="listitem">Features</a>
+          <a href="#how-it-works" role="listitem">How It Works</a>
+          <a href="#pricing" role="listitem">Pricing</a>
+          <a href="#faq" role="listitem">FAQ</a>
+          <a href="#contact" class="header__cta--mobile" role="listitem">
+            <span class="btn btn--primary btn--sm">Get Early Access</span>
+          </a>
+        </div>
+
+        <div class="header__cta">
+          <a href="#contact" class="btn btn--primary btn--sm">Get Early Access</a>
+        </div>
+
+        <button class="header__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======== MAIN ======== -->
+  <main id="main">
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__tag">
+            <span class="hero__tag-dot" aria-hidden="true"></span>
+            <span>Now in early access</span>
+          </div>
+          <h1 class="hero__title">
+            One command center for your<em> entire robot fleet</em>
+          </h1>
+          <p class="hero__sub">
+            Groundstate gives robotics teams one unified platform to deploy,
+            monitor, and orchestrate robot fleets at any scale — from a handful
+            of units to thousands across distributed sites.
+          </p>
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary btn--lg">Request Early Access</a>
+            <a href="#how-it-works" class="btn btn--outline btn--lg">See How It Works</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-label="Fleet management dashboard illustration" role="img">
+          <!-- Fleet dashboard SVG -->
+          <svg viewBox="0 0 540 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Map area -->
+            <rect x="20" y="10" width="500" height="250" rx="12" stroke="#475569" stroke-width="2" fill="#1c2127"/>
+            <rect x="40" y="30" width="460" height="210" rx="8" stroke="#475569" stroke-width="1" fill="none" stroke-dasharray="4 4" opacity="0.4"/>
+            <!-- Grid dots -->
+            <circle cx="100" cy="80" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="200" cy="60" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="300" cy="90" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="400" cy="70" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="150" cy="160" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="350" cy="180" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="250" cy="140" r="2" fill="#475569" opacity="0.4"/>
+            <circle cx="460" cy="150" r="2" fill="#475569" opacity="0.4"/>
+            <!-- Robots -->
+            <rect x="90" y="100" width="24" height="24" rx="4" fill="#ea580c"/>
+            <rect x="90" y="100" width="24" height="24" rx="4" stroke="#ea580c" stroke-width="1" fill="none"/>
+            <circle cx="102" cy="112" r="4" fill="#fff" opacity="0.8"/>
+
+            <rect x="210" y="140" width="24" height="24" rx="4" fill="#ea580c" opacity="0.7"/>
+            <circle cx="222" cy="152" r="4" fill="#fff" opacity="0.7"/>
+
+            <rect x="360" y="80" width="24" height="24" rx="4" fill="#ea580c" opacity="0.5"/>
+            <circle cx="372" cy="92" r="4" fill="#fff" opacity="0.5"/>
+
+            <rect x="440" y="170" width="24" height="24" rx="4" fill="#ea580c" opacity="0.3"/>
+            <circle cx="452" cy="182" r="4" fill="#fff" opacity="0.3"/>
+
+            <!-- Connection lines -->
+            <line x1="102" y1="124" x2="222" y2="140" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+            <line x1="222" y1="152" x2="372" y2="92" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.4"/>
+            <line x1="222" y1="152" x2="452" y2="182" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.3"/>
+            <line x1="102" y1="112" x2="372" y2="92" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.3"/>
+
+            <!-- Stats panel -->
+            <rect x="20" y="280" width="500" height="100" rx="8" stroke="#475569" stroke-width="1" fill="#1c2127"/>
+            <rect x="40" y="292" width="100" height="50" rx="6" fill="#1c2127" stroke="#475569" stroke-width="1"/>
+            <text x="90" y="317" text-anchor="middle" fill="#ea580c" font-size="18" font-weight="700" font-family="system-ui">24</text>
+            <text x="90" y="333" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Online</text>
+
+            <rect x="160" y="292" width="100" height="50" rx="6" fill="#1c2127" stroke="#475569" stroke-width="1"/>
+            <text x="210" y="317" text-anchor="middle" fill="#ea580c" font-size="18" font-weight="700" font-family="system-ui">12</text>
+            <text x="210" y="333" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Active</text>
+
+            <rect x="280" y="292" width="100" height="50" rx="6" fill="#1c2127" stroke="#475569" stroke-width="1"/>
+            <text x="330" y="317" text-anchor="middle" fill="#ea580c" font-size="18" font-weight="700" font-family="system-ui">98%</text>
+            <text x="330" y="333" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Uptime</text>
+
+            <rect x="400" y="292" width="100" height="50" rx="6" fill="#1c2127" stroke="#475569" stroke-width="1"/>
+            <text x="450" y="317" text-anchor="middle" fill="#ea580c" font-size="18" font-weight="700" font-family="system-ui">3</text>
+            <text x="450" y="333" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Sites</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== TRUST BAR ======== -->
+    <section class="trust" aria-label="Trusted by industry leaders">
+      <div class="container">
+        <p class="trust__label">Trusted by pioneering robotics teams</p>
+        <div class="trust__logos">
+          <!-- Logo 1: AeroBot -->
+          <svg viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="AeroBot">
+            <rect y="4" width="32" height="24" rx="6" stroke="#475569" stroke-width="2" fill="none"/>
+            <path d="M22 16 L16 10 L10 16" stroke="#475569" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="2.5" fill="#475569"/>
+            <text x="40" y="21" font-family="system-ui" font-size="13" font-weight="600" fill="#475569">AeroBot</text>
+          </svg>
+
+          <!-- Logo 2: Nexus Robotics -->
+          <svg viewBox="0 0 140 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nexus Robotics">
+            <circle cx="16" cy="16" r="12" stroke="#475569" stroke-width="2" fill="none"/>
+            <circle cx="16" cy="16" r="4" fill="#475569"/>
+            <line x1="16" y1="4" x2="16" y2="10" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+            <line x1="16" y1="22" x2="16" y2="28" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="36" y="21" font-family="system-ui" font-size="13" font-weight="600" fill="#475569">Nexus Robotics</text>
+          </svg>
+
+          <!-- Logo 3: SkyGrid -->
+          <svg viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="SkyGrid">
+            <rect x="2" y="2" width="28" height="28" rx="14" stroke="#475569" stroke-width="2" fill="none"/>
+            <path d="M10 16 L16 10 L22 16" stroke="#475569" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="2" fill="#475569"/>
+            <text x="38" y="21" font-family="system-ui" font-size="13" font-weight="600" fill="#475569">SkyGrid</text>
+          </svg>
+
+          <!-- Logo 4: TerraWorks -->
+          <svg viewBox="0 0 130 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="TerraWorks">
+            <polygon points="16,2 30,30 2,30" stroke="#475569" stroke-width="2" fill="none" stroke-linejoin="round"/>
+            <line x1="16" y1="12" x2="16" y2="22" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="38" y="21" font-family="system-ui" font-size="13" font-weight="600" fill="#475569">TerraWorks</text>
+          </svg>
+
+          <!-- Logo 5: DeepLabs -->
+          <svg viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="DeepLabs">
+            <rect x="2" y="6" width="28" height="20" rx="3" stroke="#475569" stroke-width="2" fill="none"/>
+            <circle cx="16" cy="16" r="4" fill="#475569"/>
+            <text x="38" y="21" font-family="system-ui" font-size="13" font-weight="600" fill="#475569">DeepLabs</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== FEATURES ======== -->
+    <section class="section features" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">Platform capabilities</span>
+          <h2 id="features-title">Everything you need to operate at fleet scale</h2>
+          <p>From real-time status to remote intervention, Groundstate is built for the demanding workflows of professional robotics teams.</p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="24" cy="24" r="3" fill="currentColor"/>
+                <line x1="24" y1="10" x2="24" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="24" y1="32" x2="24" y2="38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="10" y1="24" x2="16" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="32" y1="24" x2="38" y2="24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Real-Time Fleet Map</h3>
+            <p>See every robot's location, state, and battery level on a live map. Drill into any unit for full telemetry — position, heading, speed, payload status, and more.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <polyline points="14,26 20,20 26,26 34,16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="14" cy="26" r="1.5" fill="currentColor"/>
+                <circle cx="20" cy="20" r="1.5" fill="currentColor"/>
+                <circle cx="26" cy="26" r="1.5" fill="currentColor"/>
+                <circle cx="34" cy="16" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Performance Analytics</h3>
+            <p>Track mission completion rates, battery cycles, distance traveled, and error logs across your entire fleet. Spot trends before they become problems.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <line x1="18" y1="16" x2="30" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="14" y1="22" x2="34" y2="22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <line x1="14" y1="28" x2="28" y2="28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="36" cy="28" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Remote OTA Updates</h3>
+            <p>Push firmware, configuration, and navigation map updates to any robot or group of robots without physical access. Staged rollouts and automatic rollback on failure.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="8" width="28" height="28" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <path d="M20 28 L24 32 L32 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="20" cy="28" r="1.5" fill="currentColor"/>
+                <circle cx="24" cy="32" r="1.5" fill="currentColor"/>
+                <circle cx="32" cy="18" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Mission Planning & Dispatch</h3>
+            <p>Create, schedule, and assign multi-step missions to individual robots or coordinated fleets. Visual route builder with no-fly zones, waypoints, and task sequencing.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="24" cy="20" r="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                <path d="M24 26 L24 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="24" cy="34" r="1.5" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3>Health & Diagnostics</h3>
+            <p>Proactive anomaly detection alerts you to failing sensors, low batteries, motor current spikes, and connectivity drops before they cause mission failure.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="16" cy="16" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="32" cy="16" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="16" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <circle cx="32" cy="32" r="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <line x1="20" y1="16" x2="28" y2="16" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="16" y1="20" x2="16" y2="28" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="32" y1="20" x2="32" y2="28" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="20" y1="32" x2="28" y2="32" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3>Multi-Fleet Orchestration</h3>
+            <p>Manage heterogeneous fleets from different manufacturers in a single pane of glass. Unified API means your automation stack talks to every robot the same way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== HOW IT WORKS ======== -->
+    <section class="section how-it-works" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">The Groundstate flow</span>
+          <h2 id="how-title">From onboarding to full fleet control in three steps</h2>
+          <p>Designed for teams that need to go from zero to fleet-wide orchestration in hours, not weeks.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <div class="step__number">1</div>
+            <h3>Connect Your Robots</h3>
+            <p>Install the Groundstate agent on each robot. Our lightweight SDK supports ROS 2, ROS 1, and custom robot middleware with minimal integration effort.</p>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number">2</div>
+            <h3>Configure & Deploy</h3>
+            <p>Define robot groups, geofences, mission templates, and alert policies through the dashboard or our declarative API. Push configurations fleet-wide in seconds.</p>
+          </div>
+
+          <div class="step reveal">
+            <div class="step__number">3</div>
+            <h3>Monitor & Command</h3>
+            <p>Watch your fleet live. Dispatch missions, send remote commands, respond to alerts, and review post-mission analytics — all from one unified interface.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== DEEP DIVE ======== -->
+    <section class="section deep-dive" id="deep-dive" aria-labelledby="dive-title">
+      <div class="container">
+        <div class="deep-dive__grid">
+          <div class="deep-dive__visual reveal" aria-label="Robot fleet analytics dashboard illustration" role="img">
+            <svg viewBox="0 0 480 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Central panel -->
+              <rect x="20" y="90" width="440" height="220" rx="10" stroke="#475569" stroke-width="2" fill="#f1f5f9"/>
+              <!-- Header -->
+              <rect x="40" y="110" width="400" height="36" rx="4" fill="#1c2127"/>
+              <circle cx="55" cy="128" r="4" fill="#ea580c"/>
+              <circle cx="68" cy="128" r="4" fill="#16a34a"/>
+              <circle cx="81" cy="128" r="4" fill="#d97706"/>
+              <text x="420" y="133" text-anchor="end" fill="#ffffff" font-size="10" font-family="system-ui" font-weight="600">FLEET STATUS</text>
+
+              <!-- KPI row -->
+              <rect x="40" y="162" width="90" height="56" rx="4" stroke="#cbd5e1" stroke-width="1" fill="#ffffff"/>
+              <text x="85" y="182" text-anchor="middle" fill="#1c2127" font-size="18" font-weight="700" font-family="system-ui">$18</text>
+              <text x="85" y="197" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Cost/hr average</text>
+
+              <rect x="148" y="162" width="90" height="56" rx="4" stroke="#cbd5e1" stroke-width="1" fill="#ffffff"/>
+              <text x="193" y="182" text-anchor="middle" fill="#1c2127" font-size="18" font-weight="700" font-family="system-ui">94%</text>
+              <text x="193" y="197" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Mission success</text>
+
+              <rect x="256" y="162" width="90" height="56" rx="4" stroke="#cbd5e1" stroke-width="1" fill="#ffffff"/>
+              <text x="301" y="182" text-anchor="middle" fill="#1c2127" font-size="18" font-weight="700" font-family="system-ui">2.4s</text>
+              <text x="301" y="197" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Avg response</text>
+
+              <rect x="364" y="162" width="76" height="56" rx="4" stroke="#cbd5e1" stroke-width="1" fill="#ffffff"/>
+              <text x="402" y="182" text-anchor="middle" fill="#1c2127" font-size="18" font-weight="700" font-family="system-ui">8</text>
+              <text x="402" y="197" text-anchor="middle" fill="#475569" font-size="9" font-family="system-ui">Robots/op</text>
+
+              <!-- Mini chart area -->
+              <rect x="40" y="234" width="400" height="56" rx="4" stroke="#cbd5e1" stroke-width="1" fill="#ffffff"/>
+              <polyline points="55,268 80,258 105,250 130,246 155,252 180,240 205,244 230,238 255,242 280,232 305,238 330,230 355,234 380,226 405,228 420,224" stroke="#ea580c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="45" y="250" fill="#475569" font-size="8" font-family="system-ui">Uptime trend (7d)</text>
+
+              <!-- Timeline -->
+              <rect x="20" y="330" width="440" height="50" rx="8" stroke="#475569" stroke-width="1" fill="#f1f5f9"/>
+              <circle cx="60" cy="355" r="6" fill="#ea580c" opacity="0.9"/>
+              <circle cx="140" cy="355" r="6" fill="#16a34a" opacity="0.7"/>
+              <circle cx="220" cy="355" r="6" fill="#16a34a" opacity="0.7"/>
+              <circle cx="300" cy="355" r="6" fill="#d97706" opacity="0.7"/>
+              <circle cx="380" cy="355" r="6" fill="#16a34a" opacity="0.5"/>
+              <line x1="66" y1="355" x2="134" y2="355" stroke="#cbd5e1" stroke-width="1.5"/>
+              <line x1="146" y1="355" x2="214" y2="355" stroke="#cbd5e1" stroke-width="1.5"/>
+              <line x1="226" y1="355" x2="294" y2="355" stroke="#cbd5e1" stroke-width="1.5"/>
+              <line x1="306" y1="355" x2="374" y2="355" stroke="#cbd5e1" stroke-width="1.5"/>
+              <text x="60" y="316" text-anchor="middle" fill="#475569" font-size="8" font-family="system-ui">08:00</text>
+              <text x="140" y="316" text-anchor="middle" fill="#475569" font-size="8" font-family="system-ui">10:00</text>
+              <text x="220" y="316" text-anchor="middle" fill="#475569" font-size="8" font-family="system-ui">12:00</text>
+              <text x="300" y="316" text-anchor="middle" fill="#475569" font-size="8" font-family="system-ui">14:00</text>
+              <text x="380" y="316" text-anchor="middle" fill="#475569" font-size="8" font-family="system-ui">16:00</text>
+
+              <!-- Title -->
+              <text x="240" y="40" text-anchor="middle" fill="#1c2127" font-size="9" font-family="system-ui" font-weight="700" letter-spacing="1">LIVE OPERATIONS DASHBOARD</text>
+              <line x1="140" y1="50" x2="340" y2="50" stroke="#ea580c" stroke-width="2"/>
+            </svg>
+          </div>
+
+          <div class="deep-dive__content reveal">
+            <span class="section__overline">Product deep dive</span>
+            <h2>Built for the reality of production robotics</h2>
+            <p>Groundstate isn't another monitoring dashboard bolted onto your stack. It is a purpose-built operations platform designed around how robotics teams actually work — across time zones, mission types, and hardware generations.</p>
+
+            <div class="deep-dive__list">
+              <div class="deep-dive__item">
+                <div class="deep-dive__item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Unified robot abstraction layer</h4>
+                  <p>Write one mission plan — run it on any robot. Groundstate normalizes telemetry and commands across ROS 2, ROS 1, REST, MQTT, and custom protocols into a consistent API.</p>
+                </div>
+              </div>
+              <div class="deep-dive__item">
+                <div class="deep-dive__item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Command & control with safety guarantees</h4>
+                  <p>Every remote command — e-stop, waypoint override, payload release — is logged, authenticated, and gated by role-based access controls. No single operator can accidentally issue conflicting orders.</p>
+                </div>
+              </div>
+              <div class="deep-dive__item">
+                <div class="deep-dive__item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Post-mission replay & analysis</h4>
+                  <p>Replay every mission as a time-travel trace — see sensor readings, waypoint deviation, and operator commands side by side. Identify optimization opportunities and root-cause failures fast.</p>
+                </div>
+              </div>
+              <div class="deep-dive__item">
+                <div class="deep-dive__item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <h4>Automated fleet scaling</h4>
+                  <p>When a mission requires more throughput, Groundstate automatically reserves and deploys standby robots — balancing battery, location, and capability constraints.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== STATS ======== -->
+    <section class="section stats" id="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">By the numbers</span>
+          <h2 id="stats-title" style="color: var(--color-white);">Groundstate in production</h2>
+        </div>
+
+        <div class="stats__grid reveal">
+          <div class="stat">
+            <div class="stat__number">
+              500<span class="stat__number-suffix">+</span>
+            </div>
+            <p class="stat__label">Robots under management</p>
+          </div>
+          <div class="stat">
+            <div class="stat__number">
+              99.97<span class="stat__number-suffix">%</span>
+            </div>
+            <p class="stat__label">Platform uptime SLA</p>
+          </div>
+          <div class="stat">
+            <div class="stat__number">
+              50K<span class="stat__number-suffix">+</span>
+            </div>
+            <p class="stat__label">Missions completed</p>
+          </div>
+          <div class="stat">
+            <div class="stat__number">
+              8<span class="stat__number-suffix">x</span>
+            </div>
+            <p class="stat__label">Faster operator response</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== TESTIMONIALS ======== -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">Testimonials</span>
+          <h2 id="testimonials-title">Trusted by robotics teams worldwide</h2>
+          <p>See what our early customers say about running their fleets with Groundstate.</p>
+        </div>
+
+        <div class="testimonials__grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">"Groundstate cut our fleet monitoring overhead by more than 60%. We went from juggling five separate tools to one dashboard. The mission replay feature alone saved us weeks of debugging time."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M4 22c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <cite class="testimonial-card__info-name">Dr. Elena Voss</cite>
+                <span class="testimonial-card__info-role">CTO, AeroBot Logistics</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">"We manage three different robot platforms across five warehouses. Groundstate unified them all. OTA updates that used to take days of on-site work now happen in minutes from my laptop."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M4 22c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <cite class="testimonial-card__info-name">Marcus Chen</cite>
+                <span class="testimonial-card__info-role">VP Engineering, SkyGrid Robotics</span>
+              </div>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1l1.5 5H15l-4 3 1.5 5L8 10l-4.5 4L5 9l-4-3h5.5L8 1z"/></svg>
+            </div>
+            <p class="testimonial-card__quote">"The anomaly detection caught a failing motor encoder before it caused a crash during a live deployment. That alert paid for the platform by itself. The mission planner API is also outstanding — we integrated it into our orchestration layer in two days."</p>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                  <path d="M4 22c0-4 3.6-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <cite class="testimonial-card__info-name">Aisha Patel</cite>
+                <span class="testimonial-card__info-role">Director of Robotics, DeepLabs</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PRICING ======== -->
+    <section class="section pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">Pricing</span>
+          <h2 id="pricing-title">Plans for teams of every size</h2>
+          <p>Start small and scale as your fleet grows. All plans include a 14-day free trial with no credit card required.</p>
+        </div>
+
+        <div class="pricing__grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-card__name">Starter</div>
+            <p class="pricing-card__desc">For small teams managing up to 10 robots in a single site.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">$299</span>
+              <span class="pricing-card__period"> / month</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Up to 10 robots</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Live fleet map & telemetry</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Basic mission planning</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Email support</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>14-day free trial</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Start Free Trial</a>
+          </article>
+
+          <article class="pricing-card pricing-card--featured reveal">
+            <span class="pricing-card__badge">Most popular</span>
+            <div class="pricing-card__name">Professional</div>
+            <p class="pricing-card__desc">For growing teams managing up to 50 robots across multiple sites.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">$999</span>
+              <span class="pricing-card__period"> / month</span>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Up to 50 robots</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Everything in Starter, plus:</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Multi-site fleet management</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>OTA firmware updates</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Advanced mission planner</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Performance analytics & reports</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Role-based access control</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Priority email & chat support</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Start Free Trial</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <div class="pricing-card__name">Enterprise</div>
+            <p class="pricing-card__desc">For organizations managing 50+ robots across global operations.</p>
+            <div class="pricing-card__price">
+              <span class="pricing-card__amount">Custom</span>
+              <span class="pricing-card__period"></span>
+            </div>
+            <ul class="pricing-card__features">
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Unlimited robots & sites</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Everything in Professional, plus:</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Custom fleet abstraction layer</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>On-premise deployment option</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>SSO / SAML / LDAP integration</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Dedicated support engineer</span>
+              </li>
+              <li class="pricing-card__feature">
+                <span class="pricing-card__feature-icon" aria-hidden="true"><svg viewBox="0 0 18 18" fill="none"><path d="M15 4.5L6.75 12.75L3 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>99.99% uptime SLA</span>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn--secondary">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== FAQ ======== -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__overline">FAQ</span>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq__list reveal">
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>What robot middleware does Groundstate support?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>Groundstate natively supports ROS 2 (Humble, Iron, Rolling), ROS 1 (Noetic), MQTT, REST, and gRPC. For custom protocols, our SDK provides adapter interfaces so you can integrate any robot middleware without changing your onboard software.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>How long does it take to connect my first robot?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>For ROS 2-based robots, you can be streaming telemetry within 15 minutes. Our getting-started guide walks you through agent installation, certificate setup, and dashboard configuration step by step. For custom middleware, typical integration timelines range from a few hours to a couple of days depending on complexity.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>Can I manage robots from different manufacturers in one fleet?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>Yes — this is one of Groundstate's core features. Our robot abstraction layer normalizes telemetry and commands across different hardware platforms and protocols. You can dispatch a mission that includes robots from multiple manufacturers and see them all on the same map with consistent telemetry fields.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>What about security and data privacy?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>All data is encrypted in transit (TLS 1.3) and at rest (AES-256). We support role-based access control, API key authentication, and audit logging for every command. Enterprise customers can deploy Groundstate on-premise in their own cloud or data center. We are SOC 2 Type II compliant.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>Does Groundstate work over unreliable networks?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>Yes. The Groundstate agent buffers telemetry and commands locally when connectivity is lost and syncs automatically when the connection is restored. Mission plans can be cached on each robot so operations continue even during network outages. Alert thresholds for connectivity loss are fully configurable.</p>
+            </div>
+          </details>
+
+          <details class="faq__item" aria-expanded="false">
+            <summary class="faq__question">
+              <span>Can I cancel my subscription at any time?</span>
+              <span class="faq__question-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none">
+                  <line x1="10" y1="4" x2="10" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  <line x1="4" y1="10" x2="16" y2="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="faq__answer">
+              <p>Absolutely. No long-term contracts. You can cancel your paid subscription at any time from the billing settings page. Your data remains accessible for 30 days after cancellation, and we provide export tools so you can take your fleet history with you.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CTA BAND ======== -->
+    <section class="cta-band" id="contact" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band__content reveal">
+          <span class="section__overline" style="color: var(--color-primary-light);">Get started</span>
+          <h2 id="cta-title">Ready to take command of your fleet?</h2>
+          <p>Join hundreds of robotics teams already using Groundstate to deploy, monitor, and orchestrate their robots at scale. Early access includes dedicated onboarding support.</p>
+          <div class="cta-band__actions">
+            <a href="#" class="btn btn--primary btn--lg">Request Early Access</a>
+            <a href="mailto:hello@groundstate.io" class="btn btn--outline btn--lg">Talk to Sales</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="2" y="2" width="32" height="32" rx="8" stroke="#ea580c" stroke-width="3" fill="none"/>
+              <circle cx="18" cy="18" r="5" fill="#ea580c"/>
+              <line x1="18" y1="8" x2="18" y2="14" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+              <line x1="18" y1="22" x2="18" y2="28" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+              <line x1="8" y1="18" x2="14" y2="18" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+              <line x1="22" y1="18" x2="28" y2="18" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Groundstate</span>
+          </div>
+          <p>Unified command for your robot fleet. Deploy, monitor, and orchestrate robotics at scale.</p>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Product</h4>
+          <ul class="footer__col-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Company</h4>
+          <ul class="footer__col-links">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Press Kit</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Resources</h4>
+          <ul class="footer__col-links">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">SDK & Agents</a></li>
+            <li><a href="#">Integration Guides</a></li>
+            <li><a href="#">Status Page</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Legal</h4>
+          <ul class="footer__col-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Data Processing</a></li>
+            <li><a href="#">Security</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; <span id="footer-year"></span> Groundstate, Inc. All rights reserved.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Twitter / X">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M11.6 8.8L16.8 3h-1.2l-4.5 5-3.5-5H3l5.8 8.3L3 17h1.2l5-5.7 4 5.7h4.5L11.5 8.8H11.6zM9.9 10.6l-.6-.8L4.6 4h1.9l3.8 5.3.6.8 4.9 6.9h-1.9L10 10.6h-.1z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M4.5 6.5H7V16H4.5V6.5zM5.75 4a1.75 1.75 0 110 3.5 1.75 1.75 0 010-3.5zM10.5 8.5H13v1.5c.6-.9 1.6-1.5 2.7-1.5 2.5 0 3 1.6 3 3.5V16h-2.5v-3.5c0-1-.2-2-1.5-2s-1.7 1-1.7 2V16h-2.5V8.5z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M10 1C5.03 1 1 5.03 1 10c0 3.98 2.58 7.35 6.16 8.54.45.08.62-.2.62-.44v-1.7c-2.5.54-3.03-1.2-3.03-1.2-.4-1.02-1-1.3-1-1.3-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.38 2.1.98 2.62.75.08-.58.32-.98.58-1.2-2.02-.22-4.14-1.01-4.14-4.5 0-1 .35-1.8.92-2.44-.1-.22-.4-1.12.08-2.34 0 0 .75-.24 2.45.92A8.56 8.56 0 0110 5.44c.75.03 1.5.1 2.25.3 1.7-1.15 2.45-.92 2.45-.92.48 1.22.18 2.12.09 2.34.57.64.92 1.44.92 2.44 0 3.5-2.12 4.28-4.14 4.5.32.28.6.83.6 1.68v2.5c0 .24.17.53.63.44A9.01 9.01 0 0019 10c0-4.97-4.03-9-9-9z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payglide — Embedded Payments Infrastructure for Modern Platforms</title>
+  <meta name="description" content="Payglide lets platforms embed end-to-end payment, lending, and card-issuing capabilities via a single API. PCI DSS Level 1, SOC 2, ISO 27001 certified.">
+  <link rel="canonical" href="https://payglide.com/">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://payglide.com/">
+  <meta property="og:title" content="Payglide — Embedded Payments Infrastructure for Modern Platforms">
+  <meta property="og:description" content="Embed end-to-end payment, lending, and card-issuing capabilities via a single API. PCI DSS Level 1, SOC 2, ISO 27001 certified.">
+  <meta property="og:site_name" content="Payglide">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Payglide — Embedded Payments Infrastructure">
+  <meta name="twitter:description" content="Embed end-to-end payment, lending, and card-issuing capabilities via a single API.">
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Payglide",
+    "url": "https://payglide.com",
+    "description": "Embedded payments infrastructure for modern platforms. Single API for payments, lending, and card issuing.",
+    "foundingDate": "2025",
+    "sameAs": [
+      "https://twitter.com/payglide",
+      "https://linkedin.com/company/payglide"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "San Francisco",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@payglide.com",
+      "contactType": "sales",
+      "availableLanguage": ["English"]
+    }
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Sticky header -->
+  <header class="site-header" role="banner" aria-label="Site header">
+    <div class="header-inner">
+      <a href="#" class="logo-link" aria-label="Payglide home">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#10b981"/>
+          <path d="M10 20V12l6 4-6 4z" fill="#fff"/>
+          <path d="M16 20V12l6 4-6 4z" fill="#fff" opacity="0.6"/>
+          <path d="M22 20V12l6 4-6 4z" fill="#fff" opacity="0.3"/>
+        </svg>
+        <span class="logo-text">Payglide</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <ul id="nav-list" class="nav-list" role="list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#contact" class="btn btn-primary btn-sm header-cta">Get Started</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">Now in early access</span>
+          <h1 class="hero-title">Embed financial services <span class="text-emerald">your users love</span></h1>
+          <p class="hero-subtitle">One API for payments, lending, and card issuing. Let your platform monetize fintech without building a bank from scratch.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg">Start Building</a>
+            <a href="#how-it-works" class="btn btn-outline btn-lg">See How It Works</a>
+          </div>
+          <div class="hero-compliance">
+            <span class="compliance-dot" aria-hidden="true"></span>
+            <span>PCI DSS Level 1 &bull; SOC 2 &bull; ISO 27001</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <!-- Payment-flow SVG illustration -->
+          <svg class="hero-svg" viewBox="0 0 480 380" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img">
+            <title>Payment flow diagram</title>
+            <!-- Background card -->
+            <rect x="40" y="20" width="400" height="340" rx="16" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+            <!-- Flow arrows -->
+            <path d="M120 100 L120 140 L240 140 L240 180" stroke="#10b981" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+            <path d="M240 220 L240 260 L120 260 L120 300" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="6 4" fill="none"/>
+            <path d="M360 100 L360 140 L240 140" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4" fill="none"/>
+            <!-- Node: Platform -->
+            <rect x="70" y="60" width="100" height="40" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1.5"/>
+            <text x="120" y="85" text-anchor="middle" fill="#10b981" font-family="system-ui" font-size="13" font-weight="600">Your Platform</text>
+            <!-- Node: Payglide API -->
+            <rect x="190" y="180" width="100" height="40" rx="8" fill="#6366f1" fill-opacity="0.15" stroke="#6366f1" stroke-width="1.5"/>
+            <text x="240" y="205" text-anchor="middle" fill="#6366f1" font-family="system-ui" font-size="13" font-weight="600">Payglide API</text>
+            <!-- Node: End user -->
+            <rect x="310" y="60" width="100" height="40" rx="8" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1.5"/>
+            <text x="360" y="85" text-anchor="middle" fill="#10b981" font-family="system-ui" font-size="13" font-weight="600">Your Users</text>
+            <!-- Labels on arrows -->
+            <text x="175" y="125" text-anchor="middle" fill="#5c8a7a" font-family="system-ui" font-size="10">Payment request</text>
+            <text x="130" y="285" text-anchor="middle" fill="#5c8a7a" font-family="system-ui" font-size="10">Webhook</text>
+            <!-- Bottom nodes: Networks -->
+            <rect x="70" y="300" width="90" height="34" rx="6" fill="#1a2e28" stroke="#2a4a3e" stroke-width="1"/>
+            <text x="115" y="322" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">Visa / Mastercard</text>
+            <rect x="180" y="300" width="90" height="34" rx="6" fill="#1a2e28" stroke="#2a4a3e" stroke-width="1"/>
+            <text x="225" y="322" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">ACH / RTP</text>
+            <rect x="290" y="300" width="90" height="34" rx="6" fill="#1a2e28" stroke="#2a4a3e" stroke-width="1"/>
+            <text x="335" y="322" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">Wallets</text>
+            <!-- Decorative dots -->
+            <circle cx="440" cy="50" r="3" fill="#10b981" fill-opacity="0.3"/>
+            <circle cx="455" cy="70" r="2" fill="#6366f1" fill-opacity="0.3"/>
+            <circle cx="40" cy="370" r="4" fill="#10b981" fill-opacity="0.2"/>
+          </svg>
+          <!-- API code snippet card -->
+          <div class="hero-code-card">
+            <div class="code-card-header">
+              <span class="code-dot code-dot-red"></span>
+              <span class="code-dot code-dot-yellow"></span>
+              <span class="code-dot code-dot-green"></span>
+              <span class="code-card-title">server.js</span>
+            </div>
+            <pre class="code-card-body"><code><span class="code-keyword">const</span> payglide = <span class="code-keyword">new</span> <span class="code-function">Payglide</span>(<span class="code-string">'sk_live_...'</span>);
+
+<span class="code-comment">// Create a payment</span>
+<span class="code-keyword">const</span> payment = <span class="code-keyword">await</span> payglide<span class="code-op">.</span><span class="code-function">payments</span>.<span class="code-function">create</span>({
+  amount: <span class="code-number">2999</span>,
+  currency: <span class="code-string">'usd'</span>,
+  source: <span class="code-string">'pm_card_visa'</span>,
+  description: <span class="code-string">'Pro plan — annual'</span>
+});
+
+<span class="code-comment">// Funds settle in 24h</span>
+<span class="hljs-built_in">console</span>.<span class="code-function">log</span>(payment.<span class="hljs-built_in">status</span>); <span class="code-comment">// "succeeded"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Compliance Band -->
+    <section class="trust-band" aria-label="Trust and compliance certifications">
+      <div class="trust-inner">
+        <p class="trust-label">Trusted by innovative platforms. Certified for enterprise compliance.</p>
+        <div class="trust-logos">
+          <!-- PCI DSS -->
+          <svg class="trust-logo" viewBox="0 0 120 36" aria-label="PCI DSS Level 1 certified" role="img">
+            <rect x="2" y="2" width="116" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="12" y="14" font-family="system-ui" font-size="7" font-weight="700" fill="currentColor">PCI DSS</text>
+            <text x="12" y="26" font-family="system-ui" font-size="8" font-weight="600" fill="currentColor">Level 1</text>
+            <path d="M100 8 L108 18 L92 18 Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <!-- SOC 2 -->
+          <svg class="trust-logo" viewBox="0 0 120 36" aria-label="SOC 2 Type II certified" role="img">
+            <rect x="2" y="2" width="116" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="12" y="14" font-family="system-ui" font-size="7" font-weight="700" fill="currentColor">SOC 2</text>
+            <text x="12" y="26" font-family="system-ui" font-size="8" font-weight="600" fill="currentColor">Type II</text>
+            <circle cx="104" cy="18" r="8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M100 18 L103 21 L108 15" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <!-- ISO 27001 -->
+          <svg class="trust-logo" viewBox="0 0 120 36" aria-label="ISO 27001 certified" role="img">
+            <rect x="2" y="2" width="116" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="12" y="14" font-family="system-ui" font-size="7" font-weight="700" fill="currentColor">ISO</text>
+            <text x="12" y="26" font-family="system-ui" font-size="8" font-weight="600" fill="currentColor">27001</text>
+            <rect x="88" y="10" width="22" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <text x="99" y="21" text-anchor="middle" font-family="system-ui" font-size="9" fill="currentColor">&#10003;</text>
+          </svg>
+          <!-- GDPR -->
+          <svg class="trust-logo" viewBox="0 0 120 36" aria-label="GDPR compliant" role="img">
+            <rect x="2" y="2" width="116" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="12" y="14" font-family="system-ui" font-size="7" font-weight="700" fill="currentColor">GDPR</text>
+            <text x="12" y="26" font-family="system-ui" font-size="8" font-weight="600" fill="currentColor">Compliant</text>
+            <path d="M94 14 L100 24 L106 14" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <!-- FedRAMP -->
+          <svg class="trust-logo" viewBox="0 0 120 36" aria-label="FedRAMP authorized" role="img">
+            <rect x="2" y="2" width="116" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text x="12" y="14" font-family="system-ui" font-size="7" font-weight="700" fill="currentColor">FedRAMP</text>
+            <text x="12" y="26" font-family="system-ui" font-size="8" font-weight="600" fill="currentColor">Authorized</text>
+            <path d="M99 12 L99 24 M92 18 L106 18" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section features-section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-label">Platform</div>
+        <h2 id="features-title" class="section-title">Everything you need to embed fintech</h2>
+        <p class="section-desc">From payments to credit, Payglide gives you the building blocks to launch financial products in days, not quarters.</p>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <circle cx="14" cy="14" r="12" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M10 16l3 3 5-7" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Payments API</h3>
+            <p class="feature-desc">Accept and route payments across cards, ACH, RTP, and digital wallets with a single integration. Intelligent retries and 24-hour settlement.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect x="4" y="6" width="20" height="16" rx="3" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M4 12h20" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M10 12v10" stroke="#10b981" stroke-width="1"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Card Issuing</h3>
+            <p class="feature-desc">Issue virtual and physical cards branded to your platform. Set spend controls, earn interchange, and manage lifecycles programmatically.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M6 18c0-4 4-8 8-8s8 4 8 8" stroke="#10b981" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="14" cy="10" r="2" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M10 22h8" stroke="#10b981" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Lending</h3>
+            <p class="feature-desc">Offer embedded loans and buy-now-pay-later at checkout. Risk-scoring, compliance, and capital orchestration handled out of the box.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <rect x="4" y="5" width="20" height="18" rx="4" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M4 12h20" stroke="#10b981" stroke-width="1.5"/>
+                <circle cx="14" cy="17" r="2" stroke="#10b981" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">KYC & Identity</h3>
+            <p class="feature-desc">Automated identity verification, AML screening, and ongoing monitoring. Onboard users in under 60 seconds with 98% pass rates.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M5 14l6 6 12-12" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Compliance Engine</h3>
+            <p class="feature-desc">Regulatory reporting, transaction monitoring, and SAR filing baked into every API call. Stay compliant across 45+ US states and 30 countries.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                <path d="M4 8h20v14H4z" stroke="#10b981" stroke-width="1.5" rx="2"/>
+                <path d="M10 8V6a2 2 0 014 0v2" stroke="#10b981" stroke-width="1.5"/>
+                <path d="M14 16l-2 2 2 2" stroke="#10b981" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="feature-title">Payouts & Ledger</h3>
+            <p class="feature-desc">Real-time payouts to bank accounts and debit cards. Double-entry ledger with sub-ledger tracking for marketplaces and platforms.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section how-section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-label">Integration</div>
+        <h2 id="how-title" class="section-title">Go live in days, not months</h2>
+        <p class="section-desc">Three steps from sandbox to production — no bank charter, no compliance team required.</p>
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">1</span>
+            <div class="step-content">
+              <h3 class="step-title">Create your sandbox</h3>
+              <p class="step-text">Sign up and get a test API key. Your sandbox comes pre-loaded with test card numbers, bank accounts, and webhook endpoints.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="24" height="40" viewBox="0 0 24 40">
+              <path d="M12 0v32M4 24l8 8 8-8" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">2</span>
+            <div class="step-content">
+              <h3 class="step-title">Integrate the API</h3>
+              <p class="step-text">Use our SDKs for Node.js, Python, Go, and Rust. Follow one of our quickstart guides to process your first live transaction in under 30 minutes.</p>
+            </div>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="24" height="40" viewBox="0 0 24 40">
+              <path d="M12 0v32M4 24l8 8 8-8" stroke="#10b981" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">3</span>
+            <div class="step-content">
+              <h3 class="step-title">Launch to users</h3>
+              <p class="step-text">Toggle your API key to live. Payglide handle all compliance monitoring, dispute management, and settlement reporting. You focus on your product.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Deep Dive -->
+    <section class="section deepdive-section" aria-labelledby="deepdive-title">
+      <div class="container">
+        <div class="section-label">Deep Dive</div>
+        <h2 id="deepdive-title" class="section-title">One integration, endless monetization</h2>
+        <p class="section-desc">Payglide's modular architecture lets you start with payments and layer on lending, cards, and treasury services as your platform grows.</p>
+        <div class="deepdive-grid">
+          <div class="deepdive-visual reveal">
+            <svg class="deepdive-svg" viewBox="0 0 520 360" fill="none" aria-hidden="true">
+              <title>Payglide architecture diagram</title>
+              <!-- Platform layer -->
+              <rect x="40" y="10" width="440" height="50" rx="8" fill="#10b981" fill-opacity="0.12" stroke="#10b981" stroke-width="1.5"/>
+              <text x="260" y="42" text-anchor="middle" fill="#10b981" font-family="system-ui" font-size="14" font-weight="600">Your Platform</text>
+              <!-- API Gateway -->
+              <rect x="40" y="80" width="440" height="40" rx="6" fill="#6366f1" fill-opacity="0.12" stroke="#6366f1" stroke-width="1.5"/>
+              <text x="260" y="106" text-anchor="middle" fill="#6366f1" font-family="system-ui" font-size="13" font-weight="600">Payglide Unified API</text>
+              <!-- Service row -->
+              <rect x="40" y="140" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="105" y="166" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">Payments</text>
+              <rect x="195" y="140" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="260" y="166" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">Lending</text>
+              <rect x="350" y="140" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="415" y="166" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">Cards</text>
+              <!-- Engine row -->
+              <rect x="40" y="200" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="105" y="226" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">KYC / AML</text>
+              <rect x="195" y="200" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="260" y="226" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">Compliance</text>
+              <rect x="350" y="200" width="130" height="44" rx="6" fill="#0c1a17" stroke="#1a2e28" stroke-width="1"/>
+              <text x="415" y="226" text-anchor="middle" fill="#ccc" font-family="system-ui" font-size="11">Ledger</text>
+              <!-- Network row -->
+              <rect x="40" y="300" width="130" height="44" rx="6" fill="#0c1a17" stroke="#2a4a3e" stroke-width="1"/>
+              <text x="105" y="318" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">Visa / MC</text>
+              <text x="105" y="333" text-anchor="middle" fill="#5c8a7a" font-family="system-ui" font-size="9">Card Networks</text>
+              <rect x="195" y="300" width="130" height="44" rx="6" fill="#0c1a17" stroke="#2a4a3e" stroke-width="1"/>
+              <text x="260" y="318" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">ACH / FedNow</text>
+              <text x="260" y="333" text-anchor="middle" fill="#5c8a7a" font-family="system-ui" font-size="9">Rails</text>
+              <rect x="350" y="300" width="130" height="44" rx="6" fill="#0c1a17" stroke="#2a4a3e" stroke-width="1"/>
+              <text x="415" y="318" text-anchor="middle" fill="#8ab8a6" font-family="system-ui" font-size="10">Bank Partners</text>
+              <text x="415" y="333" text-anchor="middle" fill="#5c8a7a" font-family="system-ui" font-size="9">Settlement</text>
+              <!-- Arrows -->
+              <path d="M105 184v16" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <path d="M260 184v16" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <path d="M415 184v16" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <path d="M105 244v56" stroke="#1a2e28" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <path d="M260 244v56" stroke="#1a2e28" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <path d="M415 244v56" stroke="#1a2e28" stroke-width="1.5" stroke-dasharray="3 3"/>
+            </svg>
+          </div>
+          <div class="deepdive-text reveal">
+            <div class="deepdive-item">
+              <h3 class="deepdive-item-title">Modular by design</h3>
+              <p>Use only the products you need. Payments API standalone, or combine with lending and issuing for a full embedded-finance stack.</p>
+            </div>
+            <div class="deepdive-item">
+              <h3 class="deepdive-item-title">Banking-as-a-Service under the hood</h3>
+              <p>We partner with column and lead bank to provide FDIC-insured deposit accounts, credit origination, and card program management — abstracted behind a clean REST API.</p>
+            </div>
+            <div class="deepdive-item">
+              <h3 class="deepdive-item-title">Real-time everything</h3>
+              <p>Webhooks for every state transition. Live balance checks. Instant payment confirmation with idempotency guarantees. Your users never wait.</p>
+            </div>
+            <div class="deepdive-item">
+              <h3 class="deepdive-item-title">Enterprise security defaults</h3>
+              <p>End-to-end encryption, tokenization of sensitive data, role-based access controls, and SOC 2 Type II controls inherited by every API consumer.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Metrics -->
+    <section class="section stats-section" aria-label="Payglide by the numbers">
+      <div class="container">
+        <div class="section-label">Metrics</div>
+        <h2 class="section-title">Trusted at scale</h2>
+        <div class="stats-grid">
+          <div class="stat reveal">
+            <span class="stat-value" data-target="99.99">0</span>
+            <span class="stat-suffix">%</span>
+            <span class="stat-label">Uptime SLA</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat-value" data-target="200">0</span>
+            <span class="stat-suffix">ms</span>
+            <span class="stat-label">Median API latency</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat-value" data-target="45">0</span>
+            <span class="stat-suffix">+</span>
+            <span class="stat-label">US states licensed</span>
+          </div>
+          <div class="stat reveal">
+            <span class="stat-value" data-target="12">0</span>
+            <span class="stat-suffix">B</span>
+            <span class="stat-label">Transactions processed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials-section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-label">Testimonials</div>
+        <h2 id="testimonials-title" class="section-title">What our partners say</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+            </div>
+            <p class="testimonial-text">"Payglide cut our payments integration from an estimated 6 months down to 3 weeks. The compliance automation alone saved us from hiring two full-time legal staff."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">SK</div>
+              <div>
+                <cite class="testimonial-name">Sara Kapoor</cite>
+                <span class="testimonial-role">CTO, CommerceStack</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+            </div>
+            <p class="testimonial-text">"We evaluated Stripe, Adyen, and Marqeta separately — Payglide was the first platform that unified payments and issuing on one API. Our card program launched 60 days ahead of schedule."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">MR</div>
+              <div>
+                <cite class="testimonial-name">Marcus Rivera</cite>
+                <span class="testimonial-role">VP Engineering, Finlytics</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-stars" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981"><path d="M8 1l1.5 5H14l-4 3 1.5 5L8 11l-4 3 1.5-5L2 6h4.5z"/></svg>
+            </div>
+            <p class="testimonial-text">"The embedded lending module let our marketplace offer seller financing in 4 weeks — something we were told would take 9 months. Payglide's risk engine gives us confidence."</p>
+            <footer class="testimonial-author">
+              <div class="testimonial-avatar" aria-hidden="true">AT</div>
+              <div>
+                <cite class="testimonial-name">Aisha Toure</cite>
+                <span class="testimonial-role">Head of Product, ShelfSpace</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section pricing-section" aria-labelledby="pricing-title">
+      <div class="container">
+        <div class="section-label">Pricing</div>
+        <h2 id="pricing-title" class="section-title">Simple, transparent pricing</h2>
+        <p class="section-desc">Pay only for what you use. Volume discounts available for high-growth platforms.</p>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <div class="pricing-header">
+              <h3 class="pricing-name">Starter</h3>
+              <p class="pricing-desc">For early-stage platforms and MVPs.</p>
+            </div>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">0</span>
+              <span class="pricing-period">/mo</span>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Up to 1,000 transactions
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Payments API only
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Standard webhooks
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Community support
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn">Get Started</a>
+          </article>
+          <article class="pricing-card pricing-card-featured reveal" aria-label="Most popular plan">
+            <div class="pricing-badge">Most Popular</div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Growth</h3>
+              <p class="pricing-desc">For scaling platforms with multiple products.</p>
+            </div>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">499</span>
+              <span class="pricing-period">/mo</span>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Up to 50,000 transactions
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Payments + Lending + Cards
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                KYC / AML included
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Priority support (4h SLA)
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Dedicated integration engineer
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-primary pricing-btn">Start Free Trial</a>
+          </article>
+          <article class="pricing-card reveal">
+            <div class="pricing-header">
+              <h3 class="pricing-name">Enterprise</h3>
+              <p class="pricing-desc">For high-volume platforms and financial institutions.</p>
+            </div>
+            <div class="pricing-amount">
+              <span class="pricing-currency">$</span>
+              <span class="pricing-value">Custom</span>
+            </div>
+            <ul class="pricing-features" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Unlimited transactions
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                All products + treasury
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Custom compliance rules
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                Dedicated support team
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="#10b981" aria-hidden="true"><path d="M13.3 4.3L6 11.6 2.7 8.3l1.4-1.4L6 8.8l5.9-5.9 1.4 1.4z"/></svg>
+                On-premise option
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline pricing-btn">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section id="faq" class="section faq-section" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <div class="section-label">Support</div>
+        <h2 id="faq-title" class="section-title">Frequently asked questions</h2>
+        <div class="faq-list" role="list">
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>How long does integration take?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Most platforms process their first live transaction within 30 minutes of receiving API keys. A full integration — including KYC flows, webhooks, and reconciliation — typically takes 1-2 weeks. Enterprise deployments with custom compliance rules average 4-6 weeks.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>What countries and currencies do you support?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>We support payments in 30+ countries and 45 currencies. Our license portfolio covers all 50 US states plus the EU, UK, Canada, Australia, and Singapore. Settlement can be in USD, EUR, GBP, CAD, or AUD.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>Do I need my own money transmitter license?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>No. Payglide operates as your payment facilitator and licensed money transmitter. You can enable payments, lending, and card issuing under our regulatory umbrella — no individual licensing required. We file all state-level reports on your behalf.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>How does settlement work?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Funds settle to your platform's operating account on a rolling basis. Card payments settle in 24 hours, ACH in 2 business days, and RTP in real-time. You control the payout schedule to your sub-merchants or end users via the API.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>What are the transaction fees?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>Our standard pricing is 2.9% + $0.30 per successful card charge (visa/mc/amex at the same rate). ACH payments are 0.8% capped at $5. Volume discounts are available starting at $100k monthly processing volume. There are no setup, monthly minimum, or PCI compliance fees.</p>
+            </div>
+          </details>
+          <details class="faq-item" role="listitem">
+            <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+              <span>How do you handle disputes and chargebacks?</span>
+              <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M6 8l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </summary>
+            <div class="faq-answer">
+              <p>We provide a full dispute management dashboard and API. Chargebacks are automatically surfaced via webhooks, evidence can be submitted programmatically, and our machine-learning models flag potentially fraudulent transactions before they become disputes. Average dispute resolution time is 14 days.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section id="contact" class="section cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card">
+          <h2 id="cta-title" class="cta-title">Ready to embed fintech?</h2>
+          <p class="cta-text">Join hundreds of platforms using Payglide to launch financial products their users love. Get your sandbox API key in under 60 seconds — no sales call required.</p>
+          <div class="cta-actions">
+            <a href="#" class="btn btn-primary btn-lg">Get Your API Key</a>
+            <a href="#" class="btn btn-outline btn-lg">Talk to Sales</a>
+          </div>
+          <p class="cta-footnote">No credit card required. Rate limited sandbox included free forever.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo-link" aria-label="Payglide home">
+            <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="#10b981"/>
+              <path d="M10 20V12l6 4-6 4z" fill="#fff"/>
+              <path d="M16 20V12l6 4-6 4z" fill="#fff" opacity="0.6"/>
+              <path d="M22 20V12l6 4-6 4z" fill="#fff" opacity="0.3"/>
+            </svg>
+            <span class="logo-text">Payglide</span>
+          </a>
+          <p class="footer-tagline">Embedded payments infrastructure for modern platforms. One API for payments, lending, and card issuing.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Payglide on Twitter">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M18.258 4.808c.012.178.012.356.012.534 0 5.45-4.148 11.734-11.734 11.734A11.66 11.66 0 010 15.332a8.27 8.27 0 006.094-1.704 4.123 4.123 0 01-3.85-2.86 4.15 4.15 0 001.86-.07 4.12 4.12 0 01-3.304-4.04v-.052a4.1 4.1 0 001.866.514A4.12 4.12 0 01.836 4.47a11.69 11.69 0 008.48 4.3 4.12 4.12 0 017.018-3.758 8.212 8.212 0 002.616-1 4.134 4.134 0 01-1.812 2.28 8.188 8.188 0 002.12-.582 8.346 8.346 0 01-1.84 1.908z"/></svg>
+            </a>
+            <a href="#" aria-label="Payglide on LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M2.5 3.75A1.25 1.25 0 013.75 2.5h12.5a1.25 1.25 0 011.25 1.25v12.5a1.25 1.25 0 01-1.25 1.25H3.75a1.25 1.25 0 01-1.25-1.25V3.75zM6 8v6.5H3.5V8H6zm.3-2.25a1.4 1.4 0 01-2.8 0 1.4 1.4 0 012.8 0zM11 11v3.5H8.5V11c0-1 .4-1.5 1-1.5s1 .4 1 1.5zm4.5 3.5H13v-3.25c0-1.24-.6-2-1.5-2s-1.5.76-1.5 2v3.25H7.5V8h2.5v1.25A2.5 2.5 0 0114 11v3.5z"/></svg>
+            </a>
+            <a href="#" aria-label="Payglide on GitHub">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 0C4.477 0 0 4.477 0 10c0 4.42 2.865 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.57 9.57 0 0110 4.84c.85.004 1.7.115 2.5.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86v2.75c0 .27.18.58.69.48A10.01 10.01 0 0020 10c0-5.523-4.477-10-10-10z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Products</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#">Payments API</a></li>
+            <li><a href="#">Card Issuing</a></li>
+            <li><a href="#">Lending</a></li>
+            <li><a href="#">KYC / Identity</a></li>
+            <li><a href="#">Payouts</a></li>
+            <li><a href="#">Treasury</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Resources</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Changelog</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year"></span> Payglide, Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

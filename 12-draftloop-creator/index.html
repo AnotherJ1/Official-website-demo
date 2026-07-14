@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draftloop — Creator content workflow & scheduling, simplified</title>
+  <meta name="description" content="Draftloop helps creators plan, draft, review, and schedule content across platforms — all in one playful workspace. Stop juggling tools, start shipping.">
+  <link rel="canonical" href="https://draftloop.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Draftloop — Creator content workflow & scheduling">
+  <meta property="og:description" content="Plan, draft, review, and schedule content across platforms — all in one playful workspace.">
+  <meta property="og:url" content="https://draftloop.app/">
+  <meta property="og:site_name" content="Draftloop">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Draftloop — Creator content workflow & scheduling">
+  <meta name="twitter:description" content="Plan, draft, review, and schedule content across platforms — all in one playful workspace.">
+
+  <!-- JSON-LD Organization Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Draftloop",
+    "url": "https://draftloop.app/",
+    "description": "Draftloop helps creators plan, draft, review, and schedule content across platforms — all in one playful workspace.",
+    "foundingDate": "2025",
+    "slogan": "Your content rhythm, perfected.",
+    "knowsAbout": ["Content scheduling", "Social media management", "Creator workflow"],
+    "offers": {
+      "@type": "Offer",
+      "name": "Draftloop Plans",
+      "description": "Free, Pro, and Team pricing tiers for content creators"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== STICKY HEADER ========== -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Draftloop home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#logo-grad)"/>
+          <path d="M9 16l4 4 10-10" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32">
+              <stop stop-color="#ec4899"/>
+              <stop offset="1" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">Draftloop</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cta-final" class="btn btn--primary btn--sm">Get Started</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape--1"></div>
+        <div class="shape shape--2"></div>
+        <div class="shape shape--3"></div>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-content">
+          <span class="badge">Now in public beta</span>
+          <h1 class="hero-title">Your content rhythm,<br><span class="gradient-text">perfected.</span></h1>
+          <p class="hero-subtitle">Draftloop is the playful workspace where creators plan, draft, review, and schedule content across every platform — without the chaos of a dozen tabs.</p>
+          <div class="hero-actions">
+            <a href="#cta-final" class="btn btn--primary btn--lg">Start for free</a>
+            <a href="#how-it-works" class="btn btn--outline btn--lg">See how it works</a>
+          </div>
+        </div>
+        <div class="hero-visual" role="img" aria-label="Content calendar illustration">
+          <!-- Inline SVG: playful content calendar -->
+          <svg class="calendar-svg" width="520" height="400" viewBox="0 0 520 400" fill="none" aria-hidden="true">
+            <!-- Calendar base -->
+            <rect x="60" y="50" width="400" height="300" rx="20" fill="#fff" stroke="#241726" stroke-width="4" style="transform:rotate(-2deg);transform-origin:center"/>
+            <rect x="60" y="50" width="400" height="60" rx="20" fill="url(#cal-header)" stroke="#241726" stroke-width="4"/>
+            <rect x="60" y="86" width="400" height="24" fill="url(#cal-header)"/>
+            <text x="260" y="88" text-anchor="middle" fill="#fff" font-weight="700" font-size="20" font-family="system-ui">July 2026</text>
+
+            <!-- Weekday labels -->
+            <text x="100" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Mon</text>
+            <text x="160" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Tue</text>
+            <text x="220" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Wed</text>
+            <text x="280" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Thu</text>
+            <text x="340" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Fri</text>
+            <text x="400" y="140" fill="#241726" font-size="12" font-weight="600" font-family="system-ui">Sat</text>
+            <!-- Days row 1 -->
+            <text x="112" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">1</text>
+            <text x="172" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">2</text>
+            <text x="232" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">3</text>
+            <text x="292" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">4</text>
+            <text x="352" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">5</text>
+            <text x="412" y="175" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">6</text>
+
+            <!-- Days row 2 -->
+            <text x="112" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">7</text>
+            <text x="172" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">8</text>
+            <!-- content dot -->
+            <circle cx="178" cy="220" r="3" fill="#ec4899"/>
+            <text x="232" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">9</text>
+            <circle cx="238" cy="220" r="3" fill="#f59e0b"/>
+            <text x="292" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">10</text>
+            <circle cx="298" cy="220" r="3" fill="#ec4899"/>
+            <text x="352" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">11</text>
+            <text x="412" y="215" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">12</text>
+
+            <!-- Days row 3 -->
+            <text x="112" y="255" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">13</text>
+            <circle cx="178" cy="260" r="3" fill="#f59e0b"/>
+            <rect x="150" y="238" width="44" height="44" rx="8" fill="url(#today-grad)" opacity="0.2" stroke="#ec4899" stroke-width="2"/>
+            <text x="172" y="255" text-anchor="middle" fill="#ec4899" font-size="14" font-weight="700" font-family="system-ui">14</text>
+            <text x="232" y="255" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">15</text>
+            <text x="292" y="255" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">16</text>
+            <circle cx="298" cy="260" r="3" fill="#ec4899"/>
+            <text x="352" y="255" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">17</text>
+            <text x="412" y="255" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">18</text>
+
+            <!-- Days row 4 -->
+            <text x="112" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">19</text>
+            <text x="172" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">20</text>
+            <circle cx="178" cy="300" r="3" fill="#ec4899"/>
+            <text x="232" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">21</text>
+            <text x="292" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">22</text>
+            <text x="352" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">23</text>
+            <text x="412" y="295" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">24</text>
+
+            <!-- Days row 5 -->
+            <text x="112" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">25</text>
+            <text x="172" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">26</text>
+            <text x="232" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">27</text>
+            <text x="292" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">28</text>
+            <text x="352" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">29</text>
+            <text x="412" y="335" text-anchor="middle" fill="#241726" font-size="14" font-family="system-ui">30</text>
+
+            <!-- Floating content cards -->
+            <g style="transform:rotate(4deg);transform-origin:460px 100px">
+              <rect x="440" y="80" width="100" height="50" rx="12" fill="#fff" stroke="#f59e0b" stroke-width="2" filter="url(#shadow)"/>
+              <text x="470" y="100" fill="#241726" font-size="8" font-weight="600" font-family="system-ui">📝 Draft</text>
+              <text x="460" y="118" fill="#ec4899" font-size="7" font-family="system-ui">Video script</text>
+            </g>
+            <g style="transform:rotate(-3deg);transform-origin:450px 360px">
+              <rect x="430" y="330" width="110" height="50" rx="12" fill="#fff" stroke="#ec4899" stroke-width="2" filter="url(#shadow)"/>
+              <text x="458" y="350" fill="#241726" font-size="8" font-weight="600" font-family="system-ui">📅 Scheduled</text>
+              <text x="448" y="368" fill="#f59e0b" font-size="7" font-family="system-ui">Tue 10am</text>
+            </g>
+
+            <!-- Checkmark overlay -->
+            <g style="transform:rotate(6deg);transform-origin:70px 320px">
+              <circle cx="70" cy="320" r="22" fill="#ec4899" stroke="#fff" stroke-width="3"/>
+              <path d="M60 320l6 6 12-12" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <defs>
+              <linearGradient id="cal-header" x1="0" y1="0" x2="400" y2="0">
+                <stop stop-color="#ec4899"/>
+                <stop offset="1" stop-color="#f59e0b"/>
+              </linearGradient>
+              <linearGradient id="today-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#ec4899"/>
+                <stop offset="1" stop-color="#f59e0b"/>
+              </linearGradient>
+              <filter id="shadow">
+                <feDropShadow dx="2" dy="4" stdDeviation="6" flood-color="#241726" flood-opacity="0.12"/>
+              </filter>
+            </defs>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRUST BAR ========== -->
+    <section class="trust-bar" id="trust-bar" aria-label="Trusted by creators">
+      <div class="trust-bar-inner">
+        <p class="trust-bar-label">Trusted by thousands of creators</p>
+        <div class="trust-logos">
+          <!-- Inline SVG logos (made-up creator brands) -->
+          <span class="trust-logo" aria-label="Creatoro">Creatoro</span>
+          <span class="trust-logo" aria-label="VidNest">VidNest</span>
+          <span class="trust-logo" aria-label="PodGrid">PodGrid</span>
+          <span class="trust-logo" aria-label="Streamly">Streamly</span>
+          <span class="trust-logo" aria-label="FameLab">FameLab</span>
+          <span class="trust-logo" aria-label="CollabKit">CollabKit</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FEATURES ========== -->
+    <section class="features section" id="features">
+      <div class="section-header">
+        <h2 class="section-title">Everything you need to ship content</h2>
+        <p class="section-desc">From first idea to published post — Draftloop keeps your workflow flowing.</p>
+      </div>
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <article class="feature-card card--tilt card--tilt-right reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fdf2f8"/>
+              <path d="M12 28V16l8-6 8 6v12a2 2 0 01-2 2H14a2 2 0 01-2-2z" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M20 22v6" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="20" cy="18" r="2" fill="#ec4899"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Visual Calendar</h3>
+          <p class="card-text">Drag-and-drop your content onto a beautiful calendar view. See your month at a glance and never miss a publish date.</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="feature-card card--tilt card--tilt-left reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fefce8"/>
+              <path d="M10 14h20M10 20h16M10 26h12" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="30" cy="26" r="5" fill="#f59e0b" stroke="#fff" stroke-width="1.5"/>
+              <path d="M28 26l1.5 1.5 3-3" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Smart Drafts</h3>
+          <p class="card-text">Write once, remix everywhere. Draft in our rich editor with platform previews for YouTube, TikTok, Instagram, and more.</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="feature-card card--tilt card--tilt-right reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fdf2f8"/>
+              <path d="M14 14h12a2 2 0 012 2v12a2 2 0 01-2 2H14a2 2 0 01-2-2V16a2 2 0 012-2z" stroke="#ec4899" stroke-width="2"/>
+              <path d="M16 8v4M24 8v4M12 20h16" stroke="#ec4899" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="20" cy="27" r="2" fill="#ec4899"/>
+              <path d="M18 27h4" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Auto-Schedule</h3>
+          <p class="card-text">Set your preferred posting times and let Draftloop intelligently slot your content where it performs best.</p>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="feature-card card--tilt card--tilt-left reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fefce8"/>
+              <circle cx="20" cy="20" r="12" stroke="#f59e0b" stroke-width="2" fill="none"/>
+              <path d="M20 12v8l6 3" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="14" cy="26" r="3" fill="#ec4899" opacity="0.3"/>
+              <circle cx="27" cy="15" r="2.5" fill="#ec4899" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Analytics Snapshot</h3>
+          <p class="card-text">Know what's working. At-a-glance metrics across platforms, weekly performance reports, and content scorecards.</p>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="feature-card card--tilt card--tilt-right reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fdf2f8"/>
+              <path d="M8 22c0-4 4-8 12-8s12 4 12 8" stroke="#ec4899" stroke-width="2" stroke-linecap="round" fill="none"/>
+              <circle cx="20" cy="22" r="5" stroke="#ec4899" stroke-width="2" fill="none"/>
+              <circle cx="20" cy="22" r="2" fill="#ec4899"/>
+              <path d="M12 30l4-6M28 30l-4-6" stroke="#ec4899" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Collab Review</h3>
+          <p class="card-text">Share drafts with your editor or team. Leave inline comments, track changes, and get sign-off without leaving the app.</p>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="feature-card card--tilt card--tilt-left reveal">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+              <rect width="40" height="40" rx="10" fill="#fefce8"/>
+              <rect x="8" y="14" width="24" height="16" stroke="#f59e0b" stroke-width="2" rx="3" fill="none"/>
+              <path d="M14 8v6M26 8v6" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12 20h16M12 26h10" stroke="#ec4899" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+            </svg>
+          </div>
+          <h3 class="card-title">Cross-Platform Publish</h3>
+          <p class="card-text">Publish to YouTube, TikTok, Instagram, Twitter, and LinkedIn simultaneously — with platform-specific formatting for each.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-it-works section" id="how-it-works">
+      <div class="section-header">
+        <h2 class="section-title">From spark to publish in four steps</h2>
+        <p class="section-desc">No steep learning curve. No complex dashboards. Just a flow that feels good.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">1</div>
+          <div class="step-content">
+            <h3 class="step-title">Capture your idea</h3>
+            <p class="step-text">Jot down a thought, upload a file, or clip from anywhere. Draftloop organizes raw inspiration into your content queue.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">2</div>
+          <div class="step-content">
+            <h3 class="step-title">Draft and refine</h3>
+            <p class="step-text">Write in our focused editor with platform previews. Loop in collaborators for feedback with inline comments and version history.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">3</div>
+          <div class="step-content">
+            <h3 class="step-title">Review and approve</h3>
+            <p class="step-text">Use the built-in review workflow to get sign-off. See suggested publishing times based on your audience data.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">4</div>
+          <div class="step-content">
+            <h3 class="step-title">Schedule and ship</h3>
+            <p class="step-text">One click publishes everywhere — or queue it up in your calendar and let Draftloop post at peak hours automatically.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PRODUCT DEEP-DIVE ========== -->
+    <section class="deep-dive section" id="deep-dive">
+      <div class="section-header">
+        <h2 class="section-title">Designed for the way creators actually work</h2>
+        <p class="section-desc">Most tools treat scheduling like a spreadsheet. Draftloop treats it like a creative practice.</p>
+      </div>
+      <div class="dive-grid">
+        <div class="dive-card dive-card--wide reveal">
+          <div class="dive-visual" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <rect width="80" height="80" rx="20" fill="#fdf2f8"/>
+              <path d="M24 40l12-12 8 8 12-12" stroke="#ec4899" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <path d="M54 28h-6a4 4 0 00-4 4v6" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+              <circle cx="56" cy="52" r="10" fill="#fff" stroke="#ec4899" stroke-width="2"/>
+              <text x="56" y="55" text-anchor="middle" fill="#ec4899" font-size="11" font-weight="700" font-family="system-ui">AI</text>
+            </svg>
+          </div>
+          <h3 class="dive-title">AI-assisted captioning</h3>
+          <p class="dive-text">Our built-in AI rewrites your caption for each platform's tone and length limits. One draft becomes a tweet, a TikTok description, a LinkedIn post, and a YouTube blurb — all consistent, all on-brand. Fine-tune the style guide per project.</p>
+        </div>
+        <div class="dive-card reveal">
+          <div class="dive-visual" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <rect width="80" height="80" rx="20" fill="#fefce8"/>
+              <rect x="18" y="14" width="44" height="44" rx="8" stroke="#f59e0b" stroke-width="2.5" fill="none"/>
+              <path d="M32 28h16M32 36h16M32 44h8" stroke="#f59e0b" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 68l12-12 8 8L52 46" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+          </div>
+          <h3 class="dive-title">Batch processing</h3>
+          <p class="dive-text">Record a week's worth of content in one sitting. Draftloop helps you batch-edit metadata, thumbnails, and descriptions so you stay ahead, not behind.</p>
+        </div>
+        <div class="dive-card reveal">
+          <div class="dive-visual" aria-hidden="true">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+              <rect width="80" height="80" rx="20" fill="#fdf2f8"/>
+              <path d="M18 40h44M40 18v44" stroke="#ec4899" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+              <circle cx="40" cy="40" r="12" stroke="#ec4899" stroke-width="2.5" fill="none"/>
+              <circle cx="40" cy="40" r="5" fill="#ec4899"/>
+            </svg>
+          </div>
+          <h3 class="dive-title">Unified inbox</h3>
+          <p class="dive-text">Comments, mentions, and collaboration requests from all platforms land in one place. No more checking five apps to see if your edit was approved.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== STATS / METRICS ========== -->
+    <section class="stats section" id="stats" aria-label="Draftloop by the numbers">
+      <div class="stats-inner">
+        <div class="stat reveal">
+          <span class="stat-number" data-count="47">0</span>
+          <span class="stat-label">Hours saved per month</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-number" data-count="12">0</span>
+          <span class="stat-label">Platforms supported</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-number" data-count="34000">0</span>
+          <span class="stat-label">Active creators</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-number" data-count="98">0</span>
+          <span class="stat-label">% Uptime guaranteed</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials section" id="testimonials">
+      <div class="section-header">
+        <h2 class="section-title">Loved by creators</h2>
+        <p class="section-desc">Here's what the community is saying about Draftloop.</p>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial reveal">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+          </div>
+          <p class="testimonial-text">"Draftloop completely changed how I plan my YouTube uploads. The calendar view alone saves me hours every week. I went from chaotic sticky notes to a beautiful, organized pipeline."</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true" style="background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2236%22 height=%2236%22><rect width=%2236%22 height=%2236%22 rx=%2218%22 fill=%22%23fdf2f8%22/><circle cx=%2218%22 cy=%2214%22 r=%226%22 fill=%22%23ec4899%22/><path d=%22M6 34c0-6 6-10 12-10s12 4 12 10%22 fill=%22%23ec4899%22/></svg>') center/cover no-repeat"></div>
+            <div>
+              <cite class="author-name">Jamie Chen</cite>
+              <span class="author-role">Tech YouTuber, 140K subscribers</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial reveal">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+          </div>
+          <p class="testimonial-text">"Managing three brand accounts was a nightmare until we found Draftloop. The cross-platform publishing and collab review tools are game-changers for our small team."</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true" style="background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2236%22 height=%2236%22><rect width=%2236%22 height=%2236%22 rx=%2218%22 fill=%22%23fefce8%22/><circle cx=%2218%22 cy=%2214%22 r=%226%22 fill=%22%23f59e0b%22/><path d=%22M6 34c0-6 6-10 12-10s12 4 12 10%22 fill=%22%23f59e0b%22/></svg>') center/cover no-repeat"></div>
+            <div>
+              <cite class="author-name">Aisha Patel</cite>
+              <span class="author-role">Social Media Manager, Beam Studio</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonial reveal">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="#f59e0b"><path d="M9 0l2.2 6.8L18 7l-5.4 4.6 2 6.4L9 13.8 3.4 18l2-6.4L0 7l6.8-.2z"/></svg>
+          </div>
+          <p class="testimonial-text">"The AI caption remixing feature is pure wizardry. I write one long-form caption and Draftloop adapts it for each platform. My engagement went up 40% in the first month."</p>
+          <footer class="testimonial-author">
+            <div class="author-avatar" aria-hidden="true" style="background:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2236%22 height=%2236%22><rect width=%2236%22 height=%2236%22 rx=%2218%22 fill=%22%23fdf2f8%22/><circle cx=%2218%22 cy=%2214%22 r=%226%22 fill=%22%23ec4899%22/><path d=%22M6 34c0-6 6-10 12-10s12 4 12 10%22 fill=%22%23ec4899%22/></svg>') center/cover no-repeat"></div>
+            <div>
+              <cite class="author-name">Marcus Webb</cite>
+              <span class="author-role">Creator & Podcaster, 85K followers</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ========== PRICING ========== -->
+    <section class="pricing section" id="pricing">
+      <div class="section-header">
+        <h2 class="section-title">Simple pricing, no surprises</h2>
+        <p class="section-desc">Start free, upgrade when you outgrow us. All plans include a 14-day free trial of Pro features.</p>
+      </div>
+      <div class="pricing-grid">
+        <!-- Free -->
+        <article class="pricing-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Starter</h3>
+            <p class="pricing-price">Free</p>
+            <p class="pricing-period">Forever</p>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>Up to 12 scheduled posts</li>
+            <li>2 platforms connected</li>
+            <li>Basic calendar view</li>
+            <li>Single user</li>
+          </ul>
+          <a href="#cta-final" class="btn btn--outline btn--full">Get started</a>
+        </article>
+
+        <!-- Pro -->
+        <article class="pricing-card pricing-card--featured reveal">
+          <span class="pricing-badge">Most popular</span>
+          <div class="pricing-header">
+            <h3 class="pricing-name">Pro</h3>
+            <p class="pricing-price"><span class="currency">$</span>19</p>
+            <p class="pricing-period">per month, billed monthly</p>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>Unlimited scheduled posts</li>
+            <li>8 platforms connected</li>
+            <li>AI caption remixing</li>
+            <li>Calendar with drag-and-drop</li>
+            <li>Analytics dashboard</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#cta-final" class="btn btn--primary btn--full">Start free trial</a>
+        </article>
+
+        <!-- Team -->
+        <article class="pricing-card reveal">
+          <div class="pricing-header">
+            <h3 class="pricing-name">Team</h3>
+            <p class="pricing-price"><span class="currency">$</span>49</p>
+            <p class="pricing-period">per month, up to 5 seats</p>
+          </div>
+          <ul class="pricing-features" role="list">
+            <li>Everything in Pro</li>
+            <li>Unlimited platforms</li>
+            <li>Collab review workflow</li>
+            <li>Role-based access</li>
+            <li>Custom approval flows</li>
+            <li>Dedicated account manager</li>
+          </ul>
+          <a href="#cta-final" class="btn btn--outline btn--full">Contact sales</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq section" id="faq">
+      <div class="section-header">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <p class="section-desc">Everything you need to know about Draftloop.</p>
+      </div>
+      <div class="faq-list" role="list">
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">Which platforms does Draftloop support?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Draftloop supports YouTube, TikTok, Instagram, Twitter/X, LinkedIn, Facebook, Pinterest, and Twitch. Pro plans unlock all eight, while Starter covers any two.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">Can I collaborate with my team on drafts?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes. The Team plan includes full collaboration features: real-time co-editing, inline comments, version history, and role-based approval workflows so nothing goes live without sign-off.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">Is there a mobile app?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>We are currently iOS and Android native apps in closed beta. Web works beautifully on mobile browsers in the meantime — full calendar, editor, and scheduling all available.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">What happens if I cancel my subscription?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Your scheduled posts will still publish through the end of your billing cycle. After that, your content history and drafts are preserved for 90 days in case you come back. No lock-in, no tricks.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">Do you offer discounts for annual billing?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>We do! Annual Pro is $190/year (save $38) and annual Team is $490/year (save $98). You also get two months free and priority support on annual plans.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span class="faq-question-text">How does the AI caption remixing work?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Write one master caption and our AI adapts it to each platform's ideal tone, length, and formatting. A YouTube description expands to 500+ words with timestamps; a TikTok version condenses to punchy hook-driven text. You can edit any variant manually before publishing.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ========== FINAL CTA ========== -->
+    <section class="cta-final section" id="cta-final">
+      <div class="cta-inner">
+        <div class="cta-shapes" aria-hidden="true">
+          <div class="shape shape--4"></div>
+          <div class="shape shape--5"></div>
+        </div>
+        <h2 class="cta-title">Ready to find your content rhythm?</h2>
+        <p class="cta-text">Join 34,000+ creators who have stopped juggling tools and started shipping. Draftloop is free to start, and your first 14 days of Pro are on us.</p>
+        <div class="cta-actions">
+          <a href="#" class="btn btn--primary btn--lg">Start for free</a>
+          <a href="#faq" class="btn btn--outline btn--lg">Still have questions?</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="/" class="logo" aria-label="Draftloop home">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="8" fill="url(#logo-grad-f)"/>
+            <path d="M9 16l4 4 10-10" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="logo-grad-f" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#ec4899"/>
+                <stop offset="1" stop-color="#f59e0b"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">Draftloop</span>
+        </a>
+        <p class="footer-tagline">Your content rhythm, perfected.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4 class="footer-heading">Product</h4>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#deep-dive">Deep Dive</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Company</h4>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Kit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Support</h4>
+          <ul role="list">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">API Docs</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Legal</h4>
+          <ul role="list">
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">DPA</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="copyright">&copy; <span id="year"></span> Draftloop, Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

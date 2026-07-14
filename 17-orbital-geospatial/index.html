@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbital — Geospatial Intelligence &amp; Satellite Imagery Analytics</title>
+  <meta name="description" content="Orbital transforms raw satellite imagery into actionable geospatial intelligence. Real-time change detection, land-use classification, and infrastructure monitoring from space.">
+  <link rel="canonical" href="https://orbitalgeo.io/">
+  <meta property="og:title" content="Orbital — Geospatial Intelligence &amp; Satellite Imagery Analytics">
+  <meta property="og:description" content="Transform raw satellite imagery into actionable geospatial intelligence with Orbital's AI-powered platform.">
+  <meta property="og:url" content="https://orbitalgeo.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Orbital",
+    "url": "https://orbitalgeo.io",
+    "description": "AI-powered geospatial intelligence platform transforming satellite imagery into actionable insights for agriculture, infrastructure, defense, and environmental monitoring.",
+    "foundingDate": "2023",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@orbitalgeo.io",
+      "contactType": "sales"
+    },
+    "sameAs": [
+      "https://linkedin.com/company/orbitalgeo",
+      "https://twitter.com/orbitalgeo"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Orbital home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <circle cx="16" cy="16" r="6" fill="#0ea5e9"/>
+          <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#22d3ee" stroke-width="1.5" fill="none" transform="rotate(-20 16 16)"/>
+          <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#0ea5e9" stroke-width="1.5" fill="none" transform="rotate(70 16 16)"/>
+          <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#22d3ee" stroke-width="1.5" fill="none" transform="rotate(40 16 16)"/>
+        </svg>
+        <span class="logo-text">Orbital</span>
+      </a>
+      <nav class="site-nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" type="button">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="sr-only">Menu</span>
+        </button>
+        <ul id="nav-menu" class="nav-menu" role="list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#platform" class="nav-link">Platform</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-grid" aria-hidden="true">
+        <svg class="hero-grid-svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+              <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#0ea5e9" stroke-width="0.3" opacity="0.15"/>
+            </pattern>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="100%" height="100%" fill="url(#grid)"/>
+          <circle cx="600" cy="400" r="300" fill="url(#glow)"/>
+        </svg>
+      </div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-badge">Now in Early Access</p>
+          <h1 id="hero-title">See the World<br>Change in Real Time</h1>
+          <p class="hero-subtitle">Orbital's AI engine processes petabytes of satellite imagery daily — detecting change, classifying land use, and delivering geospatial intelligence before it is too late.</p>
+          <div class="hero-actions">
+            <a href="#pricing" class="btn btn-primary">Start Free Trial</a>
+            <a href="#platform" class="btn btn-secondary">Explore Platform</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="globe-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="globe-grad" cx="40%" cy="35%" r="60%">
+                <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="glow-filter">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- Globe base -->
+            <circle cx="200" cy="200" r="120" fill="#0c1427" stroke="#0ea5e9" stroke-width="1" opacity="0.6"/>
+            <circle cx="200" cy="200" r="120" fill="url(#globe-grad)"/>
+            <!-- Continents (abstract) -->
+            <path d="M160 140 Q180 135 190 150 Q200 170 185 185 Q170 175 160 180 Q145 170 150 155 Z" fill="#0ea5e9" opacity="0.5"/>
+            <path d="M210 160 Q230 150 245 170 Q250 190 240 205 Q225 200 215 210 Q205 195 210 180 Z" fill="#0ea5e9" opacity="0.4"/>
+            <path d="M170 210 Q190 200 200 220 Q195 240 180 245 Q165 235 170 220 Z" fill="#0ea5e9" opacity="0.35"/>
+            <path d="M230 215 Q245 210 255 225 Q250 240 240 245 Q230 235 230 220 Z" fill="#0ea5e9" opacity="0.3"/>
+            <path d="M145 175 Q155 170 160 180 Q155 190 145 185 Z" fill="#0ea5e9" opacity="0.25"/>
+            <!-- Grid lines on globe -->
+            <ellipse cx="200" cy="200" rx="120" ry="40" fill="none" stroke="#22d3ee" stroke-width="0.6" opacity="0.3"/>
+            <ellipse cx="200" cy="200" rx="40" ry="120" fill="none" stroke="#22d3ee" stroke-width="0.6" opacity="0.3"/>
+            <ellipse cx="200" cy="200" rx="85" ry="85" fill="none" stroke="#22d3ee" stroke-width="0.6" opacity="0.25"/>
+            <!-- Orbit rings -->
+            <ellipse cx="200" cy="200" rx="180" ry="60" fill="none" stroke="#22d3ee" stroke-width="1.2" opacity="0.4" transform="rotate(-25 200 200)">
+              <animateTransform attributeName="transform" type="rotate" from="-25 200 200" to="335 200 200" dur="20s" repeatCount="indefinite"/>
+            </ellipse>
+            <ellipse cx="200" cy="200" rx="160" ry="50" fill="none" stroke="#0ea5e9" stroke-width="0.8" opacity="0.25" transform="rotate(40 200 200)">
+              <animateTransform attributeName="transform" type="rotate" from="40 200 200" to="400 200 200" dur="28s" repeatCount="indefinite"/>
+            </ellipse>
+            <!-- Orbiting dots -->
+            <circle r="4" fill="#22d3ee" opacity="0.9" filter="url(#glow-filter)">
+              <animateMotion dur="12s" repeatCount="indefinite" path="M200,50 A150,50 -25 1 1 200,350 A150,50 -25 1 1 200,50"/>
+            </circle>
+            <circle r="3" fill="#0ea5e9" opacity="0.7">
+              <animateMotion dur="18s" repeatCount="indefinite" path="M200,60 A140,45 40 1 0 200,340 A140,45 40 1 0 200,60"/>
+            </circle>
+            <!-- Scanning arc -->
+            <path d="M80 200 A120 120 0 0 1 320 200" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.5" stroke-dasharray="4 8">
+              <animate attributeName="stroke-dashoffset" from="0" to="24" dur="2s" repeatCount="indefinite"/>
+            </path>
+            <!-- Map pins -->
+            <circle cx="175" cy="155" r="4" fill="#22d3ee" opacity="0.8"/>
+            <circle cx="230" cy="190" r="3" fill="#0ea5e9" opacity="0.7"/>
+            <circle cx="190" cy="230" r="3.5" fill="#22d3ee" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Logo Bar -->
+    <section class="trust-bar" aria-label="Trusted by leading organizations">
+      <div class="trust-inner">
+        <p class="trust-label">Trusted by leading geospatial teams worldwide</p>
+        <div class="trust-logos">
+          <svg class="trust-logo" viewBox="0 0 140 32" aria-label="AeroMap logo" role="img">
+            <rect x="0" y="4" width="28" height="24" rx="3" fill="#0ea5e9" opacity="0.3"/>
+            <path d="M6 20 L10 10 L14 18 L18 8 L22 20" stroke="#0ea5e9" stroke-width="2" fill="none" opacity="0.7"/>
+            <text x="34" y="22" fill="#94a3b8" font-size="14" font-family="system-ui" font-weight="600">AeroMap</text>
+          </svg>
+          <svg class="trust-logo" viewBox="0 0 140 32" aria-label="TerraSight logo" role="img">
+            <circle cx="14" cy="16" r="10" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.4"/>
+            <circle cx="14" cy="16" r="4" fill="#22d3ee" opacity="0.5"/>
+            <text x="32" y="22" fill="#94a3b8" font-size="14" font-family="system-ui" font-weight="600">TerraSight</text>
+          </svg>
+          <svg class="trust-logo" viewBox="0 0 140 32" aria-label="GeoSphere logo" role="img">
+            <path d="M2 26 L14 4 L26 26" stroke="#0ea5e9" stroke-width="2" fill="none" opacity="0.5"/>
+            <path d="M6 20 L14 10 L22 20" stroke="#22d3ee" stroke-width="1.5" fill="none" opacity="0.4"/>
+            <text x="32" y="22" fill="#94a3b8" font-size="14" font-family="system-ui" font-weight="600">GeoSphere</text>
+          </svg>
+          <svg class="trust-logo" viewBox="0 0 140 32" aria-label="SatMap logo" role="img">
+            <rect x="0" y="2" width="24" height="24" rx="2" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.5"/>
+            <rect x="4" y="6" width="16" height="16" rx="1" fill="#22d3ee" opacity="0.15"/>
+            <text x="30" y="22" fill="#94a3b8" font-size="14" font-family="system-ui" font-weight="600">SatMap</text>
+          </svg>
+          <svg class="trust-logo" viewBox="0 0 140 32" aria-label="OrbitInsight logo" role="img">
+            <circle cx="14" cy="16" r="12" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.3"/>
+            <path d="M14 4 L14 16 L24 20" stroke="#22d3ee" stroke-width="2" fill="none" opacity="0.6"/>
+            <text x="32" y="22" fill="#94a3b8" font-size="14" font-family="system-ui" font-weight="600">OrbitInsight</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid -->
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="section-header">
+        <p class="section-label">Platform Capabilities</p>
+        <h2 id="features-title">Intelligence From Every Pixel</h2>
+        <p class="section-desc">Orbital combines computer vision, SAR, and multispectral analysis into a single unified pipeline.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="40" height="40" rx="4" fill="#0ea5e9" opacity="0.1" stroke="#0ea5e9" stroke-width="1"/>
+              <rect x="10" y="10" width="12" height="12" rx="2" fill="#0ea5e9" opacity="0.25"/>
+              <rect x="26" y="10" width="12" height="12" rx="2" fill="#22d3ee" opacity="0.2"/>
+              <rect x="10" y="26" width="12" height="12" rx="2" fill="#22d3ee" opacity="0.15"/>
+              <rect x="26" y="26" width="12" height="12" rx="2" fill="#0ea5e9" opacity="0.2"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Change Detection</h3>
+          <p class="feature-desc">Sub-meter resolution change alerts within hours, not weeks. Orbital compares historical and recent passes to flag terrain modifications, new construction, and environmental shifts automatically.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="18" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.5"/>
+              <circle cx="24" cy="24" r="10" fill="#22d3ee" opacity="0.12" stroke="#22d3ee" stroke-width="1"/>
+              <circle cx="24" cy="24" r="4" fill="#0ea5e9" opacity="0.3"/>
+              <path d="M24 6 L24 12 M24 36 L24 42 M6 24 L12 24 M36 24 L42 24" stroke="#22d3ee" stroke-width="1.5" opacity="0.4"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Land-Use Classification</h3>
+          <p class="feature-desc">Automated segmentation of agricultural zones, urban development, forest cover, and water bodies using deep-learning models trained on millions of annotated satellite scenes.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <polygon points="24,6 40,16 40,36 24,46 8,36 8,16" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.5"/>
+              <polygon points="24,14 34,20 34,32 24,38 14,32 14,20" fill="#22d3ee" opacity="0.1" stroke="#22d3ee" stroke-width="1"/>
+              <circle cx="24" cy="26" r="4" fill="#0ea5e9" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Infrastructure Monitoring</h3>
+          <p class="feature-desc">Track pipelines, power lines, roads, and construction sites from orbit. Receive polygon-level diffs with confidence scores for every detected alteration.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="4" width="40" height="40" rx="20" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity="0.4"/>
+              <path d="M16 28 Q20 18 24 24 Q28 14 32 28" stroke="#0ea5e9" stroke-width="2" fill="none" opacity="0.6"/>
+              <circle cx="24" cy="16" r="3" fill="#22d3ee" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Agricultural Analytics</h3>
+          <p class="feature-desc">NDVI, soil moisture, and crop health indices derived from multispectral imagery. Field-level summaries delivered as GeoJSON for direct GIS integration.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="14" width="36" height="24" rx="3" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.4"/>
+              <path d="M14 20 L22 30 L30 22 L38 32" stroke="#22d3ee" stroke-width="2" fill="none" opacity="0.5"/>
+              <circle cx="16" cy="26" r="2.5" fill="#0ea5e9" opacity="0.6"/>
+              <circle cx="32" cy="20" r="2.5" fill="#22d3ee" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">SAR Interferometry</h3>
+          <p class="feature-desc">Synthetic aperture radar processing for day-night, all-weather ground deformation monitoring down to millimeter-scale displacement.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 32 L16 16 L24 26 L32 10 L40 32" stroke="#0ea5e9" stroke-width="2" fill="none" opacity="0.5"/>
+              <rect x="6" y="34" width="36" height="10" rx="2" fill="#22d3ee" opacity="0.08" stroke="#22d3ee" stroke-width="0.5"/>
+              <circle cx="16" cy="16" r="3" fill="#22d3ee" opacity="0.5"/>
+              <circle cx="32" cy="10" r="3" fill="#0ea5e9" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3 class="feature-title">Temporal Mosaics</h3>
+          <p class="feature-desc">Cloud-free composite imagery stitched from the best passes over any time window. Customizable band combinations for vegetation, mineral, or bathymetric analysis.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works" aria-labelledby="hiw-title">
+      <div class="section-header">
+        <p class="section-label">Pipeline</p>
+        <h2 id="hiw-title">From Orbit to Insight in Four Steps</h2>
+        <p class="section-desc">Orbital's end-to-end pipeline ingests, processes, and delivers intelligence with no manual intervention.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">01</div>
+          <div class="step-content">
+            <h3 class="step-title">Ingest</h3>
+            <p class="step-desc">Connect to commercial and government satellite feeds — optical, SAR, multispectral, and hyperspectral — via our unified API or direct S3 ingestion.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><path d="M12 0 L12 48" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/><polygon points="12,44 8,36 16,36" fill="#0ea5e9" opacity="0.5"/></svg>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">02</div>
+          <div class="step-content">
+            <h3 class="step-title">Process</h3>
+            <p class="step-desc">Our distributed compute cluster applies radiometric calibration, orthorectification, cloud masking, and pan-sharpening, turning raw strips into analysis-ready data.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><path d="M12 0 L12 48" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/><polygon points="12,44 8,36 16,36" fill="#22d3ee" opacity="0.5"/></svg>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">03</div>
+          <div class="step-content">
+            <h3 class="step-title">Analyze</h3>
+            <p class="step-desc">AI inference pipelines detect objects, classify land cover, measure change vectors, and generate vector outputs — all with per-pixel confidence metadata.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><path d="M12 0 L12 48" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.4"/><polygon points="12,44 8,36 16,36" fill="#0ea5e9" opacity="0.5"/></svg>
+        </div>
+        <div class="step reveal">
+          <div class="step-number" aria-hidden="true">04</div>
+          <div class="step-content">
+            <h3 class="step-title">Deliver</h3>
+            <p class="step-desc">Push intelligence to your team via REST API, webhook, or export to GeoTIFF, GeoJSON, Shapefile, or cloud-native formats (COG, STAC).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Deep-Dive: Layered Map-Tile Feature Section -->
+    <section class="platform" id="platform" aria-labelledby="platform-title">
+      <div class="section-header">
+        <p class="section-label">Deep Dive</p>
+        <h2 id="platform-title">The Orbital Platform</h2>
+        <p class="section-desc">A layered architecture purpose-built for planetary-scale geospatial analysis.</p>
+      </div>
+      <div class="platform-visual reveal">
+        <div class="map-tile-container" aria-hidden="true">
+          <svg class="map-tile map-tile-base" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+            <rect width="600" height="380" rx="8" fill="#0c1427" stroke="#1e293b" stroke-width="1"/>
+            <!-- Grid tiles -->
+            <g opacity="0.5" stroke="#1e293b" stroke-width="0.5">
+              <line x1="150" y1="0" x2="150" y2="380"/><line x1="300" y1="0" x2="300" y2="380"/>
+              <line x1="450" y1="0" x2="450" y2="380"/>
+              <line x1="0" y1="95" x2="600" y2="95"/><line x1="0" y1="190" x2="600" y2="190"/>
+              <line x1="0" y1="285" x2="600" y2="285"/>
+            </g>
+            <!-- Land mass shapes -->
+            <path d="M40 120 Q80 90 120 110 Q160 130 140 170 Q120 200 80 190 Q50 180 40 150 Z" fill="#0ea5e9" opacity="0.15"/>
+            <path d="M200 80 Q260 60 300 90 Q340 120 320 170 Q300 200 240 190 Q190 170 200 130 Z" fill="#0ea5e9" opacity="0.12"/>
+            <path d="M380 140 Q440 110 480 140 Q520 170 500 210 Q470 240 420 230 Q370 210 380 180 Z" fill="#22d3ee" opacity="0.1"/>
+            <path d="M100 230 Q150 210 190 240 Q220 280 180 310 Q140 330 100 310 Q70 280 100 250 Z" fill="#22d3ee" opacity="0.08"/>
+            <path d="M400 250 Q450 230 490 260 Q520 300 480 330 Q440 350 400 330 Q370 300 400 270 Z" fill="#0ea5e9" opacity="0.1"/>
+            <!-- Grid overlay -->
+            <rect x="0" y="0" width="600" height="380" fill="none" stroke="#0ea5e9" stroke-width="0.5" opacity="0.15"/>
+          </svg>
+          <svg class="map-tile map-tile-overlay map-tile-data" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+            <!-- Heatmap data overlay -->
+            <g opacity="0.7">
+              <rect x="140" y="70" width="30" height="30" rx="2" fill="#22d3ee" opacity="0.3"/>
+              <rect x="170" y="100" width="30" height="30" rx="2" fill="#22d3ee" opacity="0.2"/>
+              <rect x="200" y="80" width="30" height="30" rx="2" fill="#0ea5e9" opacity="0.35"/>
+              <rect x="230" y="110" width="30" height="30" rx="2" fill="#0ea5e9" opacity="0.25"/>
+              <rect x="260" y="90" width="30" height="30" rx="2" fill="#22d3ee" opacity="0.3"/>
+              <rect x="290" y="120" width="30" height="30" rx="2" fill="#0ea5e9" opacity="0.2"/>
+              <rect x="320" y="100" width="30" height="30" rx="2" fill="#22d3ee" opacity="0.15"/>
+              <rect x="350" y="130" width="30" height="30" rx="2" fill="#0ea5e9" opacity="0.25"/>
+              <rect x="380" y="110" width="30" height="30" rx="2" fill="#22d3ee" opacity="0.2"/>
+            </g>
+            <!-- Classification polygons -->
+            <path d="M100 250 L180 230 L200 280 L130 300 Z" fill="#22d3ee" opacity="0.15" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <path d="M300 200 L420 180 L440 250 L320 260 Z" fill="#0ea5e9" opacity="0.12" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="3 2"/>
+            <!-- Detection markers -->
+            <circle cx="180" cy="90" r="6" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.8"/>
+            <circle cx="180" cy="90" r="2" fill="#22d3ee" opacity="0.9"/>
+            <circle cx="350" cy="150" r="6" fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.8"/>
+            <circle cx="350" cy="150" r="2" fill="#0ea5e9" opacity="0.9"/>
+            <circle cx="280" cy="260" r="6" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.8"/>
+            <circle cx="280" cy="260" r="2" fill="#22d3ee" opacity="0.9"/>
+          </svg>
+          <svg class="map-tile map-tile-overlay map-tile-vector" viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+            <!-- Vector boundary lines -->
+            <polyline points="150,60 250,55 300,80 350,70 420,75" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity="0.6" stroke-dasharray="4 3"/>
+            <polyline points="80,200 180,195 250,210 320,200" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.5" stroke-dasharray="4 3"/>
+            <!-- Annotation labels -->
+            <rect x="170" y="75" width="28" height="12" rx="2" fill="#060b18" opacity="0.8" stroke="#22d3ee" stroke-width="0.5"/>
+            <text x="174" y="84" fill="#22d3ee" font-size="6" font-family="system-ui">0.94</text>
+            <rect x="340" y="135" width="28" height="12" rx="2" fill="#060b18" opacity="0.8" stroke="#0ea5e9" stroke-width="0.5"/>
+            <text x="344" y="144" fill="#0ea5e9" font-size="6" font-family="system-ui">0.87</text>
+          </svg>
+        </div>
+      </div>
+      <div class="platform-features">
+        <div class="platform-feature reveal">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="14" fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.5"/><path d="M18 8 L18 18 L25 22" stroke="#22d3ee" stroke-width="2" fill="none"/></svg>
+          <div>
+            <h3>Real-Time Tiling</h3>
+            <p>Dynamic Web Map Tile Service (WMTS) with sub-second tile generation for custom AOIs, band combinations, and time ranges.</p>
+          </div>
+        </div>
+        <div class="platform-feature reveal">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M6 28 L18 6 L30 28" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.5"/><circle cx="18" cy="18" r="4" fill="#0ea5e9" opacity="0.4"/></svg>
+          <div>
+            <h3>Multi-Layer Fusion</h3>
+            <p>Composite any combination of optical, SAR, and derived layers into a single rendered tile with client-side opacity control.</p>
+          </div>
+        </div>
+        <div class="platform-feature reveal">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect x="4" y="8" width="28" height="22" rx="3" fill="none" stroke="#0ea5e9" stroke-width="2" opacity="0.4"/><path d="M12 8 L12 4 L24 4 L24 8" stroke="#22d3ee" stroke-width="2" fill="none"/><circle cx="18" cy="19" r="5" fill="#0ea5e9" opacity="0.2" stroke="#0ea5e9" stroke-width="1"/></svg>
+          <div>
+            <h3>STAC Catalog</h3>
+            <p>Full SpatioTemporal Asset Catalog (STAC) compliance — every scene, tile, and derivative indexed and searchable by geometry, date, and cloud cover.</p>
+          </div>
+        </div>
+        <div class="platform-feature reveal">
+          <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><path d="M18 4 C26 4 32 12 32 18 C32 24 26 32 18 32 C10 32 4 24 4 18 C4 12 10 4 18 4 Z" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity="0.3"/><path d="M18 10 L18 18 L24 22" stroke="#0ea5e9" stroke-width="2" fill="none"/><circle cx="18" cy="18" r="2" fill="#22d3ee"/></svg>
+          <div>
+            <h3>Automated Workflows</h3>
+            <p>Schedule recurring analyses — daily change scans, weekly mosaics, monthly land-cover audits — with Slack and webhook notifications on completion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Metrics -->
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="section-header">
+        <p class="section-label">By the Numbers</p>
+        <h2 id="stats-title" class="sr-only">Orbital Platform Metrics</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <span class="stat-value" data-count="120">0</span>
+          <span class="stat-unit">PB+</span>
+          <p class="stat-label">Imagery Processed</p>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-value" data-count="47">0</span>
+          <span class="stat-unit">satellites</span>
+          <p class="stat-label">Data Sources</p>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-value" data-count="12">0</span>
+          <span class="stat-unit">min avg</span>
+          <p class="stat-label">Time to Insight</p>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-value" data-count="99.7">0</span>
+          <span class="stat-unit">% uptime</span>
+          <p class="stat-label">Platform Reliability</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="section-header">
+        <p class="section-label">Trusted by Experts</p>
+        <h2 id="testimonials-title">What Our Users Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial-card reveal">
+          <p class="testimonial-text">"Orbital cut our change-detection pipeline from three weeks to under an hour. We are now monitoring 2,000 km of pipeline in near-real time without adding headcount."</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="18" fill="#0ea5e9" opacity="0.15"/><circle cx="20" cy="14" r="5" fill="#0ea5e9" opacity="0.4"/><ellipse cx="20" cy="28" rx="10" ry="6" fill="#0ea5e9" opacity="0.2"/></svg>
+            </div>
+            <div>
+              <cite class="testimonial-name">Dr. Elena Vasquez</cite>
+              <span class="testimonial-role">Director of Geospatial, TransAndean Energy</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card reveal">
+          <p class="testimonial-text">"We evaluated every major platform. Orbital was the only one that let us fuse Sentinel-1 SAR with PlanetScope optical in a single tile layer. The STAC catalog integration sealed the deal."</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="18" fill="#22d3ee" opacity="0.15"/><circle cx="20" cy="14" r="5" fill="#22d3ee" opacity="0.4"/><ellipse cx="20" cy="28" rx="10" ry="6" fill="#22d3ee" opacity="0.2"/></svg>
+            </div>
+            <div>
+              <cite class="testimonial-name">Maj. Gen. (Ret.) David Okonkwo</cite>
+              <span class="testimonial-role">Chief Analytics Officer, Aetos Defense</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card reveal">
+          <p class="testimonial-text">"Our agronomists use Orbital daily to monitor 150,000 hectares across three continents. The NDVI time-series API alone replaced four separate data subscriptions."</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="40" height="40"><circle cx="20" cy="20" r="18" fill="#0ea5e9" opacity="0.15"/><circle cx="20" cy="14" r="5" fill="#0ea5e9" opacity="0.4"/><ellipse cx="20" cy="28" rx="10" ry="6" fill="#0ea5e9" opacity="0.2"/></svg>
+            </div>
+            <div>
+              <cite class="testimonial-name">Sarah Lindholm</cite>
+              <span class="testimonial-role">VP of Precision Agriculture, GreenBridge Global</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-header">
+        <p class="section-label">Plans</p>
+        <h2 id="pricing-title">Pricing That Scales With You</h2>
+        <p class="section-desc">From exploratory analysis to enterprise-wide deployment. All plans include a 14-day free trial with no credit card.</p>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card reveal">
+          <h3 class="pricing-plan">Starter</h3>
+          <p class="pricing-amount"><span class="pricing-value">$0</span><span class="pricing-period">/mo</span></p>
+          <p class="pricing-desc">For individual analysts and small projects</p>
+          <ul class="pricing-features" role="list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              10 GB imagery quota
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              3 data sources
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              REST API access
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              Web map viewer
+            </li>
+            <li class="pricing-na">
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5 5 L11 11 M11 5 L5 11" stroke="#475569" stroke-width="1.5" fill="none"/></svg>
+              SAR processing
+            </li>
+          </ul>
+          <a href="#" class="btn btn-secondary btn-full">Get Started</a>
+        </div>
+        <div class="pricing-card pricing-card-featured reveal">
+          <div class="pricing-badge">Most Popular</div>
+          <h3 class="pricing-plan">Professional</h3>
+          <p class="pricing-amount"><span class="pricing-value">$299</span><span class="pricing-period">/mo</span></p>
+          <p class="pricing-desc">For professional teams and growing organizations</p>
+          <ul class="pricing-features" role="list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              500 GB imagery quota
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              15 data sources
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              Full API + webhooks
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              AI change detection
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              SAR interferometry
+            </li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full">Start 14-Day Trial</a>
+        </div>
+        <div class="pricing-card reveal">
+          <h3 class="pricing-plan">Enterprise</h3>
+          <p class="pricing-amount"><span class="pricing-value">Custom</span></p>
+          <p class="pricing-desc">For large-scale deployments and custom requirements</p>
+          <ul class="pricing-features" role="list">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              Unlimited imagery quota
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              All data sources + private feeds
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              Dedicated processing cluster
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              SSO + audit logging
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8 L7 11 L12 5" stroke="#22d3ee" stroke-width="1.5" fill="none"/></svg>
+              Priority support &amp; SLA
+            </li>
+          </ul>
+          <a href="#" class="btn btn-secondary btn-full">Contact Sales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-header">
+        <p class="section-label">FAQ</p>
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list" role="list">
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>What satellite data sources does Orbital support?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Orbital ingests data from over 47 satellite providers including Sentinel-1/2 (ESA), Landsat 8/9 (USGS), PlanetScope, SkySat, Maxar WorldView, Capella SAR, and ICEYE. We add new sources monthly — contact us for a full catalog.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>How accurate is Orbital's change detection?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Our change detection models achieve 94.3% precision and 91.7% recall at 0.5m resolution on held-out test sets. Performance varies by sensor resolution and target type. Every detection includes a per-object confidence score.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>Can I deploy Orbital on my own infrastructure?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes. Enterprise customers can deploy Orbital's processing engine on AWS, Azure, or GCP using our Terraform modules and Helm charts. Air-gapped deployments are also available for classified or sovereign workloads.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>What output formats do you support?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </summary>
+          <div class="faq-answer">
+            <p>All analysis results can be exported as GeoTIFF, GeoJSON, Shapefile, GeoPackage, COG (Cloud Optimized GeoTIFF), and STAC items. Vector outputs include GeoParquet and FlatGeobuf. Raster tiles are available via WMTS, TMS, and S3 direct.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>Does Orbital offer a free trial?</span>
+            <svg class="faq-icon" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8 L10 13 L15 8" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+          </summary>
+          <div class="faq-answer">
+            <p>Absolutely. Every plan includes a 14-day free trial with full platform access, 50 GB of processing quota, and one onboarding session with our solutions engineering team. No credit card required.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Final CTA Band -->
+    <section class="cta-band" id="contact" aria-labelledby="cta-title">
+      <div class="cta-inner">
+        <h2 id="cta-title">Ready to See What You Are Missing?</h2>
+        <p>Join hundreds of geospatial professionals who trust Orbital for mission-critical intelligence. Start your free trial today — no credit card, no commitment.</p>
+        <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#" class="logo" aria-label="Orbital home">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="6" fill="#0ea5e9"/>
+              <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#22d3ee" stroke-width="1.5" fill="none" transform="rotate(-20 16 16)"/>
+              <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#0ea5e9" stroke-width="1.5" fill="none" transform="rotate(70 16 16)"/>
+              <ellipse cx="16" cy="16" rx="14" ry="6" stroke="#22d3ee" stroke-width="1.5" fill="none" transform="rotate(40 16 16)"/>
+            </svg>
+            <span class="logo-text">Orbital</span>
+          </a>
+          <p class="footer-tagline">Geospatial intelligence from every pixel.</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Platform</h3>
+          <ul role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#platform">Deep Dive</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#">API Docs</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Company</h3>
+          <ul role="list">
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Legal</h3>
+          <ul role="list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">GDPR</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; <span id="year"></span> Orbital Technologies Inc. All rights reserved.</p>
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forge — Autonomous AI Coding Agent for Engineering Teams</title>
+  <meta name="description" content="Forge is an autonomous AI coding agent that writes, reviews, and maintains production code so your engineering team can ship faster. Integrates with GitHub, GitLab, and your existing CI/CD pipeline.">
+  <link rel="canonical" href="https://forge-devtools.com/">
+  <meta property="og:title" content="Forge — Autonomous AI Coding Agent for Engineering Teams">
+  <meta property="og:description" content="Forge writes, reviews, and maintains production code autonomously. Ship 3x faster with AI that understands your codebase.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://forge-devtools.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Forge — Autonomous AI Coding Agent">
+  <meta name="twitter:description" content="An AI coding agent that writes, reviews, and maintains production code for engineering teams.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Forge",
+    "url": "https://forge-devtools.com/",
+    "description": "Autonomous AI coding agent for engineering teams.",
+    "foundingDate": "2024",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@forge-devtools.com",
+      "contactType": "sales"
+    },
+    "sameAs": [
+      "https://github.com/forge-devtools",
+      "https://twitter.com/forge_devtools"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Forge home">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="6" stroke="#a3e635" stroke-width="2.5" fill="none"/>
+          <path d="M10 22 L22 10 M14 10 L22 10 L22 18" stroke="#a3e635" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Forge</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <button class="mobile-nav-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <ul id="nav-list" class="nav-list" role="list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#cta" class="btn btn-primary header-cta">Get Early Access</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-badge">Now in Private Beta</p>
+          <h1 id="hero-title">Code at the speed of <span class="accent-text">thought</span>.</h1>
+          <p class="hero-subtitle">
+            Forge is an autonomous AI coding agent that integrates directly into your engineering workflow.
+            It writes production code, reviews pull requests, refactors legacy modules, and maintains documentation
+            &mdash; all without leaving your existing toolchain.
+          </p>
+          <div class="hero-actions">
+            <a href="#cta" class="btn btn-primary btn-lg">Join the Waitlist</a>
+            <a href="#features" class="btn btn-ghost btn-lg">See How It Works &darr;</a>
+          </div>
+          <p class="hero-footnote">No setup fees. Cancel anytime. Free tier available.</p>
+        </div>
+        <div class="hero-terminal" aria-label="Example Forge session output">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">forge session --project api-service</span>
+            </div>
+            <div class="terminal-body">
+              <span class="line"><span class="prompt">$</span> forge analyze src/auth/</span>
+              <span class="line output"><span class="dim">[1/3] Scanning dependency graph...</span></span>
+              <span class="line output"><span class="dim">[2/3] Identifying dead code paths...</span></span>
+              <span class="line output"><span class="dim">[3/3] Generating refactor plan...</span></span>
+              <span class="line"><span class="prompt">$</span> forge review pr/142</span>
+              <span class="line output"><span class="green">+</span> LGTM — 0 blocking issues found</span>
+              <span class="line output"><span class="dim">  Security scan: <span class="green">passed</span></span></span>
+              <span class="line output"><span class="dim">  Style conformance: <span class="green">passed</span></span></span>
+              <span class="line output"><span class="dim">  Test coverage delta: <span class="cyan">+3.2%</span></span></span>
+              <span class="line"><span class="prompt">$</span> forge generate tests --coverage 90</span>
+              <span class="line output"><span class="dim">Generating test suite... <span class="green">done</span></span></span>
+              <span class="line output"><span class="dim">Coverage: 72% → 91%</span></span>
+              <span class="line output cursor-block">&nbsp;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Logo Bar -->
+    <section class="trust-bar" aria-label="Trusted by engineering teams">
+      <p class="trust-label">Trusted by engineering teams at</p>
+      <div class="trust-logos">
+        <div class="trust-logo-item" aria-label="NexaScale">
+          <svg width="120" height="28" viewBox="0 0 120 28" aria-hidden="true">
+            <rect y="4" width="24" height="20" rx="4" fill="#a3e635" opacity="0.3"/>
+            <rect x="6" y="10" width="4" height="10" rx="1" fill="#a3e635"/>
+            <rect x="14" y="8" width="4" height="12" rx="1" fill="#a3e635"/>
+            <text x="32" y="20" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="14" font-weight="600">NexaScale</text>
+          </svg>
+        </div>
+        <div class="trust-logo-item" aria-label="PulseStream">
+          <svg width="120" height="28" viewBox="0 0 120 28" aria-hidden="true">
+            <circle cx="12" cy="14" r="10" fill="none" stroke="#22d3ee" stroke-width="2.5"/>
+            <path d="M8 14 L11 14 L13 10 L15 18 L17 14 L20 14" stroke="#22d3ee" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+            <text x="30" y="20" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="14" font-weight="600">PulseStream</text>
+          </svg>
+        </div>
+        <div class="trust-logo-item" aria-label="QuantumArc">
+          <svg width="120" height="28" viewBox="0 0 120 28" aria-hidden="true">
+            <path d="M4 14 L10 4 L16 14 L22 4 L28 14" stroke="#a3e635" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+            <text x="36" y="20" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="14" font-weight="600">QuantumArc</text>
+          </svg>
+        </div>
+        <div class="trust-logo-item" aria-label="Ember Labs">
+          <svg width="120" height="28" viewBox="0 0 120 28" aria-hidden="true">
+            <path d="M4 20 Q8 2 16 20 Q20 8 24 20" stroke="#22d3ee" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.7"/>
+            <text x="34" y="20" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Ember Labs</text>
+          </svg>
+        </div>
+        <div class="trust-logo-item" aria-label="VertexWare">
+          <svg width="110" height="28" viewBox="0 0 110 28" aria-hidden="true">
+            <polygon points="12,4 18,20 6,20" fill="none" stroke="#a3e635" stroke-width="2" opacity="0.5"/>
+            <polygon points="12,8 16,16 8,16" fill="#a3e635" fill-opacity="0.3"/>
+            <text x="28" y="20" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="14" font-weight="600">VertexWare</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features: Bento Grid -->
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="section-header">
+        <h2 id="features-title">Everything your team needs to <span class="accent-text">ship faster</span></h2>
+        <p class="section-subtitle">Forge plugs into your existing workflow and handles the work that slows your team down.</p>
+      </div>
+      <div class="bento-grid">
+        <article class="bento-card bento-wide" aria-labelledby="feat-auto-pr">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#a3e635" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3L3 8l9 5 9-5-9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 18l9 5 9-5"/>
+            </svg>
+          </div>
+          <h3 id="feat-auto-pr">Autonomous PR Generation</h3>
+          <p>Forge watches your issue tracker and generates complete pull requests from natural-language tickets. Branch, commit, test, and open the PR — no human intervention required.</p>
+          <ul class="bento-details">
+            <li>Jira, Linear, and GitHub Issues integration</li>
+            <li>Auto-generated commit messages and PR descriptions</li>
+            <li>Test generation before code is submitted</li>
+          </ul>
+        </article>
+        <article class="bento-card" aria-labelledby="feat-review">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/>
+            </svg>
+          </div>
+          <h3 id="feat-review">Deep Code Review</h3>
+          <p>Static analysis, security auditing, style enforcement, and architectural review on every PR. Forge catches bugs before they reach production and surfaces refactoring opportunities automatically.</p>
+        </article>
+        <article class="bento-card" aria-labelledby="feat-refactor">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#a3e635" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/>
+            </svg>
+          </div>
+          <h3 id="feat-refactor">Legacy Refactoring</h3>
+          <p>Point Forge at any module and request a migration: JavaScript to TypeScript, class components to hooks, monolith to microservice boundaries. It produces safe, reviewable diffs.</p>
+        </article>
+        <article class="bento-card" aria-labelledby="feat-test">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+            </svg>
+          </div>
+          <h3 id="feat-test">Intelligent Test Generation</h3>
+          <p>Forge analyzes your code paths and generates unit, integration, and edge-case tests. It targets coverage goals you set and maintains your existing test framework and conventions.</p>
+        </article>
+        <article class="bento-card bento-wide" aria-labelledby="feat-docs">
+          <div class="bento-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#a3e635" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="14" y2="11"/>
+            </svg>
+          </div>
+          <h3 id="feat-docs">Living Documentation</h3>
+          <p>Forge reads your codebase and keeps READMEs, API references, and internal wiki pages in sync with every merge. No more stale docs or onboarding friction.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works" aria-labelledby="hiw-title">
+      <div class="section-header">
+        <h2 id="hiw-title">How Forge works</h2>
+        <p class="section-subtitle">A simple four-step loop that runs alongside your team.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-number" aria-hidden="true">01</span>
+          <div class="step-content">
+            <h3>Connect your repositories</h3>
+            <p>Forge integrates with GitHub, GitLab, and Bitbucket in under two minutes. It reads your codebase to build a semantic map of your architecture, conventions, and dependencies.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><line x1="12" y1="0" x2="12" y2="48" stroke="#333" stroke-width="2"/><polygon points="12,44 8,36 16,36" fill="#333"/></svg>
+        </div>
+        <div class="step">
+          <span class="step-number" aria-hidden="true">02</span>
+          <div class="step-content">
+            <h3>Forge interprets intent</h3>
+            <p>Feed it a ticket, a Slack message, or a natural-language prompt. Forge decomposes the request into subtasks, identifies affected modules, and plans an implementation strategy.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><line x1="12" y1="0" x2="12" y2="48" stroke="#333" stroke-width="2"/><polygon points="12,44 8,36 16,36" fill="#333"/></svg>
+        </div>
+        <div class="step">
+          <span class="step-number" aria-hidden="true">03</span>
+          <div class="step-content">
+            <h3>Autonomous execution</h3>
+            <p>Forge writes code, creates tests, updates documentation, and runs your linter and type checker. If it hits a roadblock, it surfaces the issue in a PR comment rather than guessing.</p>
+          </div>
+        </div>
+        <div class="step-connector" aria-hidden="true">
+          <svg width="24" height="48" viewBox="0 0 24 48"><line x1="12" y1="0" x2="12" y2="48" stroke="#333" stroke-width="2"/><polygon points="12,44 8,36 16,36" fill="#333"/></svg>
+        </div>
+        <div class="step">
+          <span class="step-number" aria-hidden="true">04</span>
+          <div class="step-content">
+            <h3>You review and merge</h3>
+            <p>Forge opens a PR with full context. Your team reviews the diff, requests changes if needed, and merges. Forge learns from every review cycle and gets better over time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Deep-Dive -->
+    <section class="deep-dive" aria-labelledby="deepdive-title">
+      <div class="section-header">
+        <h2 id="deepdive-title">Built for <span class="accent-text">production</span> from day one</h2>
+        <p class="section-subtitle">Forge doesn't generate snippets. It ships maintainable, production-grade code that matches your team's standards.</p>
+      </div>
+      <div class="deep-dive-grid">
+        <div class="deep-dive-card">
+          <h3>Codebase-Aware Context</h3>
+          <p>Forge builds a persistent semantic index of your entire repository. It understands module boundaries, data flow, naming conventions, and your existing test patterns. Every generation is informed by how your team actually writes code.</p>
+        </div>
+        <div class="deep-dive-card">
+          <h3>Multi-File Edits</h3>
+          <p>Most AI tools operate on a single file. Forge plans and executes changes across your entire codebase — adding an API endpoint means creating the route, the controller, the service test, and updating the OpenAPI spec in a single coherent operation.</p>
+        </div>
+        <div class="deep-dive-card">
+          <h3>Deterministic Core</h3>
+          <p>Forge runs a compiler-grade analysis pipeline before writing a single line. Dead code elimination, type checking, import resolution, and circular-dependency detection happen at plan time, not after the PR is opened.</p>
+        </div>
+        <div class="deep-dive-card">
+          <h3>CI/CD Native</h3>
+          <p>Forge runs as a step in your existing pipeline. It can gate merges on coverage thresholds, enforce coding standards, and auto-approve dependency bumps that pass all checks. No new infrastructure to manage.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats / Metrics -->
+    <section class="stats" aria-label="Forge impact metrics">
+      <div class="stat-item">
+        <span class="stat-number" data-target="84000">0</span>
+        <span class="stat-suffix">+</span>
+        <span class="stat-label">Lines of production code written</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="3200">0</span>
+        <span class="stat-suffix">+</span>
+        <span class="stat-label">Pull requests reviewed</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="47">0</span>
+        <span class="stat-suffix">%</span>
+        <span class="stat-label">Average velocity improvement</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat-item">
+        <span class="stat-number" data-target="6">0</span>
+        <span class="stat-suffix">h</span>
+        <span class="stat-label">Hours saved per engineer per week</span>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" aria-labelledby="testimonials-title">
+      <div class="section-header">
+        <h2 id="testimonials-title">What engineering leaders are saying</h2>
+      </div>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+          </div>
+          <p class="testimonial-quote">&ldquo;Forge handles the grunt work that used to consume 40% of our sprint capacity. Our juniors are shipping features that would have taken weeks of senior mentorship. It is like adding three engineers to a five-person team.&rdquo;</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#1f2937" stroke="#a3e635" stroke-width="1"/><text x="20" y="25" text-anchor="middle" fill="#a3e635" font-family="system-ui" font-size="16" font-weight="600">RS</text></svg>
+            </div>
+            <div>
+              <cite>Ravi Sharma</cite>
+              <span>VP of Engineering, NexaScale</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+          </div>
+          <p class="testimonial-quote">&ldquo;We run Forge as part of our CI pipeline and it catches issues our old linter and human reviewers missed. The auto-generated migration from our legacy Angular app to React would have taken four months and we did it in six weeks.&rdquo;</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#1f2937" stroke="#22d3ee" stroke-width="1"/><text x="20" y="25" text-anchor="middle" fill="#22d3ee" font-family="system-ui" font-size="16" font-weight="600">EC</text></svg>
+            </div>
+            <div>
+              <cite>Elena Cruz</cite>
+              <span>CTO, PulseStream</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="8,0 10.5,5.5 16,6.2 12,10 13.5,16 8,13 2.5,16 4,10 0,6.2 5.5,5.5"/></svg>
+          </div>
+          <p class="testimonial-quote">&ldquo;The documentation feature alone was worth the adoption. Forge keeps our internal wiki synchronized with the codebase automatically. New hires ramp up in days instead of weeks because the docs are always current.&rdquo;</p>
+          <footer class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#1f2937" stroke="#a3e635" stroke-width="1"/><text x="20" y="25" text-anchor="middle" fill="#a3e635" font-family="system-ui" font-size="16" font-weight="600">MK</text></svg>
+            </div>
+            <div>
+              <cite>Marcus Kline</cite>
+              <span>Engineering Director, QuantumArc</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="section-header">
+        <h2 id="pricing-title">Simple, transparent pricing</h2>
+        <p class="section-subtitle">Start for free. Scale as your team grows.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card" aria-labelledby="plan-starter">
+          <h3 id="plan-starter" class="plan-name">Starter</h3>
+          <p class="plan-desc">For small teams exploring AI-assisted development.</p>
+          <div class="plan-price">
+            <span class="price-amount">$0</span>
+            <span class="price-period">/month</span>
+          </div>
+          <ul class="plan-features" role="list">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> 1 repository</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> 500 PR reviews / month</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Community support</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> GitHub / GitLab integration</li>
+          </ul>
+          <a href="#cta" class="btn btn-outline plan-btn">Get Started</a>
+        </article>
+        <article class="pricing-card pricing-featured" aria-labelledby="plan-team">
+          <div class="featured-badge">Most Popular</div>
+          <h3 id="plan-team" class="plan-name">Team</h3>
+          <p class="plan-desc">For engineering teams that want to ship faster.</p>
+          <div class="plan-price">
+            <span class="price-amount">$49</span>
+            <span class="price-period">/seat /month</span>
+          </div>
+          <ul class="plan-features" role="list">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Unlimited repositories</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Unlimited PR reviews</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Auto test generation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Legacy refactoring engine</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Living documentation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Priority support</li>
+          </ul>
+          <a href="#cta" class="btn btn-primary plan-btn">Start Free Trial</a>
+        </article>
+        <article class="pricing-card" aria-labelledby="plan-enterprise">
+          <h3 id="plan-enterprise" class="plan-name">Enterprise</h3>
+          <p class="plan-desc">For organizations with advanced compliance needs.</p>
+          <div class="plan-price">
+            <span class="price-amount">Custom</span>
+          </div>
+          <ul class="plan-features" role="list">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Everything in Team</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> On-premise deployment</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> SOC 2 Type II compliance</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> Custom model fine-tuning</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" fill="#a3e635"><polygon points="7,10 5,8 3.5,9.5 7,13 13,5.5 11.5,4"/></svg> SLA & dedicated support</li>
+          </ul>
+          <a href="#cta" class="btn btn-outline plan-btn">Contact Sales</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="section-header">
+        <h2 id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list" role="list">
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>How does Forge differ from GitHub Copilot?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Copilot is an IDE autocomplete assistant. Forge is an autonomous agent that works at the project level: it reads your entire codebase, plans multi-file changes, writes tests, updates docs, and opens pull requests. Copilot helps you type faster; Forge does the work for you.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>What languages and frameworks does Forge support?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Forge works with any language that has a parser in its ecosystem. First-class support includes TypeScript, JavaScript, Python, Go, Rust, Java, Kotlin, and Ruby. For other languages, Forge operates in a best-effort mode using tree-sitter grammars and language-agnostic analysis.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>How does Forge handle sensitive code or credentials?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Forge runs entirely within your infrastructure. On-premise deployments keep all data behind your firewall. For cloud deployments, code is encrypted in transit and at rest, and never used for model training. SOC 2 Type II certification is available for Enterprise customers.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>Can Forge work with monorepos?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes. Forge has first-class monorepo support with Nx, Turborepo, and Bazel. It understands package boundaries, dependency graphs, and build targets within your monorepo structure, ensuring changes respect module isolation and build orchestration.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>How long does it take to integrate Forge?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Most teams are up and running in under 10 minutes. Install the CLI, authenticate with your Git provider, point Forge at your repository, and it starts building its semantic index. Full codebase awareness is ready within an hour for most projects.</p>
+          </div>
+        </details>
+        <details class="faq-item" role="listitem">
+          <summary class="faq-question" tabindex="0" role="button" aria-expanded="false">
+            <span>What happens if Forge generates broken code?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="5" y1="10" x2="15" y2="10"/><line x1="10" y1="5" x2="10" y2="15"/></svg>
+            </span>
+          </summary>
+          <div class="faq-answer">
+            <p>Forge runs your existing linter, type checker, and test suite before opening any PR. If tests fail, Forge either fixes the issue or surfaces it in the PR body with a clear explanation. Every change goes through your normal review process &mdash; nothing is merged autonomously without your approval.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Final CTA Band -->
+    <section class="cta-band" id="cta" aria-labelledby="cta-title">
+      <div class="cta-band-content">
+        <h2 id="cta-title">Ready to ship faster?</h2>
+        <p>Join thousands of engineers who trust Forge to handle the work that slows them down. Private beta access is free.</p>
+        <form class="cta-form" action="#" method="post" novalidate>
+          <label for="cta-email" class="sr-only">Email address</label>
+          <input type="email" id="cta-email" name="email" placeholder="you@company.com" required autocomplete="email">
+          <button type="submit" class="btn btn-primary btn-lg">Get Early Access</button>
+        </form>
+        <p class="cta-footnote">No credit card required. Free tier includes 500 PR reviews per month.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo" aria-label="Forge home">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="28" height="28" rx="6" stroke="#a3e635" stroke-width="2.5" fill="none"/>
+            <path d="M10 22 L22 10 M14 10 L22 10 L22 18" stroke="#a3e635" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="logo-text">Forge</span>
+        </a>
+        <p>Autonomous AI coding agent for engineering teams.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <ul role="list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#cta">Early Access</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul role="list">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul role="list">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul role="list">
+          <li><a href="#" aria-label="GitHub">GitHub</a></li>
+          <li><a href="#" aria-label="Twitter / X">Twitter / X</a></li>
+          <li><a href="#" aria-label="LinkedIn">LinkedIn</a></li>
+          <li><a href="#" aria-label="Discord">Discord</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span id="footer-year"></span> Forge. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
